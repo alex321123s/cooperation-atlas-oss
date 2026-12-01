@@ -1,0 +1,106 @@
+# Word biography: spec section 5. Facts from research/german/01 and from the dictionary pages
+# fetched on the date below. Every `source` must appear in the sources list.
+id: kollaboration
+language: de
+checked: '2026-11-05'
+headword: Kollaboration
+gloss: Working with an enemy or occupier against your own country; less often, simply working together.
+senses:
+- word: Kollaboration
+  text: Working with the wartime enemy or occupying power against your own country's interests.
+  label: no label
+  dictionary: DWDS (Duden GWDS 1999, DWDS 2016); Duden online also has no label; checked 2026-11-05
+  date: Spread in German after 1945
+  source: https://www.dwds.de/wb/Kollaboration
+- word: Kollaboration
+  text: Working together.
+  label: selten, bildungssprachlich
+  dictionary: DWDS (Duden GWDS 1999, DWDS 2016); Duden online has only "bildungssprachlich"; checked 2026-11-05
+  date: 19th century
+  source: https://www.dwds.de/wb/Kollaboration
+timeline:
+- date: '1829'
+  event: TLFi dates the general sense of French collaboration to this year.
+  source: https://www.cnrtl.fr/definition/collaboration
+- date: 19th century
+  event: German borrows the word from French, meaning working together.
+  source: https://www.dwds.de/wb/Kollaboration
+- date: 30 Oct 1940
+  event: Six days after meeting Hitler at Montoire, Pétain announces "la voie de la collaboration".
+  source: https://www.herodote.net/24_octobre_1940-evenement-19401024.php
+- date: After 1945
+  event: The treason sense spreads in German.
+  source: https://www.dwds.de/wb/Kollaboration
+- date: '1969'
+  event: The East Berlin dictionary WDG gives only the pejorative sense.
+  source: https://www.dwds.de/wb/wdg/Kollaboration
+- date: Late 1970s
+  event: Collaboration research reaches Germany. Historians had long avoided the term, writing Kooperation or Zusammenarbeit.
+  source: https://doks.zeitgeschichte-digital.de/doks/files/1817/docupedia_rossolinski-liebe_kollaboration_v2_de_2020.pdf
+- date: 2015–2019
+  event: In German books, "in Kollaboration mit" overtakes "Kollaboration mit dem Feind".
+  source: https://books.google.com/ngrams/json?content=in%20Kollaboration%20mit%2CKollaboration%20mit%20dem%20Feind%2Cinternationale%20Kollaboration&year_start=1946&year_end=2022&corpus=de&smoothing=3
+political_life:
+- value: regime use
+  note: Pétain's announcement tied an ordinary word to occupation, and the French sense dates from that year.
+  source: https://www.cnrtl.fr/definition/collaboration
+- value: reclaiming
+  note: '"Kollaborativ" rose about 54-fold in German books from 1990 to 2022. Terkessidis (2015) calls citizens collaborators "im positiven Sinne".'
+  source: https://www.schweitzer-online.de/en/buch/Terkessidis/Kollaboration/9783518126868/A23923009/
+today:
+  status: loaded
+  frequency: Duden frequency 2 of 5. DWDS counts Zusammenarbeit about 60 times and Kooperation about 27 times as often. Book curves count spellings, not senses.
+  note: The treason sense still comes first in the dictionaries, while the neutral sense grows in science, art and software.
+related:
+- word: Zusammenarbeit
+  note: The everyday word for working together.
+  source: https://www.dwds.de/api/frequency/?q=Kollaboration
+- word: Kooperation
+  note: In organisational psychology, Kooperation divides the labour; Kollaboration is one indivisible joint process.
+  source: https://link.springer.com/content/pdf/10.1007/s11612-024-00729-5.pdf
+- word: Kollaborateur
+  note: Has no neutral sense, though French collaborateur literally means co-worker.
+  source: https://www.duden.de/rechtschreibung/Kollaborateur
+- word: Mitarbeiter
+  note: German's plain word for a co-worker. The Stasi called its informants "inoffizielle Mitarbeiter", about 189,000 in 1989.
+  source: https://www.bundesarchiv.de/glossar/detail/inoffizieller-mitarbeiter-im/
+sources:
+- title: DWDS, Kollaboration (definitions and Pfeifer etymology)
+  url: https://www.dwds.de/wb/Kollaboration
+  via: checked
+  checked: '2026-11-05'
+- title: Duden online, Kollaboration
+  url: https://www.duden.de/rechtschreibung/Kollaboration
+  via: checked
+  checked: '2026-11-05'
+- title: Duden online, Kollaborateur
+  url: https://www.duden.de/rechtschreibung/Kollaborateur
+  via: research/german/01
+- title: WDG (1969), Kollaboration
+  url: https://www.dwds.de/wb/wdg/Kollaboration
+  via: research/german/01
+- title: TLFi, collaboration
+  url: https://www.cnrtl.fr/definition/collaboration
+  via: research/german/01
+- title: Hérodote, 24 October 1940
+  url: https://www.herodote.net/24_octobre_1940-evenement-19401024.php
+  via: research/german/01
+- title: Rossoliński-Liebe, Kollaboration (Docupedia-Zeitgeschichte)
+  url: https://doks.zeitgeschichte-digital.de/doks/files/1817/docupedia_rossolinski-liebe_kollaboration_v2_de_2020.pdf
+  via: research/german/01
+- title: Google Books Ngram, Kollaboration phrases, 1946–2022
+  url: https://books.google.com/ngrams/json?content=in%20Kollaboration%20mit%2CKollaboration%20mit%20dem%20Feind%2Cinternationale%20Kollaboration&year_start=1946&year_end=2022&corpus=de&smoothing=3
+  via: research/german/01
+- title: DWDS frequency API, Kollaboration
+  url: https://www.dwds.de/api/frequency/?q=Kollaboration
+  via: research/german/01
+- title: Organisational psychology article (Gruppe. Interaktion. Organisation.)
+  url: https://link.springer.com/content/pdf/10.1007/s11612-024-00729-5.pdf
+  via: research/german/01
+- title: Terkessidis, Kollaboration (2015)
+  url: https://www.schweitzer-online.de/en/buch/Terkessidis/Kollaboration/9783518126868/A23923009/
+  via: research/german/01
+- title: Bundesarchiv glossary, inoffizieller Mitarbeiter
+  url: https://www.bundesarchiv.de/glossar/detail/inoffizieller-mitarbeiter-im/
+  via: research/german/01
+confidence: high

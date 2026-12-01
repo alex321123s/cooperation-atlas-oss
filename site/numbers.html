@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Languages in numbers · Languages</title>
+  <meta name="description" content="Do languages of more community-minded cultures name more cooperation concepts? A test fixed before it ran, and what the data shows across all the languages.">
+  <script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("motion-ok")</script>
+  <link rel="icon" href="/favicon.ico?v=20261105" sizes="32x32">
+  <link rel="icon" href="/favicon.svg?v=20261105" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261105">
+  <link rel="stylesheet" href="style.css?v=2026110506">
+  <link rel="stylesheet" href="numbers.css?v=2026110602">
+  <script src="app.js?v=2026110506" defer></script>
+  <script src="numbers.js?v=2026110602" defer></script>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Languages in numbers · Languages">
+  <meta property="og:description" content="Do languages of more community-minded cultures name more cooperation concepts? A test fixed before it ran, and what the data shows across all the languages.">
+  <meta property="og:url" content="https://languages.c2-innovate.de/numbers.html">
+  <meta property="og:image" content="https://languages.c2-innovate.de/og-image.png?v=20261105">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pick your language: which concepts of living together do languages hold in a single everyday word? Six tiles: community, relationships, feelings, respect, nature and time, knowledge.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://languages.c2-innovate.de/og-image.png?v=20261105">
+  <meta name="twitter:image:alt" content="Pick your language: which concepts of living together do languages hold in a single everyday word? Six tiles: community, relationships, feelings, respect, nature and time, knowledge.">
+</head>
+<body data-page="numbers">
+  <header class="site-header" id="site-header"></header>
+  <p class="pilot-banner">Pilot: scores are being revised. German reviewed 5 Nov 2026; English, Vietnamese and Quechua not yet.</p>
+  <p class="pilot-banner">Full index: German is the reviewed language. All other languages are machine-classified with Jev, checked by sample.</p>
+  <main id="main" class="page wide">
+    <h1>Languages in numbers</h1>
+    <p class="lead">Do languages of more community-minded cultures name more cooperation concepts than their size predicts? Tested on <span id="num-hyp-n" data-hyp="n">…</span> languages, with a rule fixed before the numbers ran. Verdict: <b id="num-hyp-lede-verdict" data-hyp="verdict">…</b>.</p>
+
+    <div class="profile-tabs num-tabs" role="tablist" aria-label="Views">
+      <button class="profile-tab num-tab" type="button" role="tab" id="tab-hypothesis" data-tab="hypothesis" aria-controls="num-hypothesis" aria-selected="true">Hypothesis</button>
+      <button class="profile-tab num-tab" type="button" role="tab" id="tab-overview" data-tab="overview" aria-controls="num-overview" aria-selected="false">All languages</button>
+      <button class="profile-tab num-tab" type="button" role="tab" id="tab-language" data-tab="language" aria-controls="num-language" aria-selected="false">One language</button>
+      <button class="profile-tab num-tab" type="button" role="tab" id="tab-core" data-tab="core" aria-controls="num-core" aria-selected="false">Reviewed core</button>
+    </div>
+    <noscript><p>This page needs JavaScript to read its data.</p></noscript>
+
+    <section class="num-page" id="num-hypothesis" role="tabpanel" aria-labelledby="tab-hypothesis">
+      <p class="num-note">The rule was written down before any score was set against a culture or grammar value, and the test ran once. Its fingerprint is at the foot of this tab.</p>
+
+      <div class="num-verdict">
+        <p class="num-verdict-label">Verdict on the main test</p>
+        <p class="num-verdict-word" id="num-hyp-verdict" data-hyp="verdict">…</p>
+        <p class="num-verdict-why" id="num-hyp-why">
+          <span data-case="supported" hidden>Both yardsticks point the predicted way, and neither is likely to be chance.</span>
+          <span data-case="contradicted" hidden>Both yardsticks point the opposite way, and neither is likely to be chance.</span>
+          <span data-case="same_way" hidden>Both yardsticks lean <span data-dir="predicted" hidden>the predicted way</span><span data-dir="opposite" hidden>the opposite way</span>, but <span data-clears="neither" hidden>neither leans further than chance often goes</span><span data-clears="one" hidden>only one leans further than chance often goes</span>.</span>
+          <span data-case="split" hidden>The two yardsticks point different ways, so they don't back each other up.</span>
+        </p>
+      </div>
+
+      <ul class="num-tiles">
+        <li class="num-tile">
+          <span class="num-tile-label">Culture yardstick: individualism</span>
+          <span class="num-tile-value">ρ = <span id="num-hyp-rho" data-hyp="rho">…</span></span>
+          <span class="num-tile-sub">Rank correlation between the individualism score of a language's country and the language's cooperation score, across <span data-hyp="n">…</span> languages. The claim predicts a value below 0.</span>
+          <span class="num-tile-sub" data-dir-of="culture"><span data-dir="predicted" hidden>It leans the predicted way.</span><span data-dir="opposite" hidden>It leans the opposite way.</span> Shuffling the scores gives one at least this far from 0 in <b id="num-hyp-p-culture" data-hyp="p_culture">…</b> of tries.</span>
+        </li>
+        <li class="num-tile">
+          <span class="num-tile-label">Grammar yardstick: pronoun drop</span>
+          <span class="num-tile-value"><span id="num-hyp-share" data-hyp="share_won">…</span> of pairs</span>
+          <span class="num-tile-sub">Each of the <span data-hyp="n_drop">…</span> languages that can drop the subject pronoun, set against each of the <span data-hyp="n_required">…</span> that can't: the share of pairs where the first scores higher. The claim predicts more than half.</span>
+          <span class="num-tile-sub" data-dir-of="grammar"><span data-dir="predicted" hidden>It leans the predicted way.</span><span data-dir="opposite" hidden>It leans the opposite way.</span> Of all <span id="num-hyp-splits" data-hyp="splits">…</span> ways to split these languages into groups of the same sizes, <b id="num-hyp-p-grammar" data-hyp="p_grammar">…</b> are at least this uneven.</span>
+        </li>
+        <li class="num-tile">
+          <span class="num-tile-label">What it would take</span>
+          <span class="num-tile-value">ρ beyond ±<span id="num-hyp-crit" data-hyp="rho_crit">…</span></span>
+          <span class="num-tile-sub">With this few languages, only a correlation that strong clears the chance test, and the can-drop languages would have to win <span id="num-hyp-needed" data-hyp="pairs_needed">…</span> of <span id="num-hyp-pairs" data-hyp="pairs">…</span> pairs. A weaker real link could hide in a sample this size.</span>
+        </li>
+      </ul>
+
+      <h2 id="num-h-hyp-culture">Individualism and the cooperation score</h2>
+      <p class="quiet">Each mark is a tested language: the individualism score of the country where the map places it, against how many cooperation concepts it names compared with languages of its size. Above the dashed line means more than its size predicts. The claim predicts marks falling from left to right. Hollow rings show the other country picks, joined to the pick used.</p>
+      <div class="num-chart num-chart-hyp" id="num-hyp-scatter"></div>
+      <p class="quiet">● strong, ■ moderate evidence, ○ other country pick. Regional scores, because the map's country has none of its own: <span id="num-hyp-regions" data-hyp="regions">…</span>. Not tested, because their evidence is thin: <span id="num-hyp-thin" data-hyp="thin">…</span>.</p>
+
+      <div class="num-pair">
+        <section aria-labelledby="num-h-hyp-grammar">
+          <h2 id="num-h-hyp-grammar">Pronoun grammar and the score</h2>
+          <p class="quiet">The same scores, split by whether the language can leave out the subject pronoun (WALS feature 101A). The thick line is each group's median. The claim predicts the right-hand group sitting higher.</p>
+          <div class="num-chart num-chart-strip" id="num-hyp-strip"></div>
+          <p class="quiet">Left out of this yardstick: <span id="num-hyp-uncoded" data-hyp="uncoded">…</span> (not coded in WALS) and <span data-hyp="mixed">…</span> (mixed).</p>
+        </section>
+        <section aria-labelledby="num-h-hyp-chance">
+          <h2 id="num-h-hyp-chance">What chance alone gives</h2>
+          <p class="quiet">The chance test asks how often a random line-up does at least as well. Line-ups at least as extreme as the real result are in full ink, the rest are faint. The red line is the real result and the dashed one its mirror on the other side.</p>
+          <h3>Culture: the correlation in <span data-hyp="shuffles">…</span> shuffles</h3>
+          <div class="num-chart num-chart-null" id="num-hyp-null-culture"></div>
+          <h3>Grammar: pairs won in all <span data-hyp="splits">…</span> splits</h3>
+          <div class="num-chart num-chart-null" id="num-hyp-null-grammar"></div>
+        </section>
+      </div>
+
+      <h2 id="num-h-hyp-checks">Would other reasonable choices change it?</h2>
+      <p class="quiet">Only the main test decides the verdict. Each other row changes one choice and applies the same rule: the whole Community theme instead of the cooperation core; <span data-hyp="alts">…</span>; without English, the language of the glosses; the plain share instead of the size-fair score.</p>
+      <div class="scroll-x" tabindex="0" role="region" aria-label="The main test and four checks">
+        <table class="index-table num-checks">
+          <thead>
+            <tr>
+              <th scope="col">Test</th>
+              <th scope="col" class="num-right">Culture ρ</th>
+              <th scope="col" class="num-right">Chance p</th>
+              <th scope="col" class="num-right">Grammar: pairs won</th>
+              <th scope="col" class="num-right">Chance p</th>
+              <th scope="col">Verdict</th>
+            </tr>
+          </thead>
+          <tbody id="num-hyp-checks"></tbody>
+        </table>
+      </div>
+
+      <section id="num-hyp-words-section" aria-labelledby="num-h-hyp-words">
+        <h2 id="num-h-hyp-words">The words behind the score</h2>
+        <div class="num-controls">
+          <label class="index-field" for="num-hyp-pick">Language <select class="index-select" id="num-hyp-pick"></select></label>
+        </div>
+        <p class="num-summary" id="num-hyp-summary">…</p>
+        <div class="num-split num-hyp-split">
+          <div>
+            <p class="quiet">The bar is the share of each core subfield it names, and the tick the median of the tested languages. Pick a subfield to see its words.</p>
+            <div class="num-subs" id="num-hyp-subs"></div>
+          </div>
+          <div class="num-hyp-slot" id="num-hyp-detail-slot">
+            <div class="num-hyp-detail" id="num-hyp-detail">
+              <h3 id="num-hyp-sub-title">…</h3>
+              <ul class="num-words" id="num-hyp-words"></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <h2 id="num-h-hyp-all">Every language, with both yardsticks</h2>
+      <p class="quiet">Sorted by score. The inclusive or exclusive “we” (WALS 39A) and politeness in pronouns (WALS 45A) are here to read alongside, not tested. Greyed rows are not counted.</p>
+      <div class="scroll-x" tabindex="0" role="region" aria-label="Every language with its score and both yardsticks">
+        <table class="index-table num-hyp-table">
+          <thead>
+            <tr>
+              <th scope="col">Language</th>
+              <th scope="col" class="num-right">Score</th>
+              <th scope="col" class="num-right">Core named</th>
+              <th scope="col" class="num-right">Individualism</th>
+              <th scope="col">Hofstede row</th>
+              <th scope="col">Subject pronoun</th>
+              <th scope="col">“We” (39A)</th>
+              <th scope="col">Politeness (45A)</th>
+            </tr>
+          </thead>
+          <tbody id="num-hyp-table"></tbody>
+        </table>
+      </div>
+
+      <section class="num-limits" aria-labelledby="num-h-hyp-limits">
+        <h2 id="num-h-hyp-limits">What this can and can't show</h2>
+        <ul>
+          <li><b>A small sample.</b> With <span data-hyp="n">…</span> languages, only a strong link clears the chance test. Not settled means this data can't tell, not that there is no link.</li>
+          <li><b>Countries, not speakers.</b> Hofstede's scores describe countries, from IBM staff surveys around 1970 and later studies, and say nothing about any one speaker. <span data-hyp="regions">…</span> take regional scores, and newer estimates for countries the 2015 file leaves out are not used.</li>
+          <li><b>English glosses.</b> The index builds its concepts from English glosses. That favours English, and senses glossed only in their own language drop out: <b data-hyp="lost_fr">…</b> of French in-scope senses, <b data-hyp="lost_de">…</b> of German ones. Words for culture-specific ideas may be the likeliest to drop out, which would push this test toward not settled. The check without English is there for the English side of this.</li>
+          <li><b>One reading of cooperation.</b> The core is a choice, fixed before the test. The whole Community theme is a check on it, not a second chance.</li>
+          <li><b>Related languages.</b> Languages that share ancestors or neighbours share grammar and culture, so they aren't independent cases. Even a clear result would need a check that allows for language families.</li>
+          <li><b>Machine-classified.</b> Outside German's reviewed core, the index is machine-classified and checked by sample. When no word shows, the index has none so far; the language may well have one.</li>
+          <li><b>Correlation only.</b> Even a clear link would not show that culture shapes vocabulary, or the other way round.</li>
+        </ul>
+      </section>
+
+      <details class="index-details num-details num-method" id="num-hyp-method">
+        <summary>The rule as fixed, and how the test ran</summary>
+        <dl class="num-terms">
+          <dt>Claim</dt>
+          <dd>Languages of more community-minded cultures name more cooperation concepts than languages of more individualist cultures, beyond what dictionary size explains.</dd>
+          <dt>Cooperation core</dt>
+          <dd>The <span data-hyp="core_concepts">…</span> index concepts in <span data-hyp="core_subfields">…</span> subfields: <span id="num-hyp-subnames" data-hyp="subnames">…</span>.</dd>
+          <dt>Score</dt>
+          <dd>Core concepts named, divided by what languages of the same overall size usually name: a straight line fitted to the logarithms across the tested languages. Its slope is <span data-hyp="slope">…</span>, so the core grows almost exactly in step with size.</dd>
+          <dt>Culture yardstick</dt>
+          <dd>Hofstede individualism from the 2015 data matrix, for the country holding the language's point on the map, or the regional score where that country has none. Predicted: a rank correlation below 0.</dd>
+          <dt>Grammar yardstick</dt>
+          <dd>WALS 101A by Dryer (2013), matched by glottocode, else by ISO code. Can be dropped: subject affixes on the verb, or optional subject pronouns. Required: obligatory subject pronouns. Mixed or uncoded languages are left out. After Kashima and Kashima (1998), who tied pronoun drop to less individualist cultures. Predicted: the can-drop languages win more than half of all pairs.</dd>
+          <dt>Chance test</dt>
+          <dd>Culture: <span data-hyp="shuffles">…</span> shuffles of the scores, seed <span data-hyp="seed">…</span>. Grammar: every possible split of the languages into groups of the same sizes. Both two-sided.</dd>
+          <dt>Verdict</dt>
+          <dd>Supported if both yardsticks point the predicted way and both chance p values are below <span data-hyp="alpha">…</span>. Contradicted if both point the opposite way and clear the same bar. Not settled otherwise.</dd>
+          <dt>Checks</dt>
+          <dd>The whole Community theme (<span data-hyp="community_concepts">…</span> concepts) instead of the core; <span data-hyp="alts">…</span>; without English; the plain share instead of the size-fair score.</dd>
+        </dl>
+        <p class="quiet">Ran <span data-hyp="ran">…</span> on index version <span data-hyp="index_v">…</span>, under the rule with fingerprint <code id="num-hyp-fingerprint" data-hyp="fingerprint">…</code> (the start of its SHA-256). Individualism: <a href="https://geerthofstede.com/research-and-vsm/dimension-data-matrix/">Geert Hofstede's dimension data matrix</a>, file 6-dimensions-for-website-2015-08-16, used here for research. Grammar: <a href="https://wals.info">WALS Online</a>, Dryer and Haspelmath (eds.) 2013, CC BY 4.0.</p>
+      </details>
+    </section>
+
+    <section class="num-page" id="num-overview" role="tabpanel" aria-labelledby="tab-overview" hidden>
+      <p class="num-summary">Across <span id="num-langs">all</span> languages, how many concepts a language names mostly follows the size of its dictionary (r&nbsp;=&nbsp;<span id="num-r">…</span> on a log scale). So read each language by its shape, its gaps and what it gives, not by its total.</p>
+      <ul class="num-tiles">
+        <li class="num-tile">
+          <span class="num-tile-label">Languages in the index</span>
+          <span class="num-tile-value" id="num-t-langs">…</span>
+          <span class="num-tile-sub">Evidence: <span id="num-t-strong">…</span> strong, <span id="num-t-moderate">…</span> moderate, <span id="num-t-thin">…</span> thin</span>
+        </li>
+        <li class="num-tile">
+          <span class="num-tile-label">Concepts in the index</span>
+          <span class="num-tile-value" id="num-t-concepts">…</span>
+          <span class="num-tile-sub"><span id="num-t-six">…</span> in the six themes, <span id="num-t-rivalry">…</span> rivalry words kept apart</span>
+        </li>
+        <li class="num-tile">
+          <span class="num-tile-label">Dictionary senses read</span>
+          <span class="num-tile-value" id="num-t-senses">…</span>
+          <span class="num-tile-sub">from <span id="num-t-entries">…</span> Wiktionary entries</span>
+        </li>
+        <li class="num-tile">
+          <span class="num-tile-label">Concepts every language names</span>
+          <span class="num-tile-value" id="num-t-all">…</span>
+          <span class="num-tile-sub"><a href="#num-reach-section">See which</a></span>
+        </li>
+      </ul>
+
+      <h2>Who names what</h2>
+      <p class="quiet">The share of each theme's concepts that a language shows a word for, sorted by concepts named. Darker means more. Pick a language to see it on its own.</p>
+      <div class="scroll-x" tabindex="0" role="region" aria-label="Share of each theme named, per language">
+        <table class="index-table num-heat" id="num-heat">
+          <thead>
+            <tr>
+              <th scope="col">Language</th>
+              <th scope="col">Community</th>
+              <th scope="col">Relationships</th>
+              <th scope="col">Feelings</th>
+              <th scope="col">Respect</th>
+              <th scope="col">Nature and time</th>
+              <th scope="col">Knowledge</th>
+              <th scope="col" class="num-right">Concepts named</th>
+            </tr>
+          </thead>
+          <tbody id="num-heat-body"></tbody>
+        </table>
+      </div>
+      <p class="quiet">● strong, ■ moderate, ▲ thin evidence. Rivalry words count in no theme and are left out here.</p>
+
+      <div class="num-pair">
+        <section aria-labelledby="num-h-size">
+          <h2 id="num-h-size">Bigger dictionary, more concepts</h2>
+          <p class="quiet">Each mark is a language: senses read from its dictionary against concepts it names, both on log scales. The dashed line is the fit. A language above it names more than its dictionary size predicts.</p>
+          <div class="num-chart num-chart-scatter" id="num-scatter"></div>
+          <p class="quiet">● strong, ■ moderate, ▲ thin evidence (hollow)</p>
+        </section>
+        <section aria-labelledby="num-h-lost">
+          <h2 id="num-h-lost">Why some languages show fewer words</h2>
+          <p class="quiet">Each language's in-scope senses. Concepts are built from English glosses, so senses glossed only in the language itself stay out: <b id="num-lost-fr">…</b> for French, <b id="num-lost-de">…</b> for German. The figure on the right is that share.</p>
+          <ul class="num-legend">
+            <li><span class="num-sw seg-line"></span>In a concept</li>
+            <li><span class="num-sw seg-ink"></span>Gloss not in English</li>
+            <li><span class="num-sw seg-tint"></span>In no concept for another reason</li>
+          </ul>
+          <div class="num-chart num-chart-rows" id="num-placement"></div>
+        </section>
+      </div>
+
+      <div class="num-pair">
+        <section aria-labelledby="num-h-mix">
+          <h2 id="num-h-mix">Size aside, a similar mix</h2>
+          <p class="quiet">Of the concepts each language names in the six themes, the share in each. Nature and time leads everywhere because the index holds the most concepts there. The small differences between languages are the ones worth checking.</p>
+          <ul class="num-legend">
+            <li><span class="num-sw tile-community"></span>Community</li>
+            <li><span class="num-sw tile-relationships"></span>Relationships</li>
+            <li><span class="num-sw tile-feelings"></span>Feelings</li>
+            <li><span class="num-sw tile-respect"></span>Respect</li>
+            <li><span class="num-sw tile-nature-time"></span>Nature and time</li>
+            <li><span class="num-sw tile-knowledge"></span>Knowledge</li>
+          </ul>
+          <div class="num-chart num-chart-rows" id="num-mix"></div>
+        </section>
+        <section id="num-reach-section" aria-labelledby="num-h-reach">
+          <h2 id="num-h-reach">How widely concepts are shared</h2>
+          <p class="quiet">Concepts by the number of languages that name them. <b id="num-reach-one">…</b> are named by one language only, and <b id="num-reach-all">…</b> by every language:</p>
+          <div class="num-chart num-chart-bars" id="num-reach"></div>
+          <ul class="num-chips" id="num-universal"></ul>
+        </section>
+      </div>
+
+      <details class="index-details num-details">
+        <summary>How to read these numbers, and what is left out</summary>
+        <dl class="num-terms">
+          <dt>Concept</dt>
+          <dd>A group of similar dictionary senses, found bottom-up from their English glosses and named by a language model. <span id="num-auto">…</span> concepts have no reviewed name and use their most typical gloss as a label.</dd>
+          <dt>Theme</dt>
+          <dd>One of the six areas the site sorts concepts into: Community, Relationships, Feelings, Respect, Nature and time, Knowledge. Rivalry words are kept apart and count in no theme.</dd>
+          <dt>Named</dt>
+          <dd>The language shows at least one word for the concept in the index.</dd>
+          <dt>Gives and gaps</dt>
+          <dd>A give is a concept at most three languages name. A gap is a concept more than half the languages name and this one shows no word for. A gap describes the index, not the language.</dd>
+          <dt>Evidence grade</dt>
+          <dd>Strong needs enough in-scope senses, a good sample precision and at least a quarter of the candidates classified. Thin means a small dictionary or a weak sample.</dd>
+          <dt>Sample precision</dt>
+          <dd>How much of a checked sample of the language's senses was classified correctly. The sample was checked by Claude, not by a linguist or native speaker.</dd>
+        </dl>
+        <p class="quiet">Left out: the word lists themselves, which are on each profile and in the <a href="full-index.html">full index</a>; word status (everyday, learned and so on), because most senses count as everyday only because the dictionary gave no label; and rivalry words from the theme charts. How the index was built is in <a href="methods.html#full-index">Methods</a>.</p>
+      </details>
+    </section>
+
+    <section class="num-page" id="num-language" role="tabpanel" aria-labelledby="tab-language" hidden>
+      <div class="num-controls">
+        <label class="index-field" for="num-pick-lang">Language <select class="index-select" id="num-pick-lang"></select></label>
+        <label class="index-field" for="num-pick-vs">Compare with <select class="index-select" id="num-pick-vs"></select></label>
+      </div>
+      <p class="num-summary" id="num-summary"></p>
+
+      <h2>Where its words fall</h2>
+      <p class="quiet">Each corner is the share of that theme's concepts the language names; the outer ring is <span id="num-hex-scale">…</span>. A bigger dictionary makes every corner bigger, so compare the shapes.</p>
+      <div class="num-split">
+        <div>
+          <div id="num-hexagon"></div>
+          <ul class="series-legend" id="num-hex-legend" aria-label="Which line is which language"></ul>
+        </div>
+        <div class="scroll-x" tabindex="0" role="region" aria-label="Concepts named per theme">
+          <table class="index-table">
+            <thead><tr><th scope="col">Theme</th><th scope="col" id="num-th-a"></th><th scope="col" id="num-th-b"></th></tr></thead>
+            <tbody id="num-theme-body"></tbody>
+          </table>
+          <p class="quiet">Concepts named, and the share of the theme.</p>
+        </div>
+      </div>
+
+      <div class="num-pair">
+        <section aria-labelledby="num-h-gives">
+          <h2 id="num-h-gives">What it names that few others do</h2>
+          <p class="quiet"><b id="num-gives-total">…</b> concepts that this language and at most two others name. The clearest are below. They are leads, not findings: another language's word may sit in a gloss the index can't place.</p>
+          <div class="scroll-x" tabindex="0" role="region" aria-label="Concepts few other languages name">
+            <table class="index-table">
+              <thead><tr><th scope="col">Concept</th><th scope="col">Words</th><th scope="col" class="num-right">Languages</th></tr></thead>
+              <tbody id="num-gives"></tbody>
+            </table>
+          </div>
+        </section>
+        <section aria-labelledby="num-h-gaps">
+          <h2 id="num-h-gaps">What most languages name and it doesn't, so far</h2>
+          <p class="quiet"><b id="num-gaps-total">…</b> concepts that more than half of the languages name and this one shows no word for. For each gap the index checks why no word shows:</p>
+          <div class="num-reasons" id="num-reasons"></div>
+          <div class="scroll-x" tabindex="0" role="region" aria-label="Gaps">
+            <table class="index-table">
+              <thead><tr><th scope="col">Concept</th><th scope="col" class="num-right">Named by</th><th scope="col">Why no word shows</th></tr></thead>
+              <tbody id="num-gaps"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <div class="num-pair">
+        <section aria-labelledby="num-h-forms">
+          <h2 id="num-h-forms">How it names its concepts</h2>
+          <p class="quiet">Senses placed in concepts, by form. Form comes from rules on dictionary labels and is weakest for languages that write compounds solid, so read it as a rough guide.</p>
+          <ul class="num-legend">
+            <li><span class="num-sw seg-ink"></span>Single word</li>
+            <li><span class="num-sw seg-muted"></span>Compound</li>
+            <li><span class="num-sw seg-line"></span>Phrase</li>
+            <li><span class="num-sw seg-tint"></span>Idiom</li>
+          </ul>
+          <div class="num-chart num-chart-pair" id="num-forms"></div>
+        </section>
+        <section aria-labelledby="num-h-funnel">
+          <h2 id="num-h-funnel">From dictionary to concepts</h2>
+          <p class="quiet">Each step as a share of the senses read. The thick bar is the language, the thin one the comparison. Most senses are about other things and drop out at the first step.</p>
+          <div class="num-chart num-chart-funnel" id="num-funnel"></div>
+        </section>
+      </div>
+    </section>
+
+    <section class="num-page" id="num-core" role="tabpanel" aria-labelledby="tab-core" hidden>
+      <p class="num-summary">The reviewed core is a set of hand-picked concepts in German, English, Vietnamese and Quechua, where every entry names the reference it was checked in or says it is unverified. German's entries were checked against dictionaries such as DWDS and Duden (<span id="num-core-reviewed">…</span>). The other three are not reviewed yet and score on the simpler rule (a word counts fully, a phrase half), so their scores are not directly comparable with German's stricter ones.</p>
+
+      <h2>Core concepts named, per theme</h2>
+      <p class="quiet">Each cell: the concepts that earned points, of those counted for the language. A concept that comes from the language itself is shown on its profile but not counted, so the totals differ. The bar is the score, where a phrase counts half (for German also a regional, learned or specialist word).</p>
+      <div class="scroll-x" tabindex="0" role="region" aria-label="Core concepts named per theme">
+        <table class="index-table num-core-table">
+          <thead><tr id="num-core-head"></tr></thead>
+          <tbody id="num-core-body"></tbody>
+        </table>
+      </div>
+
+      <h2>What German lacks a plain word for, and who has one</h2>
+      <p class="quiet">The reviewed gaps: concepts where German has no positive everyday word while another core language does, with the German workarounds and why they fall short.</p>
+      <div class="num-gapcards" id="num-gapcards"></div>
+
+      <h2>What German gives</h2>
+      <p class="quiet">Core concepts German has a word for that at most one other core language has.</p>
+      <ul class="num-gives" id="num-core-gives"></ul>
+    </section>
+  </main>
+  <footer class="site-footer" id="site-footer"></footer>
+<script defer src="https://footer.c2-innovate.de/c2-footer.js?v=25" data-site="languages" data-theme="auto"></script>
+<script defer src="https://footer.c2-innovate.de/panda/panda.js"></script>
+</body>
+</html>

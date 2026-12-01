@@ -1,0 +1,117 @@
+# Word biography: spec section 5. Facts from research/german/01 and 02 and from the dictionary
+# pages fetched on the date below. Every `source` must appear in the sources list.
+id: gemeinschaft
+language: de
+checked: '2026-11-05'
+headword: Gemeinschaft (with Volksgemeinschaft)
+gloss: A community, a group of people who feel bound by something shared. Volksgemeinschaft, "people's community", is the Nazi-era compound.
+senses:
+- word: Gemeinschaft
+  text: A group of people or peoples who feel bound by something shared.
+  label: no label
+  dictionary: DWDS (eWDG 1967); checked 2026-11-05
+  date: Old High German gimeinscaf, 8th century
+  source: https://www.dwds.de/wb/Gemeinschaft
+- word: Gemeinschaft
+  text: Being together, a bond, as in "in Gemeinschaft mit".
+  label: no label
+  dictionary: DWDS (eWDG 1967); checked 2026-11-05
+  source: https://www.dwds.de/wb/Gemeinschaft
+- word: Gemeinschaft
+  text: An organised association; Duden adds alliances of states.
+  label: no label
+  dictionary: DWDS (eWDG 1967); Duden online; checked 2026-11-05
+  source: https://www.duden.de/rechtschreibung/Gemeinschaft
+- word: Volksgemeinschaft
+  text: A whole people bound by traits such as descent or shared aims.
+  label: häufig nationalsozialistisch; "in der Regel als unangemessen empfunden"
+  dictionary: DWDS (DWDS 2024); checked 2026-11-05
+  source: https://www.dwds.de/wb/Volksgemeinschaft
+timeline:
+- date: '1791'
+  event: Volksgemeinschaft is probably first used.
+  source: https://pure.uva.nl/ws/files/52177195/Volksgemeinschaft_zwischen_Bedeutungsvielfalt.pdf
+- date: Weimar years
+  event: Used especially by left-liberals.
+  source: https://pure.uva.nl/ws/files/52177195/Volksgemeinschaft_zwischen_Bedeutungsvielfalt.pdf
+- date: 24 Feb 1920
+  event: The NSDAP programme admits only people "of German blood" as Volksgenossen.
+  source: https://germanhistorydocs.org/de/die-weimarer-republik-1918-1933/programm-der-nationalsozialistischen-deutschen-arbeiterpartei-1920.pdf
+- date: '1937'
+  event: Volksgemeinschaft reaches 13.2 per million words in German books.
+  source: https://books.google.com/ngrams/json?content=Volksgemeinschaft,Kameradschaft,Gemeinschaft&year_start=1900&year_end=2019&corpus=de-2019&smoothing=3
+- date: '1950'
+  event: Volksgemeinschaft has fallen 82% from its peak. Gemeinschaft rose 7% from 1940 and kept rising until 1992.
+  source: https://books.google.com/ngrams/json?content=Volksgemeinschaft,Kameradschaft,Gemeinschaft&year_start=1900&year_end=2019&corpus=de-2019&smoothing=3
+- date: '1955'
+  event: René König dismisses Tönnies' categories, an instance of distrust among intellectuals.
+  source: https://elibrary.duncker-humblot.com/article/72019/download
+political_life:
+- value: regime use
+  note: Norbert Frei calls the Volksgemeinschaft a community of exclusion by definition.
+  source: https://www.bpb.de/veranstaltungen/reihen/konferenz-holocaustforschung/153999/terror-und-traum-die-gewesene-wirklichkeit-der-volksgemeinschaft/
+- value: legal codification
+  note: Article 1 of the Basic Law uses the word Gemeinschaft.
+  source: https://www.gesetze-im-internet.de/gg/art_1.html
+today:
+  status: everyday
+  frequency: Duden frequency 3 of 5; learner vocabulary at level B1 in DWDS. Volksgemeinschaft is status loaded.
+  note: Scherzberg (2022) still calls Gemeinschaft heavily tainted, yet it is in everyday use for associations and churches. No survey asks whether Germans feel it as loaded, and Eitz notes a word is loaded because it is perceived so.
+related:
+- word: Gemeinnutz
+  note: In point 24 of the 1920 programme. It gave way to Gemeinwohl and "Wohle der Allgemeinheit", the Basic Law's phrase.
+  source: https://www.gesetze-im-internet.de/gg/art_14.html
+- word: Solidargemeinschaft
+  note: The legal name for statutory health insurance, in § 1 SGB V.
+  source: https://www.gesetze-im-internet.de/sgb_5/__1.html
+- word: Community
+  note: The idea that the burden on Gemeinschaft pushes speakers to this loan is untested.
+  source: https://books.google.com/ngrams/json?content=Mitarbeitende%2CTeamwork%2CCommons%2CGemeing%C3%BCter%2CCommunity%2Cteilen&year_start=1946&year_end=2022&corpus=de&smoothing=3
+sources:
+- title: DWDS, Gemeinschaft (definitions and Pfeifer etymology)
+  url: https://www.dwds.de/wb/Gemeinschaft
+  via: checked
+  checked: '2026-11-05'
+- title: Duden online, Gemeinschaft
+  url: https://www.duden.de/rechtschreibung/Gemeinschaft
+  via: checked
+  checked: '2026-11-05'
+- title: DWDS, Volksgemeinschaft
+  url: https://www.dwds.de/wb/Volksgemeinschaft
+  via: checked
+  checked: '2026-11-05'
+- title: Volksgemeinschaft zwischen Bedeutungsvielfalt (University of Amsterdam repository)
+  url: https://pure.uva.nl/ws/files/52177195/Volksgemeinschaft_zwischen_Bedeutungsvielfalt.pdf
+  via: research/german/01
+- title: Norbert Frei, Terror und Traum (bpb)
+  url: https://www.bpb.de/veranstaltungen/reihen/konferenz-holocaustforschung/153999/terror-und-traum-die-gewesene-wirklichkeit-der-volksgemeinschaft/
+  via: research/german/01
+- title: Programme of the NSDAP, 24 Feb 1920 (German History in Documents)
+  url: https://germanhistorydocs.org/de/die-weimarer-republik-1918-1933/programm-der-nationalsozialistischen-deutschen-arbeiterpartei-1920.pdf
+  via: research/german/01
+- title: Google Books Ngram, Volksgemeinschaft, Kameradschaft, Gemeinschaft, 1900–2019
+  url: https://books.google.com/ngrams/json?content=Volksgemeinschaft,Kameradschaft,Gemeinschaft&year_start=1900&year_end=2019&corpus=de-2019&smoothing=3
+  via: research/german/01
+- title: Kroll (1959) on René König (1955)
+  url: https://elibrary.duncker-humblot.com/article/72019/download
+  via: research/german/01
+- title: Scherzberg (2022)
+  url: https://theologie-geschichte.de/ojs2/index.php/tg_beihefte/article/download/1225/1550
+  via: research/german/01
+- title: Eitz, Belastete Wörter (bpb)
+  url: https://www.bpb.de/themen/parteien/sprache-und-politik/42742/belastete-woerter/?p=all
+  via: research/german/01
+- title: Grundgesetz, Art. 1
+  url: https://www.gesetze-im-internet.de/gg/art_1.html
+  via: research/german/01
+- title: Grundgesetz, Art. 14
+  url: https://www.gesetze-im-internet.de/gg/art_14.html
+  via: research/german/01
+- title: SGB V, § 1
+  url: https://www.gesetze-im-internet.de/sgb_5/__1.html
+  via: research/german/02
+- title: Google Books Ngram, Commons, Community and others, 1946–2022
+  url: https://books.google.com/ngrams/json?content=Mitarbeitende%2CTeamwork%2CCommons%2CGemeing%C3%BCter%2CCommunity%2Cteilen&year_start=1946&year_end=2022&corpus=de&smoothing=3
+  via: research/german/02
+confidence: medium
+confidence_note: The dictionary facts are firm, but no study measures how loaded the word feels.

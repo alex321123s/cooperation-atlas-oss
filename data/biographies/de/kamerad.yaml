@@ -1,0 +1,104 @@
+# Word biography: spec section 5. Facts from research/german/01 and from the dictionary and law
+# pages fetched on the date below. Every `source` must appear in the sources list.
+id: kamerad
+language: de
+checked: '2026-11-05'
+headword: Kamerad and Kameradschaft
+gloss: A Kamerad is someone you are bound to by shared work, school or service; Kameradschaft is that bond, and also a group of such people.
+senses:
+- word: Kamerad
+  text: A person closely bound to you by shared circumstances, such as going to school together.
+  label: no label
+  dictionary: DWDS (eWDG 1969, DWDS 2023); Duden online has no label either; checked 2026-11-05
+  date: Borrowed in the 16th century
+  source: https://www.dwds.de/wb/Kamerad
+- word: Kamerad
+  text: A member of a military or similar formation, especially a volunteer fire brigade.
+  label: no label
+  dictionary: DWDS (eWDG 1969, DWDS 2023); checked 2026-11-05
+  source: https://www.dwds.de/wb/Kamerad
+- word: Kameradschaft
+  text: A relationship of trust and mutual help between people bound by shared circumstances.
+  label: no label
+  dictionary: DWDS (eWDG 1969); Duden online has no label either; checked 2026-11-05
+  date: 17th century
+  source: https://www.dwds.de/wb/Kameradschaft
+timeline:
+- date: 16th century
+  event: German military language borrows the word from French.
+  source: https://www.dwds.de/wb/Kamerad
+- date: Thirty Years' War
+  event: Kamerad becomes a common word.
+  source: https://www.dwds.de/wb/Kamerad
+- date: 17th century
+  event: Kameradschaft appears, meaning friendship and bond.
+  source: https://www.dwds.de/wb/Kameradschaft
+- date: '1950'
+  event: Kameradschaft stands 62% below its peak of 1936–41 in German books.
+  source: https://books.google.com/ngrams/json?content=Volksgemeinschaft,Kameradschaft,Gemeinschaft&year_start=1900&year_end=2019&corpus=de-2019&smoothing=3
+- date: After 1992
+  event: After the bans of 1992, neo-Nazis reorganise as "Kameradschaften".
+  source: https://www.kas.de/de/web/extremismus/rechtsextremismus/neonazi-kameradschaften
+political_life:
+- value: regime use
+  note: Its book curve rose and fell with Nazi-coded terms. Curves count spellings, not senses.
+  source: https://books.google.com/ngrams/json?content=Volksgemeinschaft,Kameradschaft,Gemeinschaft&year_start=1900&year_end=2019&corpus=de-2019&smoothing=3
+- value: legal codification
+  note: § 12 Soldatengesetz obliges soldiers to stand by each other in need and danger.
+  source: https://www.gesetze-im-internet.de/sg/__12.html
+- value: branding
+  note: Neo-Nazi groups took the word as the name for their organisations.
+  source: https://www.kas.de/de/web/extremismus/rechtsextremismus/neonazi-kameradschaften
+today:
+  status: loaded
+  frequency: Duden frequency 3 of 5 for Kamerad, 2 of 5 for Kameradschaft.
+  note: Split by context. It is a legal duty for soldiers and a norm in volunteer fire brigades, yet the DWDS collocates of Kameradschaft are dominated by braun, neonazistisch and rechtsextrem while its definitions stay neutral.
+related:
+- word: camerata
+  note: The word's Italian source, a group sharing a room.
+  source: https://www.duden.de/rechtschreibung/Kamerad
+- word: Genosse
+  note: Duden and DWDS both gloss its older sense with Kamerad.
+  source: https://www.duden.de/rechtschreibung/Genosse
+- word: Gefährte
+  note: DWDS points to this word from Kamerad.
+  source: https://www.dwds.de/wb/Kamerad
+- word: Kollege
+  note: The everyday word for the person you work beside.
+  source: https://www.dwds.de/wb/Kollege
+sources:
+- title: DWDS, Kamerad (definitions and Pfeifer etymology)
+  url: https://www.dwds.de/wb/Kamerad
+  via: checked
+  checked: '2026-11-05'
+- title: DWDS, Kameradschaft
+  url: https://www.dwds.de/wb/Kameradschaft
+  via: checked
+  checked: '2026-11-05'
+- title: Duden online, Kamerad
+  url: https://www.duden.de/rechtschreibung/Kamerad
+  via: checked
+  checked: '2026-11-05'
+- title: Duden online, Kameradschaft
+  url: https://www.duden.de/rechtschreibung/Kameradschaft
+  via: checked
+  checked: '2026-11-05'
+- title: Duden online, Genosse
+  url: https://www.duden.de/rechtschreibung/Genosse
+  via: checked
+  checked: '2026-11-05'
+- title: Soldatengesetz, § 12
+  url: https://www.gesetze-im-internet.de/sg/__12.html
+  via: checked
+  checked: '2026-11-05'
+- title: DWDS, Kollege
+  url: https://www.dwds.de/wb/Kollege
+  via: research/german/02
+- title: Konrad-Adenauer-Stiftung, Neonazi-Kameradschaften
+  url: https://www.kas.de/de/web/extremismus/rechtsextremismus/neonazi-kameradschaften
+  via: research/german/01
+- title: Google Books Ngram, Volksgemeinschaft, Kameradschaft, Gemeinschaft, 1900–2019
+  url: https://books.google.com/ngrams/json?content=Volksgemeinschaft,Kameradschaft,Gemeinschaft&year_start=1900&year_end=2019&corpus=de-2019&smoothing=3
+  via: research/german/01
+confidence: medium
+confidence_note: The dictionary and legal facts are firm, but how loaded the word feels has not been measured.

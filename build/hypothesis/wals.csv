@@ -1,0 +1,27 @@
+code;wals_id;wals_name;matched_by;39A;45A;101A
+de;ger;German;glottocode;No inclusive/exclusive;Binary politeness distinction;Obligatory pronouns in subject position
+en;eng;English;glottocode;No inclusive/exclusive;No politeness distinction;Obligatory pronouns in subject position
+fr;fre;French;glottocode;No inclusive/exclusive;Binary politeness distinction;Obligatory pronouns in subject position
+es;spa;Spanish;glottocode;No inclusive/exclusive;Binary politeness distinction;Subject affixes on verb
+pt;por;Portuguese;glottocode;not coded;Binary politeness distinction;Subject affixes on verb
+it;ita;Italian;glottocode;not coded;Binary politeness distinction;Subject affixes on verb
+ru;rus;Russian;glottocode;No inclusive/exclusive;Binary politeness distinction;Obligatory pronouns in subject position
+zh;mnd;Mandarin;glottocode;Inclusive/exclusive;Binary politeness distinction;Optional pronouns in subject position
+ja;jpn;Japanese;glottocode;No inclusive/exclusive;Pronouns avoided for politeness;Optional pronouns in subject position
+ko;kor;Korean;glottocode;No inclusive/exclusive;Pronouns avoided for politeness;Optional pronouns in subject position
+hi;hin;Hindi;glottocode;No inclusive/exclusive;Multiple politeness distinctions;not coded
+ar;ams;Arabic (Modern Standard);glottocode;not coded;not coded;not coded
+tr;tur;Turkish;glottocode;No inclusive/exclusive;Binary politeness distinction;Subject affixes on verb
+id;ind;Indonesian;ISO 639-3;Inclusive/exclusive;Pronouns avoided for politeness;Obligatory pronouns in subject position
+sw;swa;Swahili;glottocode;No inclusive/exclusive;No politeness distinction;Subject affixes on verb
+qu;qcu;Quechua (Cuzco);glottocode;not coded;not coded;not coded
+no;nor;Norwegian;glottocode;not coded;Binary politeness distinction;Obligatory pronouns in subject position
+ga;iri;Irish;glottocode;No inclusive/exclusive;No politeness distinction;Mixed
+zu;zul;Zulu;glottocode;No inclusive/exclusive;No politeness distinction;Subject affixes on verb
+tl;tag;Tagalog;glottocode;Inclusive/exclusive;Multiple politeness distinctions;not coded
+vi;vie;Vietnamese;glottocode;'We' the same as 'I';Pronouns avoided for politeness;Optional pronouns in subject position
+mi;mao;Maori;glottocode;Inclusive/exclusive;No politeness distinction;Optional pronouns in subject position
+haw;haw;Hawaiian;glottocode;not coded;No politeness distinction;Optional pronouns in subject position
+jv;jav;Javanese;glottocode;not coded;not coded;not coded
+iu;iql;Inuktitut (Quebec-Labrador);glottocode;not coded;not coded;not coded
+fi;fin;Finnish;glottocode;No inclusive/exclusive;Binary politeness distinction;Mixed

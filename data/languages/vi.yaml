@@ -1,0 +1,485 @@
+language: Vietnamese
+code: vi
+group: collaborative
+entries:
+- concept: unpaid-community-work-day
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: reciprocal-labour-exchange
+  form: word
+  text: tổ đổi công
+  literal: labour-exchange team
+  example: Các nông dân trong làng lập một tổ đổi công để thu hoạch lúa.
+  practice: Farmers take turns helping each other with farm work, exchanging labour without pay (per VDict).
+  audio: ''
+  source: 'VDict, s.v. tổ đổi công: https://vdict.com/t%E1%BB%95%20%C4%91%E1%BB%95i%20c%C3%B4ng,2,0,0.html'
+  confidence: medium
+- concept: common-land
+  form: word
+  text: công điền
+  literal: ''
+  example: Chế độ công điền.
+  audio: ''
+  source: 'Wiktionary (vi), s.v. công điền: https://vi.wiktionary.org/wiki/c%C3%B4ng_%C4%91i%E1%BB%81n'
+  confidence: medium
+- concept: mutual-aid-in-crisis
+  form: word
+  text: tương trợ
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'Wiktionary (en), s.v. tương trợ: https://en.wiktionary.org/wiki/t%C6%B0%C6%A1ng_tr%E1%BB%A3'
+  confidence: medium
+- concept: pooling-money-for-a-cause
+  form: word
+  text: quyên góp
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'Wiktionary (en), s.v. quyên góp: https://en.wiktionary.org/wiki/quy%C3%AAn_g%C3%B3p'
+  confidence: medium
+- concept: person-through-others
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: cooperative-business
+  form: word
+  text: hợp tác xã
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'Wiktionary (en), s.v. hợp tác xã: https://en.wiktionary.org/wiki/h%E1%BB%A3p_t%C3%A1c_x%C3%A3'
+  confidence: medium
+- concept: rivalry-competition
+  form: word
+  text: cạnh tranh
+  literal: ''
+  example: Các công ty cạnh tranh với nhau giành thị trường.
+  audio: ''
+  source: 'Wiktionary (en), s.v. cạnh tranh: https://en.wiktionary.org/wiki/c%E1%BA%A1nh_tranh'
+  confidence: medium
+- concept: neighbour-success-envy
+  form: word
+  text: ghen tị
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'Wiktionary (en), s.v. ghen tị: https://en.wiktionary.org/wiki/ghen_t%E1%BB%8B'
+  confidence: medium
+- concept: sharing-out-harvest
+  form: word
+  text: chia
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'Wiktionary (en), s.v. chia: https://en.wiktionary.org/wiki/chia'
+  confidence: medium
+- concept: older-sibling-address
+  form: word
+  text: anh, chị
+  literal: ''
+  example: anh hai
+  audio: ''
+  source: 'Wiktionary (en), s.v. anh: https://en.wiktionary.org/wiki/anh; Wiktionary (en), s.v. chị: https://en.wiktionary.org/wiki/ch%E1%BB%8B; WALS Online, feature 45A, Vietnamese: "Pronouns avoided for politeness": https://wals.info/valuesets/45A-vie'
+  confidence: high
+- concept: younger-sibling
+  form: word
+  text: em
+  literal: ''
+  example: thằng em của em
+  audio: ''
+  source: 'Wiktionary (en), s.v. em: https://en.wiktionary.org/wiki/em'
+  confidence: medium
+- concept: extended-family-unit
+  form: word
+  text: đại gia đình
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'Wiktionary (en), s.v. đại gia đình: https://en.wiktionary.org/wiki/%C4%91%E1%BA%A1i_gia_%C4%91%C3%ACnh'
+  confidence: medium
+- concept: kinship-belonging
+  form: word
+  text: bà con
+  literal: ''
+  example: Bà con vì tổ tiên, không phải vì tiền, vì gạo.
+  audio: ''
+  source: 'Hồ Ngọc Đức (ed.) 2003, Việt–Việt, via Wiktionary (vi), s.v. bà con: https://vi.wiktionary.org/wiki/b%C3%A0_con; Wiktionary (en), s.v. bà con: https://en.wiktionary.org/wiki/b%C3%A0_con'
+  confidence: medium
+- concept: in-group-out-group
+  form: word
+  text: người nhà, người ngoài
+  literal: ''
+  example: Vợ chồng cãi nhau, người ngoài chê cười.
+  audio: ''
+  source: 'Wiktionary (en), s.v. người nhà: https://en.wiktionary.org/wiki/ng%C6%B0%E1%BB%9Di_nh%C3%A0; Hồ Ngọc Đức (ed.) 2003, Việt–Việt, via Wiktionary (vi), s.v. người ngoài: https://vi.wiktionary.org/wiki/ng%C6%B0%E1%BB%9Di_ngo%C3%A0i'
+  confidence: medium
+- concept: close-friend-vs-acquaintance
+  form: word
+  text: bạn thân, người quen
+  literal: ''
+  example: Linh là một người bạn thân của tôi.
+  audio: ''
+  source: 'Wiktionary (en), s.v. bạn thân: https://en.wiktionary.org/wiki/b%E1%BA%A1n_th%C3%A2n; Wiktionary (en), s.v. người quen: https://en.wiktionary.org/wiki/ng%C6%B0%E1%BB%9Di_quen'
+  confidence: medium
+- concept: child-in-laws-parents
+  form: word
+  text: thông gia, sui gia
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'Wiktionary (en), s.v. thông gia: https://en.wiktionary.org/wiki/th%C3%B4ng_gia; Wiktionary (en), s.v. sui gia: https://en.wiktionary.org/wiki/sui_gia'
+  confidence: medium
+- concept: people-you-eat-with
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: neighbour-as-obligation
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: guest-host-bond
+  form: word
+  text: hiếu khách
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'Wiktionary (en), s.v. hiếu khách: https://en.wiktionary.org/wiki/hi%E1%BA%BFu_kh%C3%A1ch'
+  confidence: medium
+- concept: joy-at-misfortune
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: longing-for-far-places
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: sheltered-warmth
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: cosy-togetherness
+  form: word
+  text: ấm cúng
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'Wiktionary (en), s.v. ấm cúng: https://en.wiktionary.org/wiki/%E1%BA%A5m_c%C3%BAng'
+  confidence: medium
+- concept: longing-for-the-lost
+  form: word
+  text: hoài niệm
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'Wiktionary (en), s.v. hoài niệm: https://en.wiktionary.org/wiki/ho%C3%A0i_ni%E1%BB%87m'
+  confidence: medium
+- concept: shame-before-group
+  form: word
+  text: mất mặt
+  literal: ''
+  example: làm mất mặt
+  audio: ''
+  source: 'Wiktionary (en), s.v. mất mặt: https://en.wiktionary.org/wiki/m%E1%BA%A5t_m%E1%BA%B7t'
+  confidence: medium
+- concept: pride-in-group
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: sadness-at-transience
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: obligation-of-gratitude
+  form: word
+  text: ơn nghĩa
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'Wiktionary (en), s.v. ơn nghĩa: https://en.wiktionary.org/wiki/%C6%A1n_ngh%C4%A9a'
+  confidence: medium
+- concept: embarrassment-for-others
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: formal-informal-you
+  form: word
+  text: anh, chị, em, bác
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'WALS Online, feature 45A, Vietnamese: "Pronouns avoided for politeness": https://wals.info/valuesets/45A-vie; Wiktionary (en), s.v. bác: https://en.wiktionary.org/wiki/b%C3%A1c'
+  confidence: high
+- concept: humble-i
+  form: word
+  text: con, cháu, em
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'Wiktionary (en), s.v. con: https://en.wiktionary.org/wiki/con; Wiktionary (en), s.v. cháu: https://en.wiktionary.org/wiki/ch%C3%A1u'
+  confidence: medium
+- concept: speech-levels
+  form: word
+  text: xưng hô
+  literal: ''
+  example: Trong doanh nghiệp, có đồng nghiệp lớn tuổi và đồng nghiệp nhỏ tuổi, xưng hô bằng chú cháu.
+  audio: ''
+  source: 'Wiktionary (en), s.v. xưng hô: https://en.wiktionary.org/wiki/x%C6%B0ng_h%C3%B4'
+  confidence: medium
+- concept: seniority-by-age
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: face-dignity
+  form: word
+  text: thể diện
+  literal: ''
+  example: làm mất thể diện gia đình
+  audio: ''
+  source: 'Wiktionary (en), s.v. thể diện: https://en.wiktionary.org/wiki/th%E1%BB%83_di%E1%BB%87n'
+  confidence: medium
+- concept: deference-to-elders
+  form: word
+  text: kính lão, lễ phép
+  literal: ''
+  example: Học trò phải giữ lễ phép.
+  audio: ''
+  source: 'Hồ Ngọc Đức (ed.) 2003, Việt–Việt, via Wiktionary (vi), s.v. kính lão: https://vi.wiktionary.org/wiki/k%C3%ADnh_l%C3%A3o; Hồ Ngọc Đức (ed.) 2003, Việt–Việt, via Wiktionary (vi), s.v. lễ phép: https://vi.wiktionary.org/wiki/l%E1%BB%85_ph%C3%A9p'
+  confidence: medium
+- concept: honouring-a-guest
+  form: word
+  text: quý khách
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'Wiktionary (en), s.v. quý khách: https://en.wiktionary.org/wiki/qu%C3%BD_kh%C3%A1ch'
+  confidence: medium
+- concept: title-instead-of-name
+  form: word
+  text: thầy
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'Wiktionary (en), s.v. thầy: https://en.wiktionary.org/wiki/th%E1%BA%A7y'
+  confidence: medium
+- concept: inclusive-exclusive-we
+  form: word
+  text: chúng ta, chúng tôi
+  literal: ''
+  example: Tháng sau chúng ta kết hôn. Không phải "chúng ta". "Chúng tôi" mới đúng.
+  audio: ''
+  source: 'Wiktionary (en), s.v. chúng ta: https://en.wiktionary.org/wiki/ch%C3%BAng_ta; Wiktionary (en), s.v. chúng tôi: https://en.wiktionary.org/wiki/ch%C3%BAng_t%C3%B4i; WALS 39A disagrees: https://wals.info/valuesets/39A-vie gives ''We'' the same as ''I'''
+  confidence: medium
+- concept: self-lowering-apology
+  form: word
+  text: tạ lỗi
+  literal: ''
+  example: Bần đạo quả thật rất thô lỗ, xin tạ lỗi ở đây.
+  audio: ''
+  source: 'Wiktionary (en), s.v. tạ lỗi: https://en.wiktionary.org/wiki/t%E1%BA%A1_l%E1%BB%97i'
+  confidence: medium
+- concept: end-of-working-day
+  form: word
+  text: tan tầm, tan ca
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'Wiktionary (en), s.v. tan tầm: https://en.wiktionary.org/wiki/tan_t%E1%BA%A7m; Wiktionary (vi), s.v. tan ca: https://vi.wiktionary.org/wiki/tan_ca'
+  confidence: medium
+- concept: evening-red-sky
+  form: word
+  text: ráng
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'Wiktionary (en), s.v. ráng: https://en.wiktionary.org/wiki/r%C3%A1ng'
+  confidence: medium
+- concept: named-meal-rest-times
+  form: word
+  text: giờ ngọ
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'Hồ Ngọc Đức (ed.) 2003, Việt–Việt, via Wiktionary (vi), s.v. giờ ngọ: https://vi.wiktionary.org/wiki/gi%E1%BB%9D_ng%E1%BB%8D'
+  confidence: medium
+- concept: seasons-beyond-four
+  form: word
+  text: mùa mưa, mùa gặt
+  literal: ''
+  example: Mùa này mùa mưa.
+  audio: ''
+  source: 'Wiktionary (en), s.v. mùa mưa: https://en.wiktionary.org/wiki/m%C3%B9a_m%C6%B0a; Hồ Ngọc Đức (ed.) 2003, Việt–Việt, via Wiktionary (vi), s.v. mùa gặt: https://vi.wiktionary.org/wiki/m%C3%B9a_g%E1%BA%B7t'
+  confidence: medium
+- concept: landscape-directions
+  form: word
+  text: xuôi
+  literal: ''
+  example: về xuôi
+  audio: ''
+  source: 'Wiktionary (en), s.v. xuôi: https://en.wiktionary.org/wiki/xu%C3%B4i'
+  confidence: medium
+- concept: group-rest-day
+  form: word
+  text: ngày nghỉ
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'Wiktionary (en), s.v. ngày nghỉ: https://en.wiktionary.org/wiki/ng%C3%A0y_ngh%E1%BB%89'
+  confidence: medium
+- concept: before-dawn
+  form: word
+  text: tinh mơ, tinh sương
+  literal: ''
+  example: Ra đi từ tinh mơ.
+  audio: ''
+  source: 'Hồ Ngọc Đức (ed.) 2003, Việt–Việt, via Wiktionary (vi), s.v. tinh mơ: https://vi.wiktionary.org/wiki/tinh_m%C6%A1; Wiktionary (en), s.v. tinh mơ: https://en.wiktionary.org/wiki/tinh_m%C6%A1'
+  confidence: medium
+- concept: moonlight-on-water
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: day-after-tomorrow
+  form: word
+  text: ngày kia, ngày mốt
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'Hồ Ngọc Đức (ed.) 2003, Việt–Việt, via Wiktionary (vi), s.v. ngày kia: https://vi.wiktionary.org/wiki/ng%C3%A0y_kia; Wiktionary (en), s.v. ngày kia: https://en.wiktionary.org/wiki/ng%C3%A0y_kia; Wiktionary (en), s.v. mốt: https://en.wiktionary.org/wiki/m%E1%BB%91t'
+  confidence: high
+- concept: past-seen-as-ahead
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: seen-with-own-eyes
+  form: word
+  text: tận mắt
+  literal: ''
+  example: chứng kiến thiên tai tận mắt
+  audio: ''
+  source: 'Wiktionary (en), s.v. tận mắt: https://en.wiktionary.org/wiki/t%E1%BA%ADn_m%E1%BA%AFt'
+  confidence: medium
+- concept: heard-from-others
+  form: word
+  text: tiếng đồn, nghe đồn
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'Wiktionary (en), s.v. tiếng đồn: https://en.wiktionary.org/wiki/ti%E1%BA%BFng_%C4%91%E1%BB%93n; Hồ Ngọc Đức (ed.) 2003, Việt–Việt, via Wiktionary (vi), s.v. nghe đồn: https://vi.wiktionary.org/wiki/nghe_%C4%91%E1%BB%93n'
+  confidence: medium
+- concept: inferred-from-evidence
+  form: word
+  text: hình như
+  literal: ''
+  example: Hình như nó mới phẫu thuật thẩm mĩ hay sao í.
+  audio: ''
+  source: 'Wiktionary (en), s.v. hình như: https://en.wiktionary.org/wiki/h%C3%ACnh_nh%C6%B0'
+  confidence: medium
+- concept: supposedly
+  form: word
+  text: nghe nói
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'Wiktionary (en), s.v. nghe nói: https://en.wiktionary.org/wiki/nghe_n%C3%B3i'
+  confidence: medium
+- concept: probably
+  form: word
+  text: có lẽ
+  literal: ''
+  example: Có lẽ hắn chưa biết bố hắn vô tù.
+  audio: ''
+  source: 'Wiktionary (en), s.v. có lẽ: https://en.wiktionary.org/wiki/c%C3%B3_l%E1%BA%BD'
+  confidence: medium
+- concept: common-knowledge
+  form: word
+  text: thường thức
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'Hồ Ngọc Đức (ed.) 2003, Việt–Việt, via Wiktionary (vi), s.v. thường thức: https://vi.wiktionary.org/wiki/th%C6%B0%E1%BB%9Dng_th%E1%BB%A9c'
+  confidence: medium
+- concept: not-mine-to-know
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: teaching-by-an-elder
+  form: word
+  text: dạy dỗ
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'Wiktionary (vi), s.v. dạy dỗ: https://vi.wiktionary.org/wiki/d%E1%BA%A1y_d%E1%BB%97'
+  confidence: medium
+- concept: shared-saying
+  form: word
+  text: tục ngữ
+  literal: ''
+  example: tục ngữ có câu […]
+  audio: ''
+  source: 'Wiktionary (en), s.v. tục ngữ: https://en.wiktionary.org/wiki/t%E1%BB%A5c_ng%E1%BB%AF'
+  confidence: medium
+- concept: tacit-know-how
+  form: word
+  text: bí quyết
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'Wiktionary (en), s.v. bí quyết: https://en.wiktionary.org/wiki/b%C3%AD_quy%E1%BA%BFt'
+  confidence: medium

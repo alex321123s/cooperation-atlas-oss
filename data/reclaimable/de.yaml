@@ -1,0 +1,191 @@
+# Reclaimable words: spec section 6. Shown on the German profile, never scored.
+# Facts from research/german/01 and 02 and from the pages read on the date below. A source with
+# via: checked was read in the run that wrote this file. `reviving` says plainly when nobody was
+# found reviving a word.
+language: de
+checked: '2026-11-05'
+intro: These German words are dormant, regional or tainted, and each still points to a way of working together. A word can help bring a practice back, so this list shows who is taking them up again, and says so where we found nobody. It is not scored.
+items:
+- id: gemeinwerk
+  word: Gemeinwerk
+  biography: gemeinwerk
+  gloss: Unpaid shared work for a municipality or a cooperative.
+  status: regional
+  variety: CH
+  condition: regional
+  why: Duden labels it "schweizerisch" and DWDS marks it CH, so it stays in Switzerland. Germany has no positive, everyday, nationwide noun for such a day. The word is also not simply voluntary, since Swiss newspaper examples in DWDS show people obliged to it.
+  reviving: The Stiftung Landschaftsschutz Schweiz ran a study from 2019 to 2021 on a "neues Gemeinwerk", meaning new partnerships with local and outside volunteers, because traditional local bodies can hardly manage landscape care any more. The notice for a Berner Fachhochschule panel on 12 March 2026 speaks of a turn back towards voluntary work. In Valais the word still means the yearly shared upkeep of irrigation channels.
+  practice: A shared work day that people join by choice.
+  note: That the word could travel beyond Switzerland is this atlas's own suggestion, taken from the apply spec. We found no source showing it happening in Germany.
+  confidence: medium
+  sources:
+  - title: Duden online, Gemeinwerk
+    url: https://www.duden.de/rechtschreibung/Gemeinwerk
+    via: research/german/02
+  - title: DWDS, Gemeinwerk
+    url: https://www.dwds.de/wb/Gemeinwerk
+    via: checked
+    checked: '2026-11-05'
+  - title: Stiftung Landschaftsschutz Schweiz, Neues Gemeinwerk zum Erhalt der Kulturlandschaft
+    url: https://www.sl-fp.ch/de/stiftung-landschaftsschutz-schweiz/dokumentation/neues-gemeinwerk-333.html
+    via: checked
+    checked: '2026-11-05'
+  - title: Berner Fachhochschule, Gemeinschaftswerke und heutige Herausforderungen (12 Mar 2026)
+    url: https://www.bfh.ch/wirtschaft/de/aktuell/fachveranstaltungen/gemeinschaftswerke-und-heutige-herausforderungen/
+    via: checked
+    checked: '2026-11-05'
+  - title: Traditionelle Bewässerung, LOW Letter 2020 (BORIS, University of Bern)
+    url: https://boris.unibe.ch/151563/1/2020_LOW_Letter_Traditionelle_Bewa_sserung.pdf
+    via: research/german/02
+- id: allmende
+  word: Allmende
+  biography: allmende
+  gloss: Land a community holds and uses in common.
+  status: historical
+  variety: DE
+  condition: dormant
+  why: DWDS still labels it "veraltet". The phrase "Tragik der Allmende", the German name for Hardin's argument, also tied the word to ruin.
+  reviving: The commons movement. Helfrich and Stein argued in 2011 that Hardin described the tragedy of a no man's land, not of an Allmende, and they used Gemeingüter, Allmende and Commons interchangeably. DWDS's collocates now include digital. An exhibition in Bern in March 2026 was called "Almenden – Gemeinschaftlich handeln".
+  practice: Holding and looking after a resource together, under rules the users set.
+  note: The revival mostly went to the loan. Helfrich and Bollier (2019) rejected every German candidate as too narrow and kept "Commons", which was about 7 times as frequent as "Allmende" in German books by 2022, a count that includes English names like Creative Commons.
+  confidence: medium
+  sources:
+  - title: DWDS, Allmende
+    url: https://www.dwds.de/wb/Allmende
+    via: research/german/02
+  - title: Helfrich and Stein, Was sind Gemeingüter? (bpb, Aus Politik und Zeitgeschichte, 5 Jul 2011)
+    url: https://www.bpb.de/apuz/33206/was-sind-gemeingueter-essay
+    via: checked
+    checked: '2026-11-05'
+  - title: Helfrich and Bollier (2019), sample pages
+    url: https://www.degruyterbrill.com/publication/isbn/9783839445303/downloadAsset/9783839445303_Leseprobe.pdf
+    via: research/german/02
+  - title: Google Books Ngram, Commons and others, 1946–2022
+    url: https://books.google.com/ngrams/json?content=Mitarbeitende%2CTeamwork%2CCommons%2CGemeing%C3%BCter%2CCommunity%2Cteilen&year_start=1946&year_end=2022&corpus=de&smoothing=3
+    via: research/german/02
+  - title: Berner Fachhochschule, event page naming the exhibition
+    url: https://www.bfh.ch/wirtschaft/de/aktuell/fachveranstaltungen/gemeinschaftswerke-und-heutige-herausforderungen/
+    via: checked
+    checked: '2026-11-05'
+- id: kollaboration
+  word: Kollaboration (neutral sense)
+  biography: kollaboration
+  gloss: Working together, above all in science, art and software.
+  status: learned
+  variety: DE
+  condition: tainted
+  why: The first sense in DWDS and Duden is working with the wartime enemy, and that sense spread in German only after 1945. The neutral sense comes second, labelled "selten, bildungssprachlich" in DWDS and "bildungssprachlich" in Duden. Kollaborateur has no neutral sense in any of the three dictionaries checked.
+  reviving: 'Three groups. Science: Wiktionary lists Forscherkollaboration and Mensch-Roboter-Kollaboration under the neutral sense, which it leaves unlabelled. Art and civic life: Mark Terkessidis''s book Kollaboration (2015) has a chapter on collaborative art and calls citizens collaborators "im positiven Sinne". Software: Kollaborationssoftware is a name for group-work programs (Wikipedia, tertiary), and DWDS''s computed companions of kollaborativ include Software and Plattform.'
+  practice: Making something jointly, as one process, rather than dividing up the labour.
+  note: In German books "in Kollaboration mit" overtook "Kollaboration mit dem Feind" between 2015 and 2019. Curves like this count spellings, not senses. The status here is that of the neutral sense; the word as a whole is loaded.
+  confidence: medium
+  sources:
+  - title: DWDS, Kollaboration
+    url: https://www.dwds.de/wb/Kollaboration
+    via: research/german/01
+  - title: Duden online, Kollaboration
+    url: https://www.duden.de/rechtschreibung/Kollaboration
+    via: research/german/01
+  - title: Duden online, Kollaborateur
+    url: https://www.duden.de/rechtschreibung/Kollaborateur
+    via: research/german/01
+  - title: Wiktionary, Kollaboration
+    url: https://de.wiktionary.org/wiki/Kollaboration
+    via: checked
+    checked: '2026-11-05'
+  - title: Terkessidis, Kollaboration (Suhrkamp 2015), book page
+    url: https://www.schweitzer-online.de/en/buch/Terkessidis/Kollaboration/9783518126868/A23923009/
+    via: checked
+    checked: '2026-11-05'
+  - title: Wikipedia, Kollaborative Software
+    url: https://de.wikipedia.org/wiki/Kollaborationssoftware
+    via: checked
+    checked: '2026-11-05'
+  - title: DWDS, kollaborativ
+    url: https://www.dwds.de/wb/kollaborativ
+    via: checked
+    checked: '2026-11-05'
+  - title: Organisational psychology on Kooperation and Kollaboration
+    url: https://link.springer.com/content/pdf/10.1007/s11612-024-00729-5.pdf
+    via: research/german/01
+  - title: Google Books Ngram, Kollaboration phrases, 1946–2022
+    url: https://books.google.com/ngrams/json?content=in%20Kollaboration%20mit%2CKollaboration%20mit%20dem%20Feind%2Cinternationale%20Kollaboration&year_start=1946&year_end=2022&corpus=de&smoothing=3
+    via: research/german/01
+- id: notnachbar
+  word: Notnachbar and Nachbarschaft duties
+  gloss: The nearest neighbour, who had set duties at births, weddings and deaths, and the neighbourhood groups that owed each other help.
+  status: regional
+  variety: Münsterland; Kruft (Rhineland)
+  condition: regional
+  why: The word is local. DWDS has only a computer-generated form entry for Notnachbar and Duden has no page. DWDS's senses of Nachbarschaft do not include a group with duties. In Lembeck, north of Dorsten, the Notnachbar fetched the midwife, registered the child and told neighbours, priest and gravedigger of a death; the village's account is in the past tense.
+  reviving: We found nobody reviving the word. It is kept up, not brought back. In Dorsten-Hervest a neighbourhood association founded around 1910, with about 260 families, still pays out at a death, and the Notnachbar picks the coffin bearers. In Kruft the Nachbarschaften, traced back to 1842, still carry coffins in many cases, and they have added neighbourly help, the care of chapels and flower-bed sponsorships. They are open to everyone, whatever their age, sex, origin or religion.
+  practice: Neighbours who owe each other set help in a crisis.
+  confidence: medium
+  sources:
+  - title: Dorsten-Lexikon, Beerdigungswesen (Wolf Stegemann)
+    url: http://www.dorsten-lexikon.de/beerdigungswesen/
+    via: checked
+    checked: '2026-11-05'
+  - title: Lembeck.de, Alte Sitten und Bräuche (from Lembecker Geschichten, 1984)
+    url: https://lembeck.de/lembeck-von-a-bis-z/alte-sitten-und-braeuche
+    via: checked
+    checked: '2026-11-05'
+  - title: St. Antoni Bruderschaft Nottuln, Totenbrauchtum (Hans-Peter Boer)
+    url: https://www.antoni-bruderschaft.de/totenbrauchtum
+    via: checked
+    checked: '2026-11-05'
+  - title: Ortsgemeinde Kruft, Nachbarschaften Kruft (brochure)
+    url: https://ortsgemeinde-kruft.de/wp-content/uploads/2023/11/Broschu_re-Nachbarschaften-Kruft_neu_pdf.pdf
+    via: checked
+    checked: '2026-11-05'
+  - title: DWDS, Notnachbar
+    url: https://www.dwds.de/wb/Notnachbar
+    via: checked
+    checked: '2026-11-05'
+  - title: DWDS, Nachbarschaft
+    url: https://www.dwds.de/wb/Nachbarschaft
+    via: checked
+    checked: '2026-11-05'
+- id: rocknstubn
+  word: Rocknstubn
+  gloss: A winter evening in the spinning room, where the village young met to work, sing and dance.
+  status: historical
+  variety: Upper Franconia
+  condition: dormant
+  why: The custom was over by the end of the 19th century, or at the latest by the start of the Second World War. The district heritage officer Rüdiger Bauriedel names radio, television and the spread of cotton as the causes, not bans.
+  reviving: Landkreis Bayreuth held its first Rocknstubn in 2000, in the town hall of Pottenstein, as an evening of music, song, stories and poems, and had reached 19 events by December 2018. Elsewhere, costume and garden clubs and church circles had taken up such evenings since the 1950s as part of keeping customs.
+  practice: Neighbours spending a winter evening together, making music and telling stories.
+  note: Our source dates from 2018, and we found no later dates for these evenings.
+  confidence: medium
+  sources:
+  - title: Sonntagsblatt, Bayreuth lässt Tradition der Rocknstubn wieder aufleben (Sandra Blaß-Frisch, 28 Dec 2018)
+    url: https://www.sonntagsblatt.de/artikel/bayern/bayreuth-laesst-tradition-der-rocknstubn-wieder-aufleben
+    via: checked
+    checked: '2026-11-05'
+- id: zusammenhelfen
+  word: zusammenhelfen
+  gloss: To help one another, to take something on together.
+  status: regional
+  variety: AT
+  condition: regional
+  why: Duden labels it "österreichisch", and DWDS has no dictionary entry for it. Everyday German in Germany names acts of help instead, such as mit anpacken or aushelfen.
+  reviving: We found nobody reviving the word as such. Duden gives it as Austrian usage with no label of age. It also names an institution. "ZusammenHelfen in OÖ", run by the association dieziwi with the Land Oberösterreich, links volunteers, initiatives and municipalities that help refugees.
+  practice: Helping each other with a job that is too big for one household, as in Duden's example of rebuilding a house.
+  note: The examples DWDS extracts by machine include the Süddeutsche Zeitung (1996 to 2000), so the verb is not confined to Austrian print.
+  confidence: medium
+  sources:
+  - title: Duden online, zusammenhelfen
+    url: https://www.duden.de/rechtschreibung/zusammenhelfen
+    via: checked
+    checked: '2026-11-05'
+  - title: DWDS, zusammenhelfen
+    url: https://www.dwds.de/wb/zusammenhelfen
+    via: checked
+    checked: '2026-11-05'
+  - title: Tips, Ukraine-Hilfe (Karin Seyringer, 10 Mar 2022)
+    url: https://www.tips.at/nachrichten/linz/land-leute/560346-ukraine-hilfe-wo-freiwillige-sich-vernetzen-und-helfen-koennen
+    via: checked
+    checked: '2026-11-05'
+  - title: Duden online, Hand (mit anpacken and other idioms)
+    url: https://www.duden.de/rechtschreibung/Hand
+    via: research/german/02

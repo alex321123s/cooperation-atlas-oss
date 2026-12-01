@@ -1,0 +1,818 @@
+language: German
+code: de
+group: major
+reviewed: true
+reviewed_on: '2026-11-05'
+entries:
+- concept: unpaid-community-work-day
+  form: word
+  text: Gemeinwerk
+  literal: common work
+  example: Am Samstag treffen sich alle zum Gemeinwerk am Dorfbrunnen.
+  audio: ''
+  source: 'DWDS, s.v. Gemeinwerk: https://www.dwds.de/wb/Gemeinwerk; Duden, s.v. Gemeinwerk: https://www.duden.de/rechtschreibung/Gemeinwerk'
+  confidence: high
+  naming: regional
+  status: regional
+  variety: CH
+  dictionary: 'DWDS (Duden GWDS 1999, DWDS 2021): "CH"; Duden online: "schweizerisch", frequency 1 of 5; checked 2026-11-05'
+  biography: gemeinwerk
+  gap_note: No positive, everyday, nationwide noun in Germany. The workarounds are regional, an event name, tied to the GDR, or compulsory.
+  alternatives:
+  - text: Rama dama
+    naming: regional
+    status: regional
+    variety: BY
+    note: '"We''re cleaning up", from 29 Oct 1949, when more than 7,500 Munich volunteers cleared war rubble (tertiary source).'
+    source: https://en.wikipedia.org/wiki/Rama_dama
+  - text: Subbotnik
+    naming: loan
+    status: historical
+    variety: GDR
+    note: Direct loan from Russian. DWDS and Duden label it "DDR". Officially voluntary, but with real pressure (tertiary source).
+    source: 'DWDS (eWDG 1976): https://www.dwds.de/wb/Subbotnik; Duden: https://www.duden.de/rechtschreibung/Subbotnik; https://www.bpb.de/themen/parteien/sprache-und-politik/42769/sprache-und-sprachgebrauch-in-der-ddr/'
+  - text: Hand- und Spanndienste
+    naming: legal
+    status: legal
+    variety: BY, Baden-Württemberg
+    note: 'Compulsory, not voluntary: municipal law still allows it (BayGO Art. 24, GemO BW § 10).'
+    source: https://www.gesetze-bayern.de/Content/Document/BayGO-24; https://lxgesetze.de/gemo/10
+  - text: Dreck-weg-Tag
+    naming: regional
+    status: regional
+    variety: Düsseldorf
+    note: The name of one city's event, not a common noun. It drew more than 17,000 volunteers in 2025.
+    source: https://www.ddorf-aktuell.de/?p=137638
+- concept: reciprocal-labour-exchange
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'research/german/02, "The two real gaps": https://www.th-nuernberg.de/fileadmin/thn_forschung-innovation/FORSCHUNGSDATENBLAETTER/SENIORENGESELLSCHAFT/Seniorengenossenschaften.pdf; https://www.vr.de/privatkunden/themenwelten/wohnen-immobilien/sanieren-modernisieren/muskelhypothek.html'
+  confidence: medium
+  naming: none
+  dictionary: 'DWDS and Duden, checked 2026-11-05: Tauschring and Muskelhypothek have DWDS pages without a definition and no Duden entry'
+  gap_note: No folk word for strictly reciprocal labour exchange, only descriptions. The workarounds name a phrase, an institution or a banking term, not the practice.
+  alternatives:
+  - text: Hilfe auf Gegenseitigkeit
+    naming: phrase
+    note: Descriptive phrase, used by senior cooperatives.
+    source: https://www.th-nuernberg.de/fileadmin/thn_forschung-innovation/FORSCHUNGSDATENBLAETTER/SENIORENGESELLSCHAFT/Seniorengenossenschaften.pdf
+  - text: Tauschring
+    naming: compound
+    note: An institution (a local exchange ring), not the exchange itself. DWDS has corpus examples but no definition; no Duden entry.
+    source: https://www.dwds.de/wb/Tauschring
+  - text: Muskelhypothek
+    naming: compound
+    status: specialist
+    note: 'Banking term: own building work counted as equity. DWDS marks it "fig." in its synonym list; no Duden entry.'
+    source: https://www.vr.de/privatkunden/themenwelten/wohnen-immobilien/sanieren-modernisieren/muskelhypothek.html; https://www.dwds.de/wb/Muskelhypothek
+- concept: common-land
+  form: word
+  text: Allmende
+  literal: ''
+  example: Die Kühe weiden auf der Allmende.
+  audio: ''
+  source: 'DWDS, s.v. Allmende: https://www.dwds.de/wb/Allmende'
+  confidence: high
+  naming: word
+  status: historical
+  dictionary: 'DWDS (eWDG 1967): "veraltet"; Duden online: no label; checked 2026-11-05'
+  biography: allmende
+  note: 'DWDS still labels it "veraltet", while its collocates now include digital: the commons movement has revived the word.'
+  alternatives:
+  - text: Gemeindeland
+    naming: compound
+    note: DWDS has corpus examples but no definition; no Duden entry.
+    source: https://www.dwds.de/wb/Gemeindeland
+  - text: Gemeingut
+    naming: compound
+    status: learned
+    note: 'Duden: "gehoben"; DWDS 2026: no label. Means anything open to all, not only land.'
+    source: https://www.duden.de/rechtschreibung/Gemeingut; https://www.dwds.de/wb/Gemeingut
+  - text: Commons
+    naming: loan
+    status: borrowed
+    note: Kept by Helfrich & Bollier (2019), who found every German candidate too narrow. No DWDS article.
+    source: https://www.degruyterbrill.com/publication/isbn/9783839445303/downloadAsset/9783839445303_Leseprobe.pdf
+- concept: mutual-aid-in-crisis
+  form: word
+  text: Nachbarschaftshilfe
+  literal: neighbourhood help
+  example: Nach dem Hochwasser funktionierte die Nachbarschaftshilfe sofort.
+  audio: ''
+  source: 'DWDS, s.v. Nachbarschaftshilfe: https://www.dwds.de/wb/Nachbarschaftshilfe'
+  confidence: high
+  naming: legal
+  status: everyday
+  dictionary: 'DWDS (eWDG 1974): no label; Duden online: no label, frequency 2 of 5; checked 2026-11-05'
+  note: 'Everyday and legal: in federal law it appears mainly as an exemption from undeclared-work rules (https://www.gesetze-im-internet.de/schwarzarbg_2004/__1.html).'
+- concept: pooling-money-for-a-cause
+  form: word
+  text: zusammenlegen
+  literal: lay together
+  example: Die Kollegen legten für ein Geburtstagsgeschenk zusammen.
+  audio: ''
+  source: 'DWDS, s.v. zusammenlegen, sense 3: https://www.dwds.de/wb/zusammenlegen; Duden, s.v. zusammenlegen, sense 5: https://www.duden.de/rechtschreibung/zusammenlegen'
+  confidence: high
+  naming: word
+  status: everyday
+  dictionary: 'DWDS (eWDG 1977), sense 3: no label; Duden online, sense 5: no label; checked 2026-11-05'
+  alternatives:
+  - text: Spendenaktion
+    naming: compound
+    status: everyday
+    note: 'A charity drive: a partial match.'
+    source: 'DWDS (eWDG 1976): https://www.dwds.de/wb/Spendenaktion; Duden: https://www.duden.de/rechtschreibung/Spendenaktion'
+- concept: person-through-others
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'DWDS: no article for Ubuntu (https://www.dwds.de/wb/Ubuntu); Mitmenschlichkeit has no definition (https://www.dwds.de/wb/Mitmenschlichkeit)'
+  confidence: medium
+  naming: none
+  dictionary: 'DWDS, checked 2026-11-05: no article for Ubuntu; Mitmenschlichkeit has corpus examples only'
+- concept: cooperative-business
+  form: word
+  text: Genossenschaft
+  literal: ''
+  example: Die Bäckerei gehört einer Genossenschaft.
+  audio: ''
+  source: 'DWDS, s.v. Genossenschaft: https://www.dwds.de/wb/Genossenschaft'
+  confidence: high
+  naming: legal
+  status: everyday
+  dictionary: 'DWDS (eWDG 1967): no label; Duden online: no label, frequency 2 of 5; checked 2026-11-05'
+  biography: genosse
+  note: 'Everyday and legal: § 1 GenG defines it (https://www.gesetze-im-internet.de/geng/__1.html).'
+- concept: rivalry-competition
+  form: word
+  text: Wettbewerb, Konkurrenz
+  literal: ''
+  example: Der Wettbewerb zwischen den Dörfern ist hart.
+  audio: ''
+  source: 'DWDS, s.v. Wettbewerb: https://www.dwds.de/wb/Wettbewerb; DWDS, s.v. Konkurrenz: https://www.dwds.de/wb/Konkurrenz'
+  confidence: high
+  naming: word
+  status: everyday
+  dictionary: 'DWDS (DWDS 2024; eWDG 1969): no label on the main senses; checked 2026-11-05'
+- concept: neighbour-success-envy
+  form: word
+  text: Missgunst, Neid
+  literal: ill-granting
+  example: Ihr neues Auto weckte die Missgunst der Nachbarn.
+  audio: ''
+  source: 'DWDS, s.v. Missgunst: https://www.dwds.de/wb/Missgunst; DWDS, s.v. Neid: https://www.dwds.de/wb/Neid'
+  confidence: high
+  naming: word
+  status: everyday
+  dictionary: 'DWDS (eWDG 1974): no label on either word; checked 2026-11-05'
+  note: Both name envy in general, not envy of a neighbour in particular.
+- concept: sharing-out-harvest
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'DWDS, s.v. Aufteilung: https://www.dwds.de/wb/Aufteilung'
+  confidence: medium
+  naming: none
+  dictionary: 'DWDS (eWDG 1967): Aufteilung means "Verteilung" of anything; checked 2026-11-05'
+  gap_note: 'No word of its own: Aufteilung is generic and does not name the concept.'
+  alternatives:
+  - text: Aufteilung
+    naming: word
+    status: everyday
+    note: 'Generic: any division (DWDS: Vermögen, Boden, Beute). Scores 0.'
+    source: https://www.dwds.de/wb/Aufteilung
+- concept: older-sibling-address
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'DWDS, s.v. Bruder: https://www.dwds.de/wb/Bruder; DWDS, s.v. Schwester: https://www.dwds.de/wb/Schwester'
+  confidence: medium
+  naming: none
+  dictionary: 'DWDS (eWDG 1967, 1976), checked 2026-11-05: no use of Bruder or Schwester as an address for an older sibling'
+  note: 'Bruder and Schwester as forms of address exist, but not for a sibling: DWDS gives general and nursing uses.'
+- concept: younger-sibling
+  form: phrase
+  text: jüngerer Bruder, jüngere Schwester
+  literal: younger brother, younger sister
+  example: Das ist mein jüngerer Bruder.
+  audio: ''
+  source: 'DWDS, s.v. Bruder: https://www.dwds.de/wb/Bruder; DWDS, s.v. Schwester: https://www.dwds.de/wb/Schwester'
+  confidence: medium
+  naming: phrase
+  status: everyday
+  dictionary: 'DWDS (eWDG 1967, 1976): listed only among example adjectives; checked 2026-11-05'
+  match: generic
+  note: A free combination of adjective and noun, not a fixed phrase, so it scores 0.
+- concept: extended-family-unit
+  form: word
+  text: Großfamilie
+  literal: big family
+  example: Sie wuchs in einer Großfamilie auf.
+  audio: ''
+  source: 'DWDS, s.v. Großfamilie: https://www.dwds.de/wb/Gro%C3%9Ffamilie; Duden, s.v. Großfamilie: https://www.duden.de/rechtschreibung/Groszfamilie'
+  confidence: high
+  naming: compound
+  status: specialist
+  dictionary: 'Duden online: "Soziologie", frequency 2 of 5; DWDS (eWDG 1969): "historisch"; checked 2026-11-05'
+  note: Both dictionaries mark it (Duden "Soziologie", DWDS "historisch").
+- concept: kinship-belonging
+  form: word
+  text: Verwandtschaft
+  literal: ''
+  example: Zu Weihnachten kommt die ganze Verwandtschaft.
+  audio: ''
+  source: 'DWDS, s.v. Verwandtschaft: https://www.dwds.de/wb/Verwandtschaft'
+  confidence: high
+  naming: word
+  status: everyday
+  dictionary: 'DWDS (eWDG 1977): no label on senses 1 and 2; checked 2026-11-05'
+  match: partial
+  note: 'Partial match: it covers kin only, not the belonging they give.'
+- concept: in-group-out-group
+  form: word
+  text: Eigengruppe, Fremdgruppe
+  literal: own group, foreign group
+  example: Menschen bewerten die Eigengruppe oft besser als die Fremdgruppe.
+  audio: ''
+  source: 'DWDS, s.v. Eigengruppe: https://www.dwds.de/wb/Eigengruppe; DWDS, s.v. Fremdgruppe: https://www.dwds.de/wb/Fremdgruppe'
+  confidence: high
+  naming: compound
+  status: specialist
+  dictionary: 'DWDS (DWDS 2020): "besonders Soziologie, Psychologie" on both; no Duden entry; checked 2026-11-05'
+- concept: close-friend-vs-acquaintance
+  form: word
+  text: Freund, Bekannter
+  literal: ''
+  example: Er ist kein Freund, nur ein Bekannter.
+  audio: ''
+  source: 'DWDS, s.v. Freund: https://www.dwds.de/wb/Freund; DWDS, s.v. Bekannte: https://www.dwds.de/wb/Bekannter; Duden, s.v. Bekannter: https://www.duden.de/rechtschreibung/Bekannter'
+  confidence: high
+  naming: word
+  status: everyday
+  dictionary: 'DWDS (eWDG 1967, DWDS 2023): no label on the main senses; Duden online: Bekannter, frequency 3 of 5; checked 2026-11-05'
+- concept: child-in-laws-parents
+  form: word
+  text: Gegenschwiegereltern
+  literal: counter-parents-in-law
+  example: Unsere Gegenschwiegereltern kommen zu Besuch.
+  audio: ''
+  source: 'DWDS, s.v. Gegenschwiegereltern: https://www.dwds.de/wb/Gegenschwiegereltern; Duden, s.v. Gegenschwiegereltern: https://www.duden.de/rechtschreibung/Gegenschwiegereltern'
+  confidence: high
+  naming: compound
+  status: regional
+  dictionary: 'Duden online: "landschaftlich", no frequency shown; DWDS (Duden GWDS 1999, DWDS 2024): no label; checked 2026-11-05'
+  note: Duden names no region. Counted as regional, following its label.
+- concept: people-you-eat-with
+  form: word
+  text: Tischgesellschaft
+  literal: table company
+  example: Die ganze Tischgesellschaft stieß an.
+  audio: ''
+  source: 'DWDS, s.v. Tischgesellschaft: https://www.dwds.de/wb/Tischgesellschaft'
+  confidence: high
+  naming: compound
+  status: learned
+  dictionary: 'DWDS (Duden GWDS 1999, DWDS 2017): no label; Duden online: no label, frequency 1 of 5; checked 2026-11-05'
+  note: No register label; counted as rare from Duden's frequency of 1 of 5. Names a group at one table, not a lasting circle.
+- concept: neighbour-as-obligation
+  form: word
+  text: Notnachbar, Nachbarschaften
+  literal: emergency neighbour, neighbourhoods
+  example: Der Notnachbar organisierte die Beerdigung.
+  audio: ''
+  source: http://www.dorsten-lexikon.de/beerdigungswesen/; https://ortsgemeinde-kruft.de/wp-content/uploads/2023/11/Broschu_re-Nachbarschaften-Kruft_neu_pdf.pdf
+  confidence: medium
+  naming: regional
+  status: regional
+  variety: Münsterland; Kruft (Rhineland)
+  dictionary: 'DWDS, checked 2026-11-05: Notnachbar is not in its lexical sources; attested in regional sources only'
+  note: The Notnachbar announced a death and organised the funeral; the Nachbarschaften of Kruft (since 1842) still provide pallbearers.
+- concept: guest-host-bond
+  form: word
+  text: Gastfreundschaft
+  literal: guest friendship
+  example: Wir danken euch für eure Gastfreundschaft.
+  audio: ''
+  source: 'DWDS, s.v. Gastfreundschaft: https://www.dwds.de/wb/Gastfreundschaft'
+  confidence: high
+  naming: compound
+  status: everyday
+  dictionary: 'DWDS (eWDG 1967): no label; checked 2026-11-05'
+  match: partial
+  note: 'Partial match: DWDS defines what the host gives, not a bond running both ways.'
+- concept: joy-at-misfortune
+  form: word
+  text: Schadenfreude
+  literal: harm joy
+  example: Er grinste voller Schadenfreude.
+  audio: ''
+  source: 'DWDS, s.v. Schadenfreude: https://www.dwds.de/wb/Schadenfreude'
+  confidence: high
+  naming: compound
+  status: everyday
+  dictionary: 'DWDS (eWDG 1974): no label; checked 2026-11-05'
+- concept: longing-for-far-places
+  form: word
+  text: Fernweh
+  literal: far ache
+  example: Im Winter packt mich das Fernweh.
+  audio: ''
+  source: 'DWDS, s.v. Fernweh: https://www.dwds.de/wb/Fernweh'
+  confidence: high
+  naming: compound
+  status: everyday
+  dictionary: 'DWDS (eWDG 1967): no label; checked 2026-11-05'
+- concept: sheltered-warmth
+  form: word
+  text: Geborgenheit
+  literal: shelteredness
+  example: Bei ihrer Großmutter fand sie Geborgenheit.
+  audio: ''
+  source: 'DWDS, s.v. Geborgenheit: https://www.dwds.de/wb/Geborgenheit'
+  confidence: high
+  naming: word
+  status: everyday
+  dictionary: 'DWDS (Wahrig and DWDS 2017): no label; checked 2026-11-05'
+- concept: cosy-togetherness
+  form: word
+  text: Gemütlichkeit
+  literal: ''
+  example: Am Kamin herrschte Gemütlichkeit.
+  audio: ''
+  source: 'DWDS, s.v. Gemütlichkeit: https://www.dwds.de/wb/Gem%C3%BCtlichkeit; Duden, s.v. Gemütlichkeit, sense 1: https://www.duden.de/rechtschreibung/Gemuetlichkeit'
+  confidence: high
+  naming: word
+  status: everyday
+  dictionary: 'Duden online, sense 1 ("zwanglose Geselligkeit"): no label, frequency 2 of 5; DWDS (eWDG 1967): no label on the main sense; checked 2026-11-05'
+- concept: longing-for-the-lost
+  form: word
+  text: Wehmut
+  literal: ''
+  example: Mit Wehmut denkt sie an ihre Heimat zurück.
+  audio: ''
+  source: 'DWDS, s.v. Wehmut: https://www.dwds.de/wb/Wehmut'
+  confidence: high
+  naming: word
+  status: everyday
+  dictionary: 'DWDS (eWDG 1977): no label on the sense; "gehoben" only on one example; checked 2026-11-05'
+- concept: shame-before-group
+  form: word
+  text: Schande
+  literal: ''
+  example: Das brachte Schande über die Familie.
+  audio: ''
+  source: 'DWDS, s.v. Schande: https://www.dwds.de/wb/Schande'
+  confidence: high
+  naming: word
+  status: everyday
+  dictionary: 'DWDS (eWDG 1974): no label on the sense; checked 2026-11-05'
+- concept: pride-in-group
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'DWDS: https://www.dwds.de/wb/Wir-Gef%C3%BChl; https://www.dwds.de/wb/Nationalstolz; https://www.dwds.de/wb/Korpsgeist; https://www.dwds.de/wb/Gruppenstolz'
+  confidence: medium
+  naming: none
+  dictionary: 'DWDS, checked 2026-11-05: Gruppenstolz is not in its lexical sources; the closest words each cover something else'
+  alternatives:
+  - text: Wir-Gefühl
+    naming: compound
+    status: everyday
+    note: A sense of belonging together, not pride.
+    source: 'DWDS (Duden GWDS 1999): https://www.dwds.de/wb/Wir-Gef%C3%BChl'
+  - text: Nationalstolz
+    naming: compound
+    status: everyday
+    note: Pride in a nation only.
+    source: 'DWDS (Duden GWDS 1999): https://www.dwds.de/wb/Nationalstolz'
+  - text: Korpsgeist
+    naming: word
+    status: loaded
+    note: 'DWDS: "abwertend" (sense 1), "veraltet" (sense 2).'
+    source: 'DWDS (eWDG 1969): https://www.dwds.de/wb/Korpsgeist'
+- concept: sadness-at-transience
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+  naming: none
+  dictionary: 'DWDS, checked 2026-11-05: Vergänglichkeit has no definition; Wehmut and Weltschmerz are defined differently'
+  note: 'Needs checking: no dictionary settles whether German has a word for this.'
+- concept: obligation-of-gratitude
+  form: word
+  text: Dankesschuld
+  literal: debt of thanks
+  example: Ich empfinde ihr gegenüber eine tiefe Dankesschuld.
+  audio: ''
+  source: 'DWDS, s.v. Dankesschuld: https://www.dwds.de/wb/Dankesschuld; Duden, s.v. Dankesschuld: https://www.duden.de/rechtschreibung/Dankesschuld'
+  confidence: high
+  naming: compound
+  status: learned
+  dictionary: 'Duden online: "gehoben", frequency 1 of 5; DWDS (eWDG 1967): "gehoben"; checked 2026-11-05'
+- concept: embarrassment-for-others
+  form: word
+  text: Fremdscham
+  literal: foreign shame
+  example: Bei der Rede empfand ich Fremdscham.
+  audio: ''
+  source: 'DWDS, s.v. Fremdscham: https://www.dwds.de/wb/Fremdscham; Duden, s.v. Fremdscham: https://www.duden.de/rechtschreibung/Fremdscham'
+  confidence: high
+  naming: compound
+  status: everyday
+  dictionary: 'DWDS (DWDS 2026): "umgangssprachlich"; Duden online: "Psychologie", frequency 1 of 5; checked 2026-11-05'
+- concept: formal-informal-you
+  form: word
+  text: du, Sie
+  literal: ''
+  example: Sollen wir uns duzen oder siezen?
+  audio: ''
+  source: 'DWDS, s.v. siezen: https://www.dwds.de/wb/siezen; DWDS, s.v. duzen: https://www.dwds.de/wb/duzen; WALS Online, feature 45A, German: "Binary politeness distinction": https://wals.info/valuesets/45A-ger'
+  confidence: high
+  naming: word
+  status: everyday
+  dictionary: 'DWDS (eWDG 1976; Duden GWDS 1999): no label; WALS 45A; checked 2026-11-05'
+- concept: humble-i
+  form: phrase
+  text: meine Wenigkeit
+  literal: my littleness
+  example: Eingeladen waren der Chef, zwei Kollegen und meine Wenigkeit.
+  audio: ''
+  source: 'DWDS, s.v. Wenigkeit: https://www.dwds.de/wb/Wenigkeit; Duden, s.v. Wenigkeit: https://www.duden.de/rechtschreibung/Wenigkeit'
+  confidence: high
+  naming: phrase
+  status: everyday
+  dictionary: 'DWDS (DWDS, 25.01.2021): "drückt besondere Bescheidenheit aus"; Duden online: "umgangssprachlich scherzhaft"; checked 2026-11-05'
+  note: Was listed as none; the dictionaries give this fixed phrase. Duden marks it as jocular.
+  gap_note: A fixed phrase, not a word, and Duden marks it as jocular.
+- concept: speech-levels
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'WALS Online, feature 45A, German: "Binary politeness distinction": https://wals.info/valuesets/45A-ger'
+  confidence: medium
+  naming: none
+  dictionary: 'WALS 45A, checked 2026-11-05: German has a two-way distinction in pronouns'
+  note: German has du and Sie, not levels that change with rank.
+- concept: seniority-by-age
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'DWDS: https://www.dwds.de/wb/Dienstalter; https://www.dwds.de/wb/Anciennit%C3%A4t; https://www.dwds.de/wb/Seniorit%C3%A4t'
+  confidence: medium
+  naming: none
+  dictionary: 'DWDS, checked 2026-11-05: the closest words count years of service, not age; Seniorität has no definition'
+  alternatives:
+  - text: Dienstalter
+    naming: compound
+    status: everyday
+    note: Years of service, not age.
+    source: 'DWDS (eWDG 1967): https://www.dwds.de/wb/Dienstalter'
+  - text: Anciennität
+    naming: loan
+    status: learned
+    variety: CH
+    note: 'DWDS: "meist CH", "bildungssprachlich". Rank by length of service.'
+    source: 'DWDS (DWDS 2023): https://www.dwds.de/wb/Anciennit%C3%A4t'
+- concept: face-dignity
+  form: word
+  text: Würde
+  literal: ''
+  example: Sie behielt ihre Würde.
+  audio: ''
+  source: 'DWDS, s.v. Würde: https://www.dwds.de/wb/W%C3%BCrde'
+  confidence: high
+  naming: word
+  status: everyday
+  dictionary: 'DWDS (eWDG 1977, DWDS 2022): no label on senses 1 and 2; checked 2026-11-05'
+- concept: deference-to-elders
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'DWDS: https://www.dwds.de/wb/Ehrerbietung; https://www.dwds.de/wb/Piet%C3%A4t'
+  confidence: medium
+  naming: none
+  dictionary: 'DWDS (eWDG 1967, 1974), checked 2026-11-05: the closest words are not tied to age'
+  alternatives:
+  - text: Ehrerbietung
+    naming: word
+    status: learned
+    note: 'DWDS: "gehoben". Great respect for anyone, not for elders in particular.'
+    source: https://www.dwds.de/wb/Ehrerbietung
+  - text: Pietät
+    naming: word
+    status: learned
+    note: 'DWDS: "gehoben". Respect or awe in general, not for elders in particular.'
+    source: https://www.dwds.de/wb/Piet%C3%A4t
+- concept: honouring-a-guest
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'DWDS, s.v. Ehrengast: https://www.dwds.de/wb/Ehrengast'
+  confidence: medium
+  naming: none
+  dictionary: 'DWDS (eWDG 1967), checked 2026-11-05: Ehrengast names the guest, not the act'
+  alternatives:
+  - text: Ehrengast
+    naming: compound
+    status: everyday
+    note: '"Gast, der besonders geehrt wird": the person honoured, not the act of honouring.'
+    source: https://www.dwds.de/wb/Ehrengast
+- concept: title-instead-of-name
+  form: phrase
+  text: Herr Doktor
+  literal: Mister Doctor
+  example: Guten Tag, Herr Doktor.
+  audio: ''
+  source: 'DWDS, s.v. Herr, sense 2: https://www.dwds.de/wb/Herr; DWDS, s.v. Doktor: https://www.dwds.de/wb/Doktor'
+  confidence: high
+  naming: phrase
+  status: everyday
+  dictionary: 'DWDS (eWDG 1969, 1967): "Herr Doktor M" and "jmdn. mit Doktor anreden", no label; checked 2026-11-05'
+- concept: inclusive-exclusive-we
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'WALS Online, feature 39A, German: "No inclusive/exclusive": https://wals.info/valuesets/39A-ger'
+  confidence: high
+  naming: none
+  dictionary: WALS 39A, checked 2026-11-05
+  gap_note: WALS records no inclusive/exclusive distinction for German.
+- concept: self-lowering-apology
+  form: word
+  text: Abbitte
+  literal: ''
+  example: Er leistete ihr Abbitte.
+  audio: ''
+  source: 'DWDS, s.v. Abbitte: https://www.dwds.de/wb/Abbitte; Duden, s.v. Abbitte: https://www.duden.de/rechtschreibung/Abbitte'
+  confidence: high
+  naming: word
+  status: learned
+  dictionary: 'DWDS (eWDG 1967): "gehoben"; Duden online: no label, "(förmliche) Bitte um Verzeihung", frequency 1 of 5; checked 2026-11-05'
+- concept: end-of-working-day
+  form: word
+  text: Feierabend
+  literal: celebration evening
+  example: Schönen Feierabend!
+  audio: ''
+  source: 'DWDS, s.v. Feierabend: https://www.dwds.de/wb/Feierabend'
+  confidence: high
+  naming: compound
+  status: everyday
+  dictionary: 'DWDS (eWDG 1967): no label on the main senses; checked 2026-11-05'
+- concept: evening-red-sky
+  form: word
+  text: Abendrot
+  literal: evening red
+  example: Das Abendrot färbte den See.
+  audio: ''
+  source: 'DWDS, s.v. Abendrot: https://www.dwds.de/wb/Abendrot'
+  confidence: high
+  naming: compound
+  status: everyday
+  dictionary: 'DWDS (Duden GWDS 1999, DWDS 2026): no label; checked 2026-11-05'
+- concept: named-meal-rest-times
+  form: word
+  text: Mittagsruhe
+  literal: midday rest
+  example: Bitte haltet die Mittagsruhe ein.
+  audio: ''
+  source: 'DWDS, s.v. Mittagsruhe: https://www.dwds.de/wb/Mittagsruhe; Duden, s.v. Mittagsruhe: https://www.duden.de/rechtschreibung/Mittagsruhe'
+  confidence: high
+  naming: compound
+  status: everyday
+  dictionary: 'DWDS (eWDG 1974): no label; Duden online: no label, frequency 1 of 5; checked 2026-11-05'
+  alternatives:
+  - text: Brotzeit
+    naming: regional
+    status: regional
+    variety: South-east Germany
+    note: The spec says southern; DWDS says "umgangssprachlich, meist D-Südost" and Duden "landschaftlich". This follows DWDS.
+    source: 'DWDS (DWDS 2022): https://www.dwds.de/wb/Brotzeit; Duden: https://www.duden.de/rechtschreibung/Brotzeit'
+- concept: seasons-beyond-four
+  form: word
+  text: Altweibersommer, Vorfrühling
+  literal: old wives' summer, pre-spring
+  example: Der Altweibersommer war mild.
+  audio: ''
+  source: 'DWDS, s.v. Altweibersommer: https://www.dwds.de/wb/Altweibersommer; DWDS, s.v. Vorfrühling: https://www.dwds.de/wb/Vorfr%C3%BChling'
+  confidence: high
+  naming: compound
+  status: everyday
+  dictionary: 'DWDS (eWDG 1967, 1977): no label on Vorfrühling; Altweibersommer "übertragen" in the sense of mild autumn days; checked 2026-11-05'
+- concept: landscape-directions
+  form: word
+  text: bergauf, seewärts
+  literal: uphill, seaward
+  example: Wir gingen erst bergauf, dann seewärts.
+  audio: ''
+  source: 'DWDS, s.v. bergauf: https://www.dwds.de/wb/bergauf; DWDS, s.v. seewärts: https://www.dwds.de/wb/seew%C3%A4rts; Duden, s.v. seewärts: https://www.duden.de/rechtschreibung/seewaerts'
+  confidence: medium
+  naming: word
+  status: everyday
+  dictionary: 'DWDS (eWDG 1967, 1976): no label on the literal senses; Duden online: seewärts no label, frequency 1 of 5; checked 2026-11-05'
+  match: partial
+  note: 'Partial match: the words exist, but German gives directions by left and right.'
+- concept: group-rest-day
+  form: word
+  text: Ruhetag
+  literal: rest day
+  example: Montag ist Ruhetag.
+  audio: ''
+  source: 'DWDS, s.v. Ruhetag: https://www.dwds.de/wb/Ruhetag'
+  confidence: medium
+  naming: compound
+  status: everyday
+  dictionary: 'DWDS (eWDG 1974, DWDS 2021): no label on sense 1; checked 2026-11-05'
+- concept: before-dawn
+  form: word
+  text: Morgengrauen
+  literal: morning grey
+  example: Wir brachen im Morgengrauen auf.
+  audio: ''
+  source: 'DWDS, s.v. Morgengrauen: https://www.dwds.de/wb/Morgengrauen; DWDS, s.v. Morgendämmerung: https://www.dwds.de/wb/Morgend%C3%A4mmerung'
+  confidence: medium
+  naming: compound
+  status: everyday
+  dictionary: 'DWDS (eWDG 1974): no label; checked 2026-11-05'
+- concept: moonlight-on-water
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+  naming: none
+  dictionary: 'DWDS, checked 2026-11-05: Mondglitzern is not in its lexical sources; Mondlicht has examples only and does not mean light on water'
+  note: 'Needs checking: no dictionary settles whether German has a word for this.'
+- concept: day-after-tomorrow
+  form: word
+  text: übermorgen
+  literal: over-tomorrow
+  example: Wir sehen uns übermorgen.
+  audio: ''
+  source: 'DWDS, s.v. übermorgen: https://www.dwds.de/wb/%C3%BCbermorgen'
+  confidence: high
+  naming: word
+  status: everyday
+  dictionary: 'DWDS (eWDG 1976): no label; checked 2026-11-05'
+- concept: past-seen-as-ahead
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+  naming: none
+  dictionary: 'Not a headword question: no DWDS or Duden entry can settle it, checked 2026-11-05'
+  note: 'Needs checking: this is about how speakers picture time, which needs a linguistic source.'
+- concept: seen-with-own-eyes
+  form: phrase
+  text: mit eigenen Augen
+  literal: with one's own eyes
+  example: Ich habe es mit eigenen Augen gesehen.
+  audio: ''
+  source: 'DWDS, s.v. Auge, Mehrwortausdruck "etw. mit eigenen Augen sehen": https://www.dwds.de/wb/Auge'
+  confidence: high
+  naming: phrase
+  status: everyday
+  dictionary: 'DWDS (eWDG 1967; DWDS, 23.12.2024): no label; checked 2026-11-05'
+- concept: heard-from-others
+  form: word
+  text: Hörensagen
+  literal: hear-saying
+  example: Ich kenne das nur vom Hörensagen.
+  audio: ''
+  source: 'DWDS, s.v. Hörensagen: https://www.dwds.de/wb/H%C3%B6rensagen'
+  confidence: high
+  naming: compound
+  status: everyday
+  dictionary: 'DWDS (eWDG 1969): no label; checked 2026-11-05'
+- concept: inferred-from-evidence
+  form: word
+  text: anscheinend
+  literal: seemingly
+  example: Es hat anscheinend geregnet.
+  audio: ''
+  source: 'DWDS, s.v. anscheinend: https://www.dwds.de/wb/anscheinend; DWDS, s.v. offenbar: https://www.dwds.de/wb/offenbar'
+  confidence: high
+  naming: word
+  status: everyday
+  dictionary: 'DWDS (eWDG 1967, DWDS 2026; eWDG 1974): no label on the main senses; checked 2026-11-05'
+- concept: supposedly
+  form: word
+  text: angeblich
+  literal: ''
+  example: Er ist angeblich krank.
+  audio: ''
+  source: 'DWDS, s.v. angeblich: https://www.dwds.de/wb/angeblich'
+  confidence: high
+  naming: word
+  status: everyday
+  dictionary: 'DWDS (eWDG 1967): no label; checked 2026-11-05'
+- concept: probably
+  form: word
+  text: wohl, vermutlich
+  literal: ''
+  example: Sie wird wohl schon zu Hause sein.
+  audio: ''
+  source: 'DWDS, s.v. wohl: https://www.dwds.de/wb/wohl; DWDS, s.v. vermutlich: https://www.dwds.de/wb/vermutlich'
+  confidence: high
+  naming: word
+  status: everyday
+  dictionary: 'DWDS (eWDG 1977, DWDS 2024; eWDG 1977): no label on wohl sense 1a or on vermutlich; checked 2026-11-05'
+- concept: common-knowledge
+  form: word
+  text: Allgemeingut
+  literal: general property
+  example: Das ist längst Allgemeingut.
+  audio: ''
+  source: 'DWDS, s.v. Allgemeingut: https://www.dwds.de/wb/Allgemeingut'
+  confidence: high
+  naming: compound
+  status: everyday
+  dictionary: 'DWDS (DWDS 2026), sense 2: no label; checked 2026-11-05'
+- concept: not-mine-to-know
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+  naming: none
+  dictionary: 'Not looked up: no candidate word to check, checked 2026-11-05'
+  note: 'Needs checking: no candidate word was identified, so nothing could be looked up.'
+- concept: teaching-by-an-elder
+  form: word
+  text: Mentor
+  literal: ''
+  example: Der alte Meister wurde ihr Mentor.
+  audio: ''
+  source: 'DWDS, s.v. Mentor: https://www.dwds.de/wb/Mentor'
+  confidence: medium
+  naming: word
+  status: everyday
+  dictionary: 'DWDS (eWDG 1974): no label; no Duden page at the plain headword URL; checked 2026-11-05'
+  match: partial
+  note: 'Loose match: DWDS gives a teacher of trainee teachers and an adviser, not teaching passed on by an elder.'
+- concept: shared-saying
+  form: word
+  text: Sprichwort
+  literal: ''
+  example: 'Ein Sprichwort sagt: Übung macht den Meister.'
+  audio: ''
+  source: 'DWDS, s.v. Sprichwort: https://www.dwds.de/wb/Sprichwort'
+  confidence: high
+  naming: compound
+  status: everyday
+  dictionary: 'DWDS (eWDG 1976): no label; checked 2026-11-05'
+- concept: tacit-know-how
+  form: word
+  text: Know-how
+  literal: know how
+  example: Dieses Know-how steht in keinem Buch.
+  audio: ''
+  source: 'DWDS, s.v. Know-how: https://www.dwds.de/wb/Know-how; Duden, s.v. Know-how: https://www.duden.de/rechtschreibung/Know_how'
+  confidence: high
+  naming: loan
+  status: borrowed
+  dictionary: 'DWDS (DWDS 2016): no label; Duden online: no label, from English, frequency 3 of 5; checked 2026-11-05'
+  match: partial
+  note: 'Partial match: both dictionaries define practical knowledge, but neither says it is hard to put into words. Replaces Erfahrungswissen, which neither dictionary defines.'
+  alternatives:
+  - text: Erfahrungswissen
+    naming: compound
+    status: unreviewed
+    note: 'Needs checking: DWDS has corpus examples but no definition or label; no Duden entry.'
+    source: https://www.dwds.de/wb/Erfahrungswissen; https://de.wiktionary.org/wiki/Erfahrungswissen
+  - text: Fingerspitzengefühl
+    naming: compound
+    status: everyday
+    note: 'A fine feel for people and things (Duden: "Feingefühl; Einfühlungsgabe im Umgang mit Menschen und Dingen"), not practical skill as such.'
+    source: 'DWDS (eWDG 1967): https://www.dwds.de/wb/Fingerspitzengef%C3%BChl; Duden: https://www.duden.de/rechtschreibung/Fingerspitzengefuehl'

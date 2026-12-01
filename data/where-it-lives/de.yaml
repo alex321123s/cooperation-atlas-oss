@@ -1,0 +1,368 @@
+# Where German cooperation lives: spec section 4. Shown on the German profile, never scored.
+# Built from research/german/02-where-it-lives.md (Layers table and figures), plus DWDS and Duden
+# pages checked on the date below. Where a dictionary differs from the Layers table, the item
+# follows the dictionary and says so in its note.
+language: de
+checked: '2026-11-05'
+intro: German names cooperation most strongly in its institutions and its law. Everyday speech mostly names acts of helping, not named practices. This section is not scored.
+layers:
+- id: everyday
+  title: Everyday, unmarked
+  summary: Frequent; names acts, not named practices.
+  items:
+  - word: Zusammenarbeit
+    gloss: working together
+    status: everyday
+    variety: DE
+    source: 'DWDS (eWDG 1977, DWDS 2026), no label: https://www.dwds.de/wb/Zusammenarbeit'
+  - word: Kollege
+    gloss: colleague, someone at the same workplace or in the same line of work
+    status: everyday
+    variety: DE
+    note: A further sense, a member of the working people, is labelled "DDR".
+    source: 'DWDS (eWDG 1969): https://www.dwds.de/wb/Kollege'
+  - word: Verein
+    biography: verein
+    gloss: club or association of people who pursue a shared activity
+    status: everyday
+    variety: DE
+    source: 'DWDS (eWDG 1977), no label on the main sense: https://www.dwds.de/wb/Verein'
+  - word: teilen
+    gloss: to share, to divide
+    status: everyday
+    variety: DE
+    source: 'DWDS (eWDG 1976, DWDS 2023): https://www.dwds.de/wb/teilen'
+  - word: mit anpacken
+    gloss: to pitch in and help
+    status: everyday
+    variety: DE
+    note: Dictionaries differ. Duden gives "mithelfen" with no label; DWDS marks the use "umgangssprachlich".
+    source: 'Duden, sense 1.3: https://www.duden.de/rechtschreibung/anpacken; DWDS (eWDG 1967): https://www.dwds.de/wb/anpacken'
+  - word: an einem Strang ziehen
+    gloss: to pull on the same rope, to work toward the same aim
+    status: everyday
+    variety: DE
+    source: 'Duden: https://www.duden.de/rechtschreibung/Strang'
+  - word: Hand in Hand arbeiten
+    gloss: to work together so that each person complements the other
+    status: everyday
+    variety: DE
+    source: 'Duden, no label: https://www.duden.de/rechtschreibung/Hand'
+  - word: jemandem zur Hand gehen
+    gloss: to help someone with a job
+    status: everyday
+    variety: DE
+    source: 'Duden, no label: https://www.duden.de/rechtschreibung/Hand'
+  - word: zusammenlegen
+    gloss: to pool money
+    status: everyday
+    variety: DE
+    source: 'Duden: https://www.duden.de/rechtschreibung/zusammenlegen'
+  - word: gemeinsame Sache machen
+    gloss: to team up, in Duden's gloss for a questionable undertaking
+    status: everyday
+    variety: DE
+    note: Reciprocity idioms lean toward suspicion.
+    source: 'Duden: https://www.duden.de/rechtschreibung/Sache'
+  - word: eine Hand wäscht die andere
+    gloss: one hand washes the other; one service brings a service in return
+    status: everyday
+    variety: DE
+    note: Quid pro quo, another reciprocity idiom with a note of suspicion.
+    source: 'Duden, no label: https://www.duden.de/rechtschreibung/Hand'
+- id: learned-appeal
+  title: Learned or appeal register
+  summary: Marked "bildungssprachlich" or used in appeals.
+  items:
+  - word: Solidarität
+    biography: solidaritaet
+    gloss: standing together on the basis of shared views and aims
+    status: learned
+    variety: DE
+    note: Duden labels it "bildungssprachlich"; DWDS has no label. It collocates with appellieren (to appeal to).
+    source: 'Duden: https://www.duden.de/rechtschreibung/Solidaritaet; DWDS (DWDS 2015): https://www.dwds.de/wb/Solidarit%C3%A4t'
+  - word: Kooperation
+    gloss: cooperation, especially in politics or business
+    status: everyday
+    variety: DE
+    note: Listed as learned in the research digest, but neither DWDS nor Duden gives it a label, so it is tagged everyday here.
+    source: 'Duden, no label: https://www.duden.de/rechtschreibung/Kooperation; DWDS (eWDG 1969), no label: https://www.dwds.de/wb/Kooperation'
+  - word: Gemeinsinn
+    gloss: public spirit, commitment to the common good
+    status: everyday
+    variety: DE
+    note: No dictionary label, so it is not tagged learned, but Duden rates it rare (1 of 5). It collocates with appellieren.
+    source: 'Duden: https://www.duden.de/rechtschreibung/Gemeinsinn; DWDS (DWDS 2024): https://www.dwds.de/wb/Gemeinsinn'
+  - word: Zusammenhalt
+    gloss: cohesion, close ties within a group
+    status: everyday
+    variety: DE
+    note: No register label. It collocates with beschwören (to invoke), bröckeln (to crumble) and gefährden (to endanger).
+    source: 'DWDS (eWDG 1977, DWDS 2026): https://www.dwds.de/wb/Zusammenhalt; Duden: https://www.duden.de/rechtschreibung/Zusammenhalt'
+- id: legal-institutional
+  title: Legal and institutional
+  summary: Strongest and growing.
+  items:
+  - word: e.V.
+    gloss: eingetragener Verein, a registered association
+    status: legal
+    variety: DE
+    figure: 628,992 registered Vereine in March 2026
+    note: There is no nationwide "Vereinssterben" (dying-out of clubs).
+    source: https://www.ziviz.de/sites/ziv/files/2026-09/vereinssterben_oder_neue_gruendungsdynamik.pdf
+  - word: Genossenschaft
+    biography: genosse
+    gloss: cooperative, defined in § 1 of the Cooperatives Act (GenG)
+    status: everyday
+    variety: DE
+    figure: About 7,000 cooperatives with some 21 million memberships, 17.5 million of them in cooperative banks
+    note: Everyday and legal.
+    source: 'https://www.dgrv.de/wp-content/uploads/2026/06/DGRV_Zahlen-und-Fakten-der-Genossenschaften-2026.pdf; § 1 GenG: https://www.gesetze-im-internet.de/geng/__1.html'
+  - word: Energiegenossenschaft
+    gloss: energy cooperative
+    status: unreviewed
+    variety: DE
+    figure: 8 founded in 2006, 718 by 2013
+    note: No entry in DWDS or Duden, so no dictionary status. DWDS shows it in corpus examples only.
+    source: 'https://www.dgrv.de/wp-content/uploads/2024/07/DGRV_Energiegenossenschaften_Umfrage_2024_Englisch.pdf; DWDS: https://www.dwds.de/wb/Energiegenossenschaft'
+  - word: Genossenschaftsidee
+    gloss: the cooperative idea
+    status: unreviewed
+    variety: DE
+    figure: Germany's first entry on UNESCO's intangible-heritage list, 30 Nov 2016
+    note: No entry in DWDS or Duden, so no dictionary status. DWDS shows it in corpus examples only.
+    source: 'https://www.kmk.org/aktuelles-1/artikelansicht/genossenschaftsidee-und-praxis-als-erster-deutscher-beitrag-in-die-unesco-liste-des-immateriellen-kulturerbes-aufgenommen.html; DWDS: https://www.dwds.de/wb/Genossenschaftsidee'
+  - word: freiwillige Feuerwehr
+    gloss: fire brigade whose members serve largely as volunteers
+    status: everyday
+    variety: DE
+    figure: More than 1 million volunteer firefighters, against fewer than 40,000 professionals
+    source: 'https://www.berliner-zeitung.de/article/zulauf-an-mitgliedern-immer-mehr-wollen-zur-feuerwehr-10011627; Duden, example under sense 1: https://www.duden.de/rechtschreibung/Feuerwehr; DWDS (eWDG 1967): https://www.dwds.de/wb/Feuerwehr'
+  - word: freiwilliges Engagement
+    gloss: volunteering, the subject of the Freiwilligensurvey
+    status: everyday
+    variety: DE
+    figure: 'Freiwilligensurvey 2024: 36.7% of people aged 14+ volunteer'
+    note: Mainly in formal structures, above all Vereine. Informal forms lost some importance. Engagement has no dictionary label; the phrase itself is not listed in DWDS or Duden.
+    source: 'https://www.bundesregierung.de/resource/blob/2348674/2451626/16111cfdf152d3ed813de8a7da700f13/hauptbericht-freiwilliges-engagement-in-deutschland-data.pdf?download=1; DWDS (eWDG 1967, DWDS 2025): https://www.dwds.de/wb/Engagement; Duden: https://www.duden.de/rechtschreibung/Engagement'
+  - word: Ehrenamt
+    biography: ehrenamt
+    gloss: unpaid, mostly voluntary office or activity
+    status: everyday
+    variety: DE
+    note: It began as the unpaid municipal offices imposed by the Prussian Städteordnung of 1808 (Sachße 2002).
+    source: 'https://www.bpb.de/apuz/27061/traditionslinien-buergerschaftlichen-engagements-in-deutschland; DWDS (DWDS 2023), no label: https://www.dwds.de/wb/Ehrenamt'
+  - word: bürgerschaftliches Engagement
+    gloss: civic engagement
+    status: legal
+    variety: DE
+    note: The language of policy today, and listed in § 52 of the Fiscal Code (AO).
+    source: 'https://www.bpb.de/apuz/27061/traditionslinien-buergerschaftlichen-engagements-in-deutschland; § 52 AO: https://www.gesetze-im-internet.de/ao_1977/__52.html'
+  - word: gemeinnützig
+    gloss: serving the public benefit, defined in § 52 of the Fiscal Code (AO)
+    status: legal
+    variety: DE
+    source: 'https://www.gesetze-im-internet.de/ao_1977/__52.html'
+  - word: Solidargemeinschaft
+    gloss: community of solidarity, what § 1 SGB V calls statutory health insurance
+    status: legal
+    variety: DE
+    source: https://www.gesetze-im-internet.de/sgb_5/__1.html
+  - word: Nachbarschaftshilfe
+    gloss: neighbourly help
+    status: everyday
+    variety: DE
+    note: Everyday and legal. In federal law it appears mainly as an exemption from undeclared-work rules.
+    source: 'https://www.gesetze-im-internet.de/schwarzarbg_2004/__1.html; DWDS: https://www.dwds.de/wb/Nachbarschaftshilfe'
+  - word: Mitbestimmung
+    gloss: co-determination, the legal say of employee representatives in companies
+    status: legal
+    variety: DE
+    figure: Works-council coverage fell from 49% of private-sector employees (1996) to 35% (2025)
+    note: DWDS labels this sense "Arbeitsrecht" (labour law).
+    source: 'https://www.boeckler.de/data/wsimit_2026_04_hohendanner.pdf; DWDS (DWDS 2022): https://www.dwds.de/wb/Mitbestimmung'
+- id: regional
+  title: Regional
+  summary: Alive locally, little known elsewhere.
+  items:
+  - word: Gemeinwerk
+    biography: gemeinwerk
+    gloss: shared work for the community
+    status: regional
+    variety: CH
+    note: Duden labels it "schweizerisch". In Valais it still means the yearly shared upkeep of irrigation channels.
+    source: 'https://www.duden.de/rechtschreibung/Gemeinwerk; https://boris.unibe.ch/151563/1/2020_LOW_Letter_Traditionelle_Bewa_sserung.pdf'
+  - word: Fronarbeit
+    biography: fron
+    gloss: in Switzerland, voluntary unpaid community work
+    status: regional
+    variety: CH
+    note: Elsewhere Fron is compulsory drudgery. NZZ 2016 reports 150 helpers and 20,000 hours.
+    source: https://www.dwds.de/wb/Fronarbeit
+  - word: zusammenhelfen
+    gloss: to help one another
+    status: regional
+    variety: AT
+    source: https://www.duden.de/rechtschreibung/zusammenhelfen
+  - word: Hand- und Zugdienste
+    gloss: hand and draught services owed to the municipality
+    status: legal
+    variety: Vorarlberg
+    figure: 'Bizau, 2025 ordinance: 6 hours a year per household'
+    source: https://bizau.at/fileadmin/dam/Bizau/Amtstafel/Verordnung_von_Hand_und_Zugdiensten_2025_signiert.pdf
+  - word: Rama dama
+    gloss: '"we''re cleaning up"'
+    status: regional
+    variety: BY
+    figure: More than 7,500 Munich volunteers cleared war rubble on 29 Oct 1949
+    note: Tertiary source.
+    source: https://en.wikipedia.org/wiki/Rama_dama
+  - word: Notnachbar
+    gloss: the neighbour who announced a death and organised the funeral
+    status: regional
+    variety: Münsterland
+    note: Lives on inside funeral-aid associations.
+    source: http://www.dorsten-lexikon.de/beerdigungswesen/
+  - word: Nachbarschaften
+    gloss: neighbourhood groups that still provide pallbearers
+    status: regional
+    variety: Kruft (Rhineland)
+    figure: In Kruft since 1842
+    source: https://ortsgemeinde-kruft.de/wp-content/uploads/2023/11/Broschu_re-Nachbarschaften-Kruft_neu_pdf.pdf
+  - word: Haubergsgenossenschaft
+    gloss: cooperative that manages undivided forest
+    status: regional
+    variety: Siegerland
+    figure: About 200 still at work
+    source: https://www.westfalen-regional.de/de/haubergswirtschaft/
+  - word: Dreck-weg-Tag
+    gloss: '"dirt away day", a city clean-up'
+    status: regional
+    variety: Düsseldorf
+    figure: More than 17,000 volunteers in 2025
+    note: A large practice with no common noun.
+    source: https://www.ddorf-aktuell.de/?p=137638
+- id: lost-revived-historical
+  title: Lost, revived or historical
+  summary: Folklore, project names, or rarely used law.
+  items:
+  - word: Spinnstube
+    gloss: room where women and girls gathered to spin on winter evenings
+    status: historical
+    variety: DE
+    note: Duden labels it "früher" (formerly).
+    source: 'Duden: https://www.duden.de/rechtschreibung/Spinnstube; DWDS (eWDG 1976): https://www.dwds.de/wb/Spinnstube'
+  - word: Rocknstubn
+    gloss: winter spinning room
+    status: historical
+    variety: Upper Franconia
+    note: Gone by the Second World War. Landkreis Bayreuth revived it in 2000 as a folk-culture evening.
+    source: https://www.sonntagsblatt.de/artikel/bayern/bayreuth-laesst-tradition-der-rocknstubn-wieder-aufleben
+  - word: Allmende
+    biography: allmende
+    gloss: common land
+    status: historical
+    variety: DE
+    note: DWDS still labels it "veraltet", while its collocates now include digital.
+    source: https://www.dwds.de/wb/Allmende
+  - word: Subbotnik
+    gloss: unpaid "voluntary" work shift, a direct loan from Russian
+    status: historical
+    variety: GDR
+    note: Officially voluntary, but with real pressure (tertiary source). DWDS and Duden label it "DDR".
+    source: 'DWDS (eWDG 1976): https://www.dwds.de/wb/Subbotnik; Duden: https://www.duden.de/rechtschreibung/Subbotnik; https://www.bpb.de/themen/parteien/sprache-und-politik/42769/sprache-und-sprachgebrauch-in-der-ddr/'
+  - word: Hand- und Spanndienste
+    gloss: compulsory hand and team services for a municipality
+    status: legal
+    variety: BY, Baden-Württemberg
+    note: Still allowed by municipal law (BayGO Art. 24, GemO BW § 10).
+    source: https://www.gesetze-bayern.de/Content/Document/BayGO-24; https://lxgesetze.de/gemo/10
+- id: loaded
+  title: Loaded
+  summary: Discredited or split by context.
+  items:
+  - word: Volksgemeinschaft
+    biography: gemeinschaft
+    gloss: '"people''s community"; for Norbert Frei, a community of exclusion by definition'
+    status: loaded
+    variety: DE
+    note: DWDS notes that it is usually considered inappropriate today.
+    source: 'https://www.dwds.de/wb/Volksgemeinschaft; https://www.bpb.de/veranstaltungen/reihen/konferenz-holocaustforschung/153999/terror-und-traum-die-gewesene-wirklichkeit-der-volksgemeinschaft/'
+  - word: Kameradschaft
+    biography: kamerad
+    gloss: comradeship
+    status: loaded
+    variety: DE
+    note: A legal duty for soldiers (§ 12 Soldatengesetz) and a norm in volunteer fire brigades, but after the 1992 bans neo-Nazis reorganised as "Kameradschaften". DWDS definitions stay neutral while its collocates are dominated by braun, neonazistisch, rechtsextrem.
+    source: 'https://www.dwds.de/wb/Kameradschaft; https://www.gesetze-im-internet.de/sg/__12.html; https://www.kas.de/de/web/extremismus/rechtsextremismus/neonazi-kameradschaften'
+  - word: Kollaborateur
+    biography: kollaboration
+    gloss: someone who works with an occupying enemy
+    status: loaded
+    variety: DE
+    note: It has no neutral sense in DWDS, Duden or Wiktionary, although French collaborateur literally means co-worker.
+    source: https://www.duden.de/rechtschreibung/Kollaborateur
+  - word: inoffizieller Mitarbeiter
+    gloss: '"unofficial co-worker", a Stasi informant'
+    status: loaded
+    variety: GDR
+    figure: About 189,000 in 1989, and about 620,000 between 1950 and 1989
+    source: https://www.bundesarchiv.de/glossar/detail/inoffizieller-mitarbeiter-im/
+  - word: Arbeitseinsatz
+    gloss: work deployment
+    status: loaded
+    variety: DE
+    note: DWDS collocates include zwangsweise (forcibly) and KZ-Häftling (concentration-camp prisoner). Where German had act words, they came with compulsion.
+    source: https://www.dwds.de/wb/Arbeitseinsatz
+- id: borrowed-coined
+  title: Borrowed or newly coined
+  summary: Fill new or institutionally blocked slots.
+  items:
+  - word: Commons
+    gloss: commons, shared resources and the practice around them
+    status: borrowed
+    variety: DE
+    figure: About 7 times as frequent as "Allmende" in German books by 2022, a count that includes English names like Creative Commons
+    note: Helfrich and Bollier (2019) rejected every German candidate as too narrow and kept "Commons" and "Commoning".
+    source: 'https://books.google.com/ngrams/json?content=Mitarbeitende%2CTeamwork%2CCommons%2CGemeing%C3%BCter%2CCommunity%2Cteilen&year_start=1946&year_end=2022&corpus=de&smoothing=3; https://www.degruyterbrill.com/publication/isbn/9783839445303/downloadAsset/9783839445303_Leseprobe.pdf'
+  - word: Beitragen & Weitergeben
+    gloss: '"contributing and passing on", a commons pattern named with German verbs'
+    status: new
+    variety: DE
+    source: https://www.degruyterbrill.com/publication/isbn/9783839445303/downloadAsset/9783839445303_Leseprobe.pdf
+  - word: Community
+    gloss: group with shared interests or a sense of belonging
+    status: borrowed
+    variety: DE
+    note: DWDS and Duden both label it "Jargon".
+    source: 'DWDS (DWDS 2022): https://www.dwds.de/wb/Community; Duden: https://www.duden.de/rechtschreibung/Community'
+  - word: Team
+    gloss: group of people working on a shared task
+    status: borrowed
+    variety: DE
+    note: No label in Duden or in DWDS's first sense, and Duden rates it frequent (4 of 5).
+    source: 'Duden: https://www.duden.de/rechtschreibung/Team; DWDS (eWDG 1976, DWDS 2022): https://www.dwds.de/wb/Team'
+  - word: Crowdfunding
+    gloss: funding a project through many small contributions
+    status: borrowed
+    variety: DE
+    note: The Anglicism of the Year 2012 jury said it filled a gap opened by a new practice. Eisenberg notes that borrowings usually take free slots rather than displace German words.
+    source: 'https://www.anglizismusdesjahres.de/anglizismen-des-jahres/adj-2012/; https://www.uni-potsdam.de/fileadmin/projects/peter-eisenberg-schriften/PDFs/Eisenberg_2013_Anglizismen-im-Deutschen.pdf'
+  - word: Solawi
+    gloss: community-supported farm, short for Solidarische Landwirtschaft
+    status: new
+    variety: DE
+    figure: More than 400 farms
+    source: https://buel.bmel.de/index.php/buel/article/download/469/715/3072
+  - word: Fairteiler
+    gloss: public food-sharing shelf
+    status: new
+    variety: DE
+    note: Tertiary source.
+    source: https://en.wikipedia.org/wiki/Foodsharing.de
+  - word: Reparatur-Initiative
+    gloss: repair group, the German name beside Repair-Café
+    status: new
+    variety: DE
+    figure: About 1,900 listed
+    source: https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/nachhaltigkeit/repaircafes-reparieren-statt-wegwerfen-8208

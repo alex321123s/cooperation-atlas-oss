@@ -1,0 +1,99 @@
+# Word biography: spec section 5. Facts from research/german/01 and 02 and from the pages fetched
+# on the date below. Every `source` must appear in the sources list.
+id: solidaritaet
+language: de
+checked: '2026-11-05'
+headword: Solidarität
+gloss: Standing together and supporting one another on the basis of shared interests or a sense of belonging.
+senses:
+- word: Solidarität
+  text: Sticking together and standing up for one another, based on shared interests and aims or a sense of belonging, and the mutual support that follows.
+  label: no label
+  dictionary: DWDS (DWDS 2015); checked 2026-11-05
+  date: Late 18th century (Pfeifer)
+  source: https://www.dwds.de/wb/Solidarit%C3%A4t
+- word: Solidarität
+  text: Unconditional sticking together because of shared views and aims.
+  label: bildungssprachlich
+  dictionary: Duden online; checked 2026-11-05
+  source: https://www.duden.de/rechtschreibung/Solidaritaet
+- word: Solidarität
+  text: Support based on belonging together, especially in the labour movement.
+  label: bildungssprachlich
+  dictionary: Duden online; checked 2026-11-05
+  source: https://www.duden.de/rechtschreibung/Solidaritaet
+timeline:
+- date: Late 17th century
+  event: French solidarité is on record, long a legal term for joint liability, from Latin in solidum.
+  source: https://www.dwds.de/wb/Solidarit%C3%A4t
+- date: '1794'
+  event: The earliest German example in Wortgeschichte digital's selection.
+  source: https://zdl.org/wb/wortgeschichten/Solidarit%C3%A4t
+- date: 1848–49
+  event: Today's sense of belonging arises in the German left-wing press.
+  source: https://zdl.org/wb/wortgeschichten/Solidarit%C3%A4t
+- date: '1891'
+  event: The SPD's Erfurt programme does not use it. Only the Godesberg programme of 1959 makes it a basic value.
+  source: https://library.fes.de/pdf-files/afs/bd60/afs60_04_gro%C3%9Fekracht.pdf
+- date: '1902'
+  event: The Jesuit Heinrich Pesch publishes "Solidarismus", a Catholic line that shapes the early Federal Republic.
+  source: https://library.fes.de/pdf-files/afs/bd60/afs60_04_gro%C3%9Fekracht.pdf
+- date: '1991'
+  event: The Solidaritätszuschlag is first levied, for a limited time; it is permanent from 1995 and only partly abolished from 2021.
+  source: https://www.steuerzahler.de/fileadmin/user_upload/Dateien/2026/Das_1_x_1_des_Solidarita%CC%88tszuschlags_Januar_2026.pdf
+political_life:
+- value: civic campaign
+  note: From the French February Revolution of 1848 it became a guiding term of the labour movements.
+  source: https://library.fes.de/pdf-files/afs/bd60/afs60_04_gro%C3%9Fekracht.pdf
+- value: legal codification
+  note: § 1 SGB V is headed "Solidarität und Eigenverantwortung" and calls health insurance a Solidargemeinschaft.
+  source: https://www.gesetze-im-internet.de/sgb_5/__1.html
+- value: branding
+  note: A tax carries the name. § 1 SolzG levies it as a supplementary charge on income and corporation tax.
+  source: https://www.gesetze-im-internet.de/solzg_1995/__1.html
+today:
+  status: learned
+  frequency: Duden frequency 3 of 5.
+  note: Duden labels it "bildungssprachlich"; DWDS has no label. It lives in appeals, collocating with appellieren and aufrufen, and DWDS lists "die viel beschworene Solidarität".
+related:
+- word: Solidargemeinschaft
+  note: The legal word for statutory health insurance.
+  source: https://www.gesetze-im-internet.de/sgb_5/__1.html
+- word: Zusammenhalt
+  note: Its DWDS entry gives Solidarität as a synonym; it too is "beschworen".
+  source: https://www.dwds.de/wb/Zusammenhalt
+sources:
+- title: DWDS, Solidarität (definition and Pfeifer etymology)
+  url: https://www.dwds.de/wb/Solidarit%C3%A4t
+  via: checked
+  checked: '2026-11-05'
+- title: Duden online, Solidarität
+  url: https://www.duden.de/rechtschreibung/Solidaritaet
+  via: checked
+  checked: '2026-11-05'
+- title: Volker Harm, Solidarität, Wortgeschichte digital (version 05/2026)
+  url: https://zdl.org/wb/wortgeschichten/Solidarit%C3%A4t
+  via: checked
+  checked: '2026-11-05'
+- title: Große Kracht, Soziale Tatsache, Grundwert oder Tugend? Archiv für Sozialgeschichte 60 (2020)
+  url: https://library.fes.de/pdf-files/afs/bd60/afs60_04_gro%C3%9Fekracht.pdf
+  via: checked
+  checked: '2026-11-05'
+- title: Bund der Steuerzahler, Das 1 x 1 des Solidaritätszuschlags (Jan 2026)
+  url: https://www.steuerzahler.de/fileadmin/user_upload/Dateien/2026/Das_1_x_1_des_Solidarita%CC%88tszuschlags_Januar_2026.pdf
+  via: checked
+  checked: '2026-11-05'
+- title: SGB V, § 1
+  url: https://www.gesetze-im-internet.de/sgb_5/__1.html
+  via: checked
+  checked: '2026-11-05'
+- title: Solidaritätszuschlaggesetz 1995, § 1
+  url: https://www.gesetze-im-internet.de/solzg_1995/__1.html
+  via: checked
+  checked: '2026-11-05'
+- title: DWDS, Zusammenhalt
+  url: https://www.dwds.de/wb/Zusammenhalt
+  via: checked
+  checked: '2026-11-05'
+confidence: high
+confidence_note: Word history and law are well sourced. The word's use in the GDR is left out because no source for it was checked.

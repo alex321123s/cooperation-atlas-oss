@@ -1,0 +1,81 @@
+# Word biography: spec section 5. Facts from research/german/01 and 02 and from the pages fetched
+# on the date below. Every `source` must appear in the sources list.
+id: ehrenamt
+language: de
+checked: '2026-11-05'
+headword: Ehrenamt
+gloss: An unpaid office or activity, mostly taken on voluntarily.
+senses:
+- word: Ehrenamt
+  text: An activity one is not paid for and mostly does voluntarily. Expenses may be covered without counting as pay.
+  label: no label
+  dictionary: DWDS (DWDS 2023); checked 2026-11-05
+  source: https://www.dwds.de/wb/Ehrenamt
+- word: Ehrenamt
+  text: An honourable, especially public, office done mostly without pay, as "das Ehrenamt des Schöffen".
+  label: no label
+  dictionary: Duden online; checked 2026-11-05
+  source: https://www.duden.de/rechtschreibung/Ehrenamt
+timeline:
+- date: November 1808
+  event: The Prussian Städteordnung obliges citizens to take on public municipal offices without pay. Sachße calls this the birth of the civic Ehrenamt.
+  source: https://www.bpb.de/apuz/27061/traditionslinien-buergerschaftlichen-engagements-in-deutschland
+- date: '1853'
+  event: The Elberfeld system makes public poor relief an honorary task of the male citizens.
+  source: https://www.bpb.de/apuz/27061/traditionslinien-buergerschaftlichen-engagements-in-deutschland
+- date: By 2002
+  event: After the International Year of Volunteers in 2001, Sachße notes a Bundestag Enquete commission on the future of bürgerschaftliches Engagement.
+  source: https://www.bpb.de/apuz/27061/traditionslinien-buergerschaftlichen-engagements-in-deutschland
+- date: '2024'
+  event: The Freiwilligensurvey finds that 36.7% of people aged 14 and over volunteer.
+  source: https://www.bundesregierung.de/resource/blob/2348674/2451626/16111cfdf152d3ed813de8a7da700f13/hauptbericht-freiwilliges-engagement-in-deutschland-data.pdf?download=1
+political_life:
+- value: coercion
+  note: It began as a duty. The citizen of 1808 was obliged to serve, without pay.
+  source: https://www.bpb.de/apuz/27061/traditionslinien-buergerschaftlichen-engagements-in-deutschland
+- value: legal codification
+  note: § 44 DRiG names lay judges "ehrenamtliche Richter". § 52 AO lists support for bürgerschaftliches Engagement as a charitable purpose.
+  source: https://www.gesetze-im-internet.de/drig/__44.html
+today:
+  status: everyday
+  frequency: Duden frequency 2 of 5.
+  note: The two dictionaries show the shift, DWDS leading with voluntary activity, Duden with public office. DWDS examples pair it with Vereine and social cohesion.
+related:
+- word: bürgerschaftliches Engagement
+  note: The language of policy today.
+  source: https://www.gesetze-im-internet.de/ao_1977/__52.html
+- word: Freiwilligenarbeit
+  note: Listed by DWDS as a related term.
+  source: https://www.dwds.de/wb/Ehrenamt
+- word: freiwillige Feuerwehr
+  note: More than 1 million volunteers, against fewer than 40,000 professionals.
+  source: https://www.berliner-zeitung.de/article/zulauf-an-mitgliedern-immer-mehr-wollen-zur-feuerwehr-10011627
+sources:
+- title: DWDS, Ehrenamt
+  url: https://www.dwds.de/wb/Ehrenamt
+  via: checked
+  checked: '2026-11-05'
+- title: Duden online, Ehrenamt
+  url: https://www.duden.de/rechtschreibung/Ehrenamt
+  via: checked
+  checked: '2026-11-05'
+- title: Sachße, Traditionslinien bürgerschaftlichen Engagements in Deutschland (bpb, 2002)
+  url: https://www.bpb.de/apuz/27061/traditionslinien-buergerschaftlichen-engagements-in-deutschland
+  via: checked
+  checked: '2026-11-05'
+- title: Deutsches Richtergesetz, § 44
+  url: https://www.gesetze-im-internet.de/drig/__44.html
+  via: checked
+  checked: '2026-11-05'
+- title: Abgabenordnung, § 52
+  url: https://www.gesetze-im-internet.de/ao_1977/__52.html
+  via: checked
+  checked: '2026-11-05'
+- title: Freiwilligensurvey 2024, main report
+  url: https://www.bundesregierung.de/resource/blob/2348674/2451626/16111cfdf152d3ed813de8a7da700f13/hauptbericht-freiwilliges-engagement-in-deutschland-data.pdf?download=1
+  via: research/german/02
+- title: Berliner Zeitung, Immer mehr wollen zur Feuerwehr
+  url: https://www.berliner-zeitung.de/article/zulauf-an-mitgliedern-immer-mehr-wollen-zur-feuerwehr-10011627
+  via: research/german/02
+confidence: medium
+confidence_note: The labels, law and figures are firm. The history rests on one essay, and neither dictionary dates the word itself.

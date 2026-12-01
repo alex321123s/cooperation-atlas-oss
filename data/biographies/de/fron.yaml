@@ -1,0 +1,109 @@
+# Word biography: spec section 5. Facts from research/german/01 and 02 and from the dictionary and
+# law pages fetched on the date below. Every `source` must appear in the sources list.
+id: fron
+language: de
+checked: '2026-11-05'
+headword: Fron and Fronarbeit
+gloss: Fron was the unpaid labour peasants owed their lord. In Swiss usage, Fronarbeit is voluntary unpaid work for the community.
+senses:
+- word: Fron
+  text: Service a serf had to perform for the feudal lord.
+  label: historisch (DWDS); Geschichte (Duden)
+  dictionary: DWDS (eWDG 1967); Duden online; checked 2026-11-05
+  source: https://www.dwds.de/wb/Fron
+- word: Fron
+  text: Hard labour felt as an unbearable burden, as in "die Fron des Alltags".
+  label: übertragen (DWDS); gehoben (Duden)
+  dictionary: DWDS (eWDG 1967); Duden online; checked 2026-11-05
+  source: https://www.duden.de/rechtschreibung/Fron
+- word: Fronarbeit
+  text: Service owed by dependants, above all peasants, to their lord; also forced labour and, figuratively, hard work.
+  label: meist historisch
+  dictionary: DWDS (Wahrig und DWDS 2021); checked 2026-11-05
+  source: https://www.dwds.de/wb/Fronarbeit
+- word: Fronarbeit
+  text: Voluntary unpaid work for charitable purposes.
+  label: CH
+  dictionary: DWDS (Wahrig und DWDS 2021); Duden online labels its sense "schweizerisch" but glosses it Frondienst; checked 2026-11-05
+  source: https://www.dwds.de/wb/Fronarbeit
+timeline:
+- date: 9th century
+  event: Old High German frō "lord" is on record. The same root survives in Fronleichnam.
+  source: https://www.dwds.de/wb/Fron
+- date: '1798'
+  event: Switzerland abolishes seigneurial dues, but its public corvée outlives them.
+  source: https://hls-dhs-dss.ch/fr/articles/008984/2022-09-15/
+- date: 19th century
+  event: The drudgery sense appears.
+  source: https://www.dwds.de/wb/Fron
+- date: '2016'
+  event: The NZZ reports Swiss Fronarbeit by 150 helpers, 20,000 hours in all.
+  source: https://www.dwds.de/wb/Fronarbeit
+- date: 2 Nov 2024
+  event: Auboranges in Switzerland holds its last compulsory communal workday.
+  source: https://www.swissinfo.ch/ger/swiss-abroad/das-ende-der-traditionellen-gemeindearbeiten-in-auboranges/88007466
+political_life:
+- value: coercion
+  note: The word's core is labour owed under compulsion, and German's other act words for shared work came with compulsion too.
+  source: https://www.dwds.de/wb/Arbeitseinsatz
+- value: legal codification
+  note: Germany kept the practice under an administrative name. Bavarian and Baden-Württemberg municipalities may still order Hand- und Spanndienste by statute.
+  source: https://www.gesetze-bayern.de/Content/Document/BayGO-24
+- value: reclaiming
+  note: Swiss usage turned the word of compulsion into a word for willing community work.
+  source: https://www.dwds.de/wb/Fronarbeit
+today:
+  status: historical
+  frequency: Duden frequency 1 of 5 for both Fron and Fronarbeit.
+  note: In Germany the word survives in history and for drudgery. In Switzerland Fronarbeit is regional and alive.
+related:
+- word: Hand- und Spanndienste
+  note: The legal, compulsory form in Baden-Württemberg (GemO § 10) as in Bavaria.
+  source: https://lxgesetze.de/gemo/10
+- word: Gemeinwerk
+  note: Shared community work; Duden labels it "schweizerisch".
+  source: https://www.duden.de/rechtschreibung/Gemeinwerk
+- word: Subbotnik
+  note: A direct loan from Russian in the GDR.
+  source: https://www.bpb.de/themen/parteien/sprache-und-politik/42769/sprache-und-sprachgebrauch-in-der-ddr/
+sources:
+- title: DWDS, Fron (definitions and Pfeifer etymology)
+  url: https://www.dwds.de/wb/Fron
+  via: checked
+  checked: '2026-11-05'
+- title: DWDS, Fronarbeit
+  url: https://www.dwds.de/wb/Fronarbeit
+  via: checked
+  checked: '2026-11-05'
+- title: Duden online, Fron
+  url: https://www.duden.de/rechtschreibung/Fron
+  via: checked
+  checked: '2026-11-05'
+- title: Duden online, Fronarbeit
+  url: https://www.duden.de/rechtschreibung/Fronarbeit
+  via: checked
+  checked: '2026-11-05'
+- title: Bayerische Gemeindeordnung, Art. 24
+  url: https://www.gesetze-bayern.de/Content/Document/BayGO-24
+  via: checked
+  checked: '2026-11-05'
+- title: Gemeindeordnung Baden-Württemberg, § 10
+  url: https://lxgesetze.de/gemo/10
+  via: checked
+  checked: '2026-11-05'
+- title: Historisches Lexikon der Schweiz, corvées
+  url: https://hls-dhs-dss.ch/fr/articles/008984/2022-09-15/
+  via: research/german/01
+- title: swissinfo, Das Ende der traditionellen Gemeindearbeiten in Auboranges
+  url: https://www.swissinfo.ch/ger/swiss-abroad/das-ende-der-traditionellen-gemeindearbeiten-in-auboranges/88007466
+  via: research/german/01
+- title: DWDS, Arbeitseinsatz
+  url: https://www.dwds.de/wb/Arbeitseinsatz
+  via: research/german/02
+- title: Duden online, Gemeinwerk
+  url: https://www.duden.de/rechtschreibung/Gemeinwerk
+  via: research/german/02
+- title: bpb, Sprache und Sprachgebrauch in der DDR
+  url: https://www.bpb.de/themen/parteien/sprache-und-politik/42769/sprache-und-sprachgebrauch-in-der-ddr/
+  via: research/german/01
+confidence: high

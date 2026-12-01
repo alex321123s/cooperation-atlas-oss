@@ -1,0 +1,125 @@
+# Word biography: spec section 5. Facts from research/german/01 and 02 and from the dictionary and
+# law pages fetched on the date below. Every `source` must appear in the sources list.
+id: genosse
+language: de
+checked: '2026-11-05'
+headword: Genosse and Genossenschaft
+gloss: A Genosse is a comrade or fellow member; a Genossenschaft is a cooperative owned by its members.
+senses:
+- word: Genosse
+  text: A member of a communist or socialist party, and a form of address; in West German contexts often a casual word for SPD members.
+  label: no label; "besonders DDR" for people serving such institutions
+  dictionary: DWDS (DWDS 2026); checked 2026-11-05
+  source: https://www.dwds.de/wb/Genosse
+- word: Genosse
+  text: A member of a cooperative.
+  label: Wirtschaft
+  dictionary: DWDS (DWDS 2026); checked 2026-11-05
+  source: https://www.dwds.de/wb/Genosse
+- word: Genosse
+  text: A companion; originally someone who shares the use of something, related to genießen.
+  label: allgemeiner, veraltend
+  dictionary: DWDS (DWDS 2026); Duden online "veraltend"; checked 2026-11-05
+  source: https://www.duden.de/rechtschreibung/Genosse
+- word: Genossenschaft
+  text: An association of people with shared, mostly economic aims.
+  label: no label
+  dictionary: DWDS (eWDG 1967); Duden online has no label either; checked 2026-11-05
+  date: Old High German ginōʒscaf, 8th century
+  source: https://www.dwds.de/wb/Genossenschaft
+timeline:
+- date: 8th century
+  event: Old High German ginōʒ is on record.
+  source: https://www.dwds.de/wb/Genosse
+- date: Mid-1870s
+  event: Genosse becomes the usual address in the Social Democratic Workers' Party.
+  source: https://www.dwds.de/wb/Genosse
+- date: Early 1950s to 1960
+  event: GDR collectivisation is coercive. Of more than 850,000 private farms, fewer than 19,000 remain by the end of 1960.
+  source: https://www.bpb.de/kurz-knapp/hintergrund-aktuell/292011/vor-60-jahren-gesetz-ueber-die-landwirtschaftlichen-produktionsgenossenschaften-in-der-ddr/
+- date: '1974'
+  event: Genosse peaks in German books.
+  source: https://books.google.com/ngrams/json?content=Genossenschaft,Genosse,Kollektiv,Solidarit%C3%A4t,Gemeinwohl,Gemeinnutz&year_start=1900&year_end=2019&corpus=de-2019&smoothing=3
+- date: 1990–91
+  event: Most LPG members keep farming cooperatively, according to a Left-party foundation.
+  source: https://www.rosalux.de/publikation/id/3368/agrargenossenschaften-heute-und-morgen-soziale-potenziale-als-genossenschaftliche-gemeinschaften
+- date: 30 Nov 2016
+  event: The cooperative idea becomes Germany's first entry on UNESCO's intangible-heritage list.
+  source: https://www.kmk.org/aktuelles-1/artikelansicht/genossenschaftsidee-und-praxis-als-erster-deutscher-beitrag-in-die-unesco-liste-des-immateriellen-kulturerbes-aufgenommen.html
+political_life:
+- value: regime use
+  note: In the GDR, Genosse meant SED members and the party itself.
+  source: https://www.dwds.de/wb/Genosse
+- value: coercion
+  note: Forced collectivisation ran under the name Produktionsgenossenschaft.
+  source: https://www.bpb.de/kurz-knapp/hintergrund-aktuell/292011/vor-60-jahren-gesetz-ueber-die-landwirtschaftlichen-produktionsgenossenschaften-in-der-ddr/
+- value: legal codification
+  note: § 1 GenG defines it as a society promoting its members through a shared business.
+  source: https://www.gesetze-im-internet.de/geng/__1.html
+- value: reclaiming
+  note: A 2022 study finds rural East Germans founding civic cooperatives.
+  source: https://zdk-hamburg.de/blog/2022/02/studie-zu-buergergenossenschaften-in-den-neuen-bundeslaendern
+today:
+  status: everyday
+  frequency: Duden frequency 3 of 5 for Genosse, 2 of 5 for Genossenschaft.
+  note: About 7,000 cooperatives hold some 21 million memberships, 17.5 million of them in cooperative banks. Genosse now also names housing-cooperative and SPD members.
+related:
+- word: Kollektiv
+  note: GDR word for a work team, a semantic loan from Russian. It peaked in books in 1976.
+  source: https://www.bpb.de/themen/parteien/sprache-und-politik/42769/sprache-und-sprachgebrauch-in-der-ddr/
+- word: Energiegenossenschaft
+  note: Eight were founded in 2006, 718 by 2013.
+  source: https://www.dgrv.de/wp-content/uploads/2024/07/DGRV_Energiegenossenschaften_Umfrage_2024_Englisch.pdf
+- word: Haubergsgenossenschaft
+  note: About 200 in the Siegerland still manage undivided cooperative forest.
+  source: https://www.westfalen-regional.de/de/haubergswirtschaft/
+sources:
+- title: DWDS, Genosse (definitions and Pfeifer etymology)
+  url: https://www.dwds.de/wb/Genosse
+  via: checked
+  checked: '2026-11-05'
+- title: DWDS, Genossenschaft
+  url: https://www.dwds.de/wb/Genossenschaft
+  via: checked
+  checked: '2026-11-05'
+- title: Duden online, Genosse
+  url: https://www.duden.de/rechtschreibung/Genosse
+  via: checked
+  checked: '2026-11-05'
+- title: Duden online, Genossenschaft
+  url: https://www.duden.de/rechtschreibung/Genossenschaft
+  via: checked
+  checked: '2026-11-05'
+- title: Genossenschaftsgesetz, § 1
+  url: https://www.gesetze-im-internet.de/geng/__1.html
+  via: checked
+  checked: '2026-11-05'
+- title: bpb, Gesetz über die landwirtschaftlichen Produktionsgenossenschaften in der DDR
+  url: https://www.bpb.de/kurz-knapp/hintergrund-aktuell/292011/vor-60-jahren-gesetz-ueber-die-landwirtschaftlichen-produktionsgenossenschaften-in-der-ddr/
+  via: research/german/01
+- title: bpb, Sprache und Sprachgebrauch in der DDR
+  url: https://www.bpb.de/themen/parteien/sprache-und-politik/42769/sprache-und-sprachgebrauch-in-der-ddr/
+  via: research/german/01
+- title: Google Books Ngram, Genossenschaft, Genosse, Kollektiv and others, 1900–2019
+  url: https://books.google.com/ngrams/json?content=Genossenschaft,Genosse,Kollektiv,Solidarit%C3%A4t,Gemeinwohl,Gemeinnutz&year_start=1900&year_end=2019&corpus=de-2019&smoothing=3
+  via: research/german/01
+- title: Rosa-Luxemburg-Stiftung, Agrargenossenschaften heute und morgen
+  url: https://www.rosalux.de/publikation/id/3368/agrargenossenschaften-heute-und-morgen-soziale-potenziale-als-genossenschaftliche-gemeinschaften
+  via: research/german/01
+- title: ZdK Hamburg, Studie zu Bürgergenossenschaften in den neuen Bundesländern (2022)
+  url: https://zdk-hamburg.de/blog/2022/02/studie-zu-buergergenossenschaften-in-den-neuen-bundeslaendern
+  via: research/german/01
+- title: KMK, Genossenschaftsidee und -praxis on the UNESCO list
+  url: https://www.kmk.org/aktuelles-1/artikelansicht/genossenschaftsidee-und-praxis-als-erster-deutscher-beitrag-in-die-unesco-liste-des-immateriellen-kulturerbes-aufgenommen.html
+  via: research/german/02
+- title: DGRV, Zahlen und Fakten der Genossenschaften 2026
+  url: https://www.dgrv.de/wp-content/uploads/2026/06/DGRV_Zahlen-und-Fakten-der-Genossenschaften-2026.pdf
+  via: research/german/02
+- title: DGRV, Energiegenossenschaften survey 2024
+  url: https://www.dgrv.de/wp-content/uploads/2024/07/DGRV_Energiegenossenschaften_Umfrage_2024_Englisch.pdf
+  via: research/german/02
+- title: LWL, Westfalen Regional, Die Haubergswirtschaft im südwestfälischen Bergland
+  url: https://www.westfalen-regional.de/de/haubergswirtschaft/
+  via: checked
+  checked: '2026-11-05'
+confidence: high

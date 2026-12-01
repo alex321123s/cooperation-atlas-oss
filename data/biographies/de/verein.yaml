@@ -1,0 +1,91 @@
+# Word biography: spec section 5. Facts from research/german/01 and 02 and from the pages fetched
+# on the date below. Every `source` must appear in the sources list.
+id: verein
+language: de
+checked: '2026-11-05'
+headword: Verein
+gloss: A club or association of people who pursue a shared activity or interest.
+senses:
+- word: Verein
+  text: A union of people formed to act together in a given field or to pursue shared interests.
+  label: no label
+  dictionary: DWDS (eWDG 1977); checked 2026-11-05
+  date: Early 19th century, for a group of people (Pfeifer)
+  source: https://www.dwds.de/wb/Verein
+- word: Verein
+  text: A group of people being criticised, as in "ein lahmer Verein".
+  label: umgangssprachlich, spöttisch, übertragen
+  dictionary: DWDS (eWDG 1977); Duden online "umgangssprachlich"; checked 2026-11-05
+  source: https://www.dwds.de/wb/Verein
+- word: im Verein mit
+  text: Together with, in combination with.
+  label: no label
+  dictionary: DWDS (eWDG 1977); Duden online; checked 2026-11-05
+  date: 19th century (Pfeifer)
+  source: https://www.dwds.de/wb/Verein
+timeline:
+- date: 16th century
+  event: Early New High German Vereine, feminine, means a union or an agreement.
+  source: https://www.dwds.de/wb/Verein
+- date: Early 19th century
+  event: The noun comes to name a joined group of people.
+  source: https://www.dwds.de/wb/Verein
+- date: 21 Dec 1848
+  event: The Frankfurt assembly's Grundrechte include the right of association. They lose force after the Prussian king refuses the crown in 1849.
+  source: https://www.bundestag.de/dokumente/textarchiv/1848-12-21-grundrechte-584354
+- date: 19th century
+  event: The Verein becomes the typical form of middle-class life and, in the second half of the century, of private charity.
+  source: https://www.bpb.de/apuz/27061/traditionslinien-buergerschaftlichen-engagements-in-deutschland
+- date: March 2026
+  event: The registers hold 628,992 Vereine, over 10,000 more than in 2022.
+  source: https://www.ziviz.de/sites/ziv/files/2026-09/vereinssterben_oder_neue_gruendungsdynamik.pdf
+political_life:
+- value: legal codification
+  note: GG Art. 9 gives all Germans the right to form Vereine and bans those against the constitutional order. Under § 21 BGB a non-commercial Verein gains legal capacity by entry in the register.
+  source: https://www.gesetze-im-internet.de/gg/art_9.html
+today:
+  status: everyday
+  frequency: Duden frequency 4 of 5; learner vocabulary at Goethe level A1 (DWDS) or B1 (Duden).
+  note: The ZiviZ paper reads the present as structural change, not as a dying off of Vereine. The Freiwilligensurvey 2024 finds volunteering mainly in formal structures, above all Vereine.
+related:
+- word: e.V.
+  note: Eingetragener Verein, the registered form.
+  source: https://www.gesetze-im-internet.de/bgb/__21.html
+- word: gemeinnützig
+  note: A computed DWDS collocate of Verein, defined for tax purposes in § 52 AO.
+  source: https://www.gesetze-im-internet.de/ao_1977/__52.html
+sources:
+- title: DWDS, Verein (definitions and Pfeifer etymology)
+  url: https://www.dwds.de/wb/Verein
+  via: checked
+  checked: '2026-11-05'
+- title: Duden online, Verein
+  url: https://www.duden.de/rechtschreibung/Verein
+  via: checked
+  checked: '2026-11-05'
+- title: Deutscher Bundestag, Die Grundrechte des deutschen Volkes (21 Dec 1848)
+  url: https://www.bundestag.de/dokumente/textarchiv/1848-12-21-grundrechte-584354
+  via: checked
+  checked: '2026-11-05'
+- title: Sachße, Traditionslinien bürgerschaftlichen Engagements in Deutschland (bpb, 2002)
+  url: https://www.bpb.de/apuz/27061/traditionslinien-buergerschaftlichen-engagements-in-deutschland
+  via: checked
+  checked: '2026-11-05'
+- title: ZiviZ, Vereinssterben oder neue Gründungsdynamik? (Sep 2026)
+  url: https://www.ziviz.de/sites/ziv/files/2026-09/vereinssterben_oder_neue_gruendungsdynamik.pdf
+  via: checked
+  checked: '2026-11-05'
+- title: Grundgesetz, Art. 9
+  url: https://www.gesetze-im-internet.de/gg/art_9.html
+  via: checked
+  checked: '2026-11-05'
+- title: Bürgerliches Gesetzbuch, § 21
+  url: https://www.gesetze-im-internet.de/bgb/__21.html
+  via: checked
+  checked: '2026-11-05'
+- title: Abgabenordnung, § 52
+  url: https://www.gesetze-im-internet.de/ao_1977/__52.html
+  via: checked
+  checked: '2026-11-05'
+confidence: medium
+confidence_note: Word history, law and current figures are firm. The social history rests on one essay, and the Nazi and GDR years are left out because no source for them was checked.

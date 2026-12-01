@@ -1,0 +1,68 @@
+# The concept list. Corners: community, relationships, feelings, respect, nature-time, knowledge.
+concepts:
+  # community
+  - {id: unpaid-community-work-day, corner: community, source_lang: qu, short: "a day of unpaid community work", meaning: "A day of unpaid work that a community does together for the common good (dugnad, minka)."}
+  - {id: reciprocal-labour-exchange, corner: community, source_lang: qu, short: "labour exchanged between neighbours", meaning: "Labour given to a neighbour and returned in kind later (ayni, meitheal)."}
+  - {id: common-land, corner: community, source_lang: de, short: "land held in common", meaning: "Land held and used in common by a community (Allmende)."}
+  - {id: mutual-aid-in-crisis, corner: community, short: "neighbours helping each other in a crisis", meaning: "Neighbours helping each other through a move or a crisis (bayanihan)."}
+  - {id: pooling-money-for-a-cause, corner: community, short: "pooling money for a cause", meaning: "Many people putting money together for a shared cause (harambee)."}
+  - {id: person-through-others, corner: community, short: "being a person through others", meaning: "The idea that a person is a person through other people (ubuntu)."}
+  - {id: cooperative-business, corner: community, source_lang: de, short: "a member-owned business", meaning: "A business owned and run by its members (Genossenschaft)."}
+  - {id: rivalry-competition, corner: community, source_lang: de, kind: rivalry, short: "rivalry", meaning: "Rivalry or competition between people or groups (Wettbewerb)."}
+  - {id: neighbour-success-envy, corner: community, kind: rivalry, short: "envy of a neighbour's success", meaning: "Envy of a neighbour's success."}
+  - {id: sharing-out-harvest, corner: community, short: "sharing out a catch or harvest", meaning: "Sharing out a catch or harvest among those involved."}
+  # relationships
+  - {id: older-sibling-address, corner: relationships, source_lang: vi, short: "addressing someone as an older sibling", meaning: "Older brother or older sister used as a form of address."}
+  - {id: younger-sibling, corner: relationships, short: "a younger sibling", meaning: "A younger sibling, named as such."}
+  - {id: extended-family-unit, corner: relationships, short: "the extended family as one unit", meaning: "The extended family seen as one unit (ohana)."}
+  - {id: kinship-belonging, corner: relationships, short: "kinship and belonging", meaning: "Kinship and the sense of belonging it gives (whanaungatanga)."}
+  - {id: in-group-out-group, corner: relationships, short: "the line between in-group and out-group", meaning: "The line between those inside your group and those outside it (uchi/soto)."}
+  - {id: close-friend-vs-acquaintance, corner: relationships, short: "a close friend as against an acquaintance", meaning: "Separate terms for a close friend and a mere acquaintance."}
+  - {id: child-in-laws-parents, corner: relationships, short: "your child's parents-in-law", meaning: "The parents-in-law of your child: the parents of your child's spouse."}
+  - {id: people-you-eat-with, corner: relationships, short: "the people you share meals with", meaning: "The people you share meals with, as a group."}
+  - {id: neighbour-as-obligation, corner: relationships, short: "being a neighbour as a duty", meaning: "Being a neighbour understood as carrying duties."}
+  - {id: guest-host-bond, corner: relationships, short: "the bond between guest and host", meaning: "The mutual bond between a guest and a host."}
+  # feelings
+  - {id: joy-at-misfortune, corner: feelings, source_lang: de, short: "joy at another's misfortune", meaning: "Joy at another person's misfortune (Schadenfreude)."}
+  - {id: longing-for-far-places, corner: feelings, source_lang: de, short: "longing for far-away places", meaning: "Longing for far-away places (Fernweh)."}
+  - {id: sheltered-warmth, corner: feelings, source_lang: de, short: "sheltered warmth", meaning: "The feeling of being safe, sheltered and warmly held (Geborgenheit)."}
+  - {id: cosy-togetherness, corner: feelings, short: "cosy togetherness", meaning: "Cosy togetherness (hygge)."}
+  - {id: longing-for-the-lost, corner: feelings, short: "longing for what is lost", meaning: "Longing for what has been lost (saudade)."}
+  - {id: shame-before-group, corner: feelings, short: "shame before your group", meaning: "Shame in front of your group."}
+  - {id: pride-in-group, corner: feelings, short: "pride in your group", meaning: "Pride in the group you belong to."}
+  - {id: sadness-at-transience, corner: feelings, short: "sadness at the passing of things", meaning: "Quiet sadness at the passing of things (mono no aware)."}
+  - {id: obligation-of-gratitude, corner: feelings, short: "gratitude felt as a debt", meaning: "Gratitude felt as an obligation or debt."}
+  - {id: embarrassment-for-others, corner: feelings, source_lang: de, short: "embarrassment for someone else", meaning: "Embarrassment felt on someone else's behalf (Fremdscham)."}
+  # respect
+  - {id: formal-informal-you, corner: respect, short: "a formal and an informal you", meaning: "Different ways of saying \"you\" for formal and informal address."}
+  - {id: humble-i, corner: respect, short: "a humble I", meaning: "A humble way of saying \"I\"."}
+  - {id: speech-levels, corner: respect, short: "speech levels that follow rank", meaning: "Speech levels that change with the rank of the person addressed."}
+  - {id: seniority-by-age, corner: respect, short: "rank that comes with age", meaning: "Rank that follows from being older."}
+  - {id: face-dignity, corner: respect, short: "face or dignity", meaning: "Face or dignity: standing that can be kept or lost."}
+  - {id: deference-to-elders, corner: respect, short: "deference to older people", meaning: "Deference shown to older people."}
+  - {id: honouring-a-guest, corner: respect, short: "honouring a guest", meaning: "Honouring a guest."}
+  - {id: title-instead-of-name, corner: respect, short: "using a title instead of a name", meaning: "Addressing someone by a title instead of their name."}
+  - {id: inclusive-exclusive-we, corner: respect, short: "an inclusive and an exclusive we", meaning: "Separate forms for \"we including you\" and \"we not including you\"."}
+  - {id: self-lowering-apology, corner: respect, short: "an apology that lowers the speaker", meaning: "An apology that lowers the speaker."}
+  # nature-time
+  - {id: end-of-working-day, corner: nature-time, source_lang: de, short: "the end of the working day", meaning: "The end of the working day and the free time after it (Feierabend)."}
+  - {id: evening-red-sky, corner: nature-time, short: "the red evening sky", meaning: "The red sky of the evening."}
+  - {id: named-meal-rest-times, corner: nature-time, short: "named meal and rest times", meaning: "Named times of day for meals or rest."}
+  - {id: seasons-beyond-four, corner: nature-time, short: "seasons beyond the four", meaning: "Named seasons other than the standard four."}
+  - {id: landscape-directions, corner: nature-time, short: "directions by landscape", meaning: "Giving directions by landscape (uphill, seaward) rather than left and right."}
+  - {id: group-rest-day, corner: nature-time, short: "a group rest day", meaning: "A day of rest kept by the whole group."}
+  - {id: before-dawn, corner: nature-time, short: "the time before dawn", meaning: "The time just before dawn."}
+  - {id: moonlight-on-water, corner: nature-time, short: "moonlight on water", meaning: "Moonlight reflected on water."}
+  - {id: day-after-tomorrow, corner: nature-time, short: "the day after tomorrow", meaning: "The day after tomorrow."}
+  - {id: past-seen-as-ahead, corner: nature-time, short: "the past as lying ahead", meaning: "The past thought of as lying ahead of you, the future behind."}
+  # knowledge
+  - {id: seen-with-own-eyes, corner: knowledge, short: "having seen something yourself", meaning: "Knowing something because you saw it with your own eyes."}
+  - {id: heard-from-others, corner: knowledge, short: "knowing from hearsay", meaning: "Knowing something only from what others said (hearsay)."}
+  - {id: inferred-from-evidence, corner: knowledge, short: "knowing by inference", meaning: "Knowing something by inference from evidence."}
+  - {id: supposedly, corner: knowledge, source_lang: de, short: "a claim not vouched for", meaning: "Supposedly: claimed, but not vouched for by the speaker (angeblich)."}
+  - {id: probably, corner: knowledge, source_lang: de, short: "what is likely", meaning: "Probably: likely, but not certain (wohl)."}
+  - {id: common-knowledge, corner: knowledge, short: "what everybody knows", meaning: "What everybody knows."}
+  - {id: not-mine-to-know, corner: knowledge, short: "what is not yours to know", meaning: "Something that is not yours to know."}
+  - {id: teaching-by-an-elder, corner: knowledge, short: "teaching by an older person", meaning: "Teaching passed on by an older person."}
+  - {id: shared-saying, corner: knowledge, short: "a saying everyone shares", meaning: "A saying that everyone shares."}
+  - {id: tacit-know-how, corner: knowledge, short: "know-how that is hard to put into words", meaning: "Practical know-how that is hard to put into words."}

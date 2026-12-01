@@ -1,0 +1,80 @@
+# Word biography: spec section 5. Facts from research/german/01 and 02 and from the pages fetched
+# on the date below. Every `source` must appear in the sources list.
+id: allmende
+language: de
+checked: '2026-11-05'
+headword: Allmende
+gloss: Land a community holds and uses in common, such as fields, meadows and woods.
+senses:
+- word: Allmende
+  text: Municipal property in fields, meadows and woods, used in common.
+  label: veraltet
+  dictionary: DWDS (eWDG 1967); checked 2026-11-05
+  source: https://www.dwds.de/wb/Allmende
+- word: Allmende
+  text: Common municipal land.
+  label: no label
+  dictionary: Duden online; no frequency shown; checked 2026-11-05
+  date: Middle High German almende, al(ge)meinde
+  source: https://www.duden.de/rechtschreibung/Allmende
+timeline:
+- date: Middle High German
+  event: The word is on record as almende or al(ge)meinde.
+  source: https://www.duden.de/rechtschreibung/Allmende
+- date: '1967'
+  event: The East Berlin dictionary eWDG labels it "veraltet", a label DWDS still shows.
+  source: https://www.dwds.de/wb/Allmende
+- date: Late 1960s
+  event: Garrett Hardin's "The Tragedy of the Commons" appears in Science. In German it is known as the "Tragik der Allmende".
+  source: https://www.bpb.de/apuz/33206/was-sind-gemeingueter-essay
+- date: '2009'
+  event: Elinor Ostrom becomes the first woman to receive the economics Nobel prize.
+  source: https://www.bpb.de/apuz/33206/was-sind-gemeingueter-essay
+- date: '2010'
+  event: Die Zeit calls an Allmende the meta-theory of the internet.
+  source: https://www.dwds.de/wb/Allmende
+- date: '2011'
+  event: Helfrich and Stein answer that Hardin described a no man's land, not an Allmende, and treat Gemeingüter, Allmende and Commons as one thing.
+  source: https://www.bpb.de/apuz/33206/was-sind-gemeingueter-essay
+- date: '2019'
+  event: Helfrich and Bollier reject every German candidate as too narrow and keep "Commons" and "Commoning".
+  source: https://www.degruyterbrill.com/publication/isbn/9783839445303/downloadAsset/9783839445303_Leseprobe.pdf
+political_life:
+- value: reclaiming
+  note: The commons movement turned a word for old village land into a word for shared resources of any kind. DWDS's computed collocates now include digital, global and privatisieren.
+  source: https://www.dwds.de/wb/Allmende
+today:
+  status: historical
+  frequency: By 2022 "Commons" was about 7 times as frequent in German books, a count that includes English names like Creative Commons.
+  note: The label is still "veraltet", yet the word is in use again, often with Tragik or Tragödie beside it.
+related:
+- word: Allmend, Allmeind, Allmein
+  note: Swiss forms listed by DWDS, from openthesaurus.
+  source: https://www.dwds.de/wb/Allmende
+- word: gemeine Mark
+  note: A specialist, historical synonym.
+  source: https://www.dwds.de/wb/Allmende
+- word: Commons
+  note: The loan that has largely taken over the debate.
+  source: https://books.google.com/ngrams/json?content=Mitarbeitende%2CTeamwork%2CCommons%2CGemeing%C3%BCter%2CCommunity%2Cteilen&year_start=1946&year_end=2022&corpus=de&smoothing=3
+sources:
+- title: DWDS, Allmende
+  url: https://www.dwds.de/wb/Allmende
+  via: checked
+  checked: '2026-11-05'
+- title: Duden online, Allmende
+  url: https://www.duden.de/rechtschreibung/Allmende
+  via: checked
+  checked: '2026-11-05'
+- title: Helfrich and Stein, Was sind Gemeingüter? (bpb, Aus Politik und Zeitgeschichte, 5 Jul 2011)
+  url: https://www.bpb.de/apuz/33206/was-sind-gemeingueter-essay
+  via: checked
+  checked: '2026-11-05'
+- title: Helfrich and Bollier (2019), sample pages
+  url: https://www.degruyterbrill.com/publication/isbn/9783839445303/downloadAsset/9783839445303_Leseprobe.pdf
+  via: research/german/02
+- title: Google Books Ngram, Commons and others, 1946–2022
+  url: https://books.google.com/ngrams/json?content=Mitarbeitende%2CTeamwork%2CCommons%2CGemeing%C3%BCter%2CCommunity%2Cteilen&year_start=1946&year_end=2022&corpus=de&smoothing=3
+  via: research/german/02
+confidence: medium
+confidence_note: The dictionary and commons-debate facts are firm. The word's older history is thin here, because the Historical Lexicon of Switzerland refused our request and no other history of the institution was read.

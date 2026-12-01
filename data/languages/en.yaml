@@ -1,0 +1,484 @@
+language: English
+code: en
+group: major
+entries:
+- concept: unpaid-community-work-day
+  form: word
+  text: working bee
+  literal: ''
+  example: The school holds a working bee every autumn.
+  audio: ''
+  source: 'Wiktionary (en), s.v. working bee: https://en.wiktionary.org/wiki/working_bee'
+  confidence: medium
+- concept: reciprocal-labour-exchange
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: common-land
+  form: word
+  text: commons
+  literal: ''
+  example: Villagers grazed their sheep on the commons.
+  audio: ''
+  source: 'Wiktionary (en), s.v. commons: https://en.wiktionary.org/wiki/commons'
+  confidence: medium
+- concept: mutual-aid-in-crisis
+  form: word
+  text: mutual aid
+  literal: ''
+  example: After the flood, a mutual aid group formed on our street.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. mutual aid: https://dictionary.cambridge.org/dictionary/english/mutual-aid'
+  confidence: high
+- concept: pooling-money-for-a-cause
+  form: word
+  text: whip-round
+  literal: ''
+  example: We had a whip-round for her leaving present.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. whip-round: https://dictionary.cambridge.org/dictionary/english/whip-round'
+  confidence: high
+- concept: person-through-others
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: cooperative-business
+  form: word
+  text: cooperative
+  literal: ''
+  example: The bakery is run as a cooperative.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. cooperative: https://dictionary.cambridge.org/dictionary/english/cooperative; Wiktionary (en), s.v. cooperative: https://en.wiktionary.org/wiki/cooperative'
+  confidence: high
+- concept: rivalry-competition
+  form: word
+  text: rivalry, competition
+  literal: ''
+  example: The rivalry between the two villages is old.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. rivalry: https://dictionary.cambridge.org/dictionary/english/rivalry; Cambridge Dictionary, s.v. competition: https://dictionary.cambridge.org/dictionary/english/competition'
+  confidence: high
+- concept: neighbour-success-envy
+  form: word
+  text: envy
+  literal: ''
+  example: Their new car was the envy of the street.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. envy: https://dictionary.cambridge.org/dictionary/english/envy'
+  confidence: high
+- concept: sharing-out-harvest
+  form: word
+  text: share-out
+  literal: ''
+  example: The crew met for the share-out of the catch.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. share-out: https://dictionary.cambridge.org/dictionary/english/share-out'
+  confidence: medium
+- concept: older-sibling-address
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: younger-sibling
+  form: phrase
+  text: younger brother, younger sister
+  literal: ''
+  example: This is my younger sister.
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: extended-family-unit
+  form: word
+  text: extended family
+  literal: ''
+  example: She grew up in a large extended family.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. extended family: https://dictionary.cambridge.org/dictionary/english/extended-family'
+  confidence: high
+- concept: kinship-belonging
+  form: word
+  text: kinship
+  literal: ''
+  example: They felt a strong sense of kinship.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. kinship: https://dictionary.cambridge.org/dictionary/english/kinship'
+  confidence: high
+- concept: in-group-out-group
+  form: word
+  text: in-group, out-group
+  literal: ''
+  example: People tend to favour their in-group.
+  audio: ''
+  source: 'Wiktionary (en), s.v. in-group: https://en.wiktionary.org/wiki/in-group; Wiktionary (en), s.v. out-group: https://en.wiktionary.org/wiki/out-group'
+  confidence: medium
+- concept: close-friend-vs-acquaintance
+  form: word
+  text: friend, acquaintance
+  literal: ''
+  example: He is an acquaintance, not really a friend.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. acquaintance: https://dictionary.cambridge.org/dictionary/english/acquaintance'
+  confidence: high
+- concept: child-in-laws-parents
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: people-you-eat-with
+  form: word
+  text: messmate, commensal
+  literal: ''
+  example: He shared his rations with his messmates.
+  audio: ''
+  source: 'Wiktionary (en), s.v. messmate: https://en.wiktionary.org/wiki/messmate; Wiktionary (en), s.v. commensal: https://en.wiktionary.org/wiki/commensal'
+  confidence: medium
+- concept: neighbour-as-obligation
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: guest-host-bond
+  form: word
+  text: hospitality
+  literal: ''
+  example: Thank you for your hospitality.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. hospitality: https://dictionary.cambridge.org/dictionary/english/hospitality'
+  confidence: medium
+- concept: joy-at-misfortune
+  form: word
+  text: schadenfreude
+  literal: harm joy (German loanword)
+  example: He felt a flicker of schadenfreude.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. schadenfreude: https://dictionary.cambridge.org/dictionary/english/schadenfreude'
+  confidence: high
+- concept: longing-for-far-places
+  form: word
+  text: wanderlust
+  literal: wander desire (German loanword)
+  example: Every spring her wanderlust returns.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. wanderlust: https://dictionary.cambridge.org/dictionary/english/wanderlust'
+  confidence: high
+- concept: sheltered-warmth
+  form: word
+  text: snug
+  literal: ''
+  example: The children were snug in their beds.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. snug: https://dictionary.cambridge.org/dictionary/english/snug'
+  confidence: high
+- concept: cosy-togetherness
+  form: word
+  text: cosiness
+  literal: ''
+  example: We loved the cosiness of the little cabin.
+  audio: ''
+  source: 'Wiktionary (en), s.v. cosiness: https://en.wiktionary.org/wiki/cosiness; Cambridge Dictionary, s.v. cosy: https://dictionary.cambridge.org/dictionary/english/cosy'
+  confidence: high
+- concept: longing-for-the-lost
+  form: word
+  text: nostalgia
+  literal: ''
+  example: He spoke of his old town with nostalgia.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. nostalgia: https://dictionary.cambridge.org/dictionary/english/nostalgia'
+  confidence: high
+- concept: shame-before-group
+  form: word
+  text: disgrace
+  literal: ''
+  example: He brought disgrace on the whole team.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. disgrace: https://dictionary.cambridge.org/dictionary/english/disgrace'
+  confidence: high
+- concept: pride-in-group
+  form: word
+  text: esprit de corps
+  literal: spirit of the body (French)
+  example: The unit has a strong esprit de corps.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. esprit de corps: https://dictionary.cambridge.org/dictionary/english/esprit-de-corps'
+  confidence: high
+- concept: sadness-at-transience
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: obligation-of-gratitude
+  form: word
+  text: beholden
+  literal: ''
+  example: I do not want to be beholden to anyone.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. beholden: https://dictionary.cambridge.org/dictionary/english/beholden'
+  confidence: high
+- concept: embarrassment-for-others
+  form: word
+  text: secondhand embarrassment
+  literal: ''
+  example: I felt secondhand embarrassment during his speech.
+  audio: ''
+  source: 'Wiktionary (en), s.v. secondhand embarrassment: https://en.wiktionary.org/wiki/secondhand_embarrassment'
+  confidence: medium
+- concept: formal-informal-you
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'WALS Online, feature 45A, English: "No politeness distinction": https://wals.info/valuesets/45A-eng'
+  confidence: high
+- concept: humble-i
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: speech-levels
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: seniority-by-age
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: face-dignity
+  form: word
+  text: dignity, face
+  literal: ''
+  example: She kept her dignity throughout.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. dignity: https://dictionary.cambridge.org/dictionary/english/dignity; Cambridge Dictionary, s.v. lose face: https://dictionary.cambridge.org/dictionary/english/lose-face'
+  confidence: high
+- concept: deference-to-elders
+  form: word
+  text: deference
+  literal: ''
+  example: They treated the old man with deference.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. deference: https://dictionary.cambridge.org/dictionary/english/deference'
+  confidence: high
+- concept: honouring-a-guest
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: title-instead-of-name
+  form: word
+  text: sir
+  literal: ''
+  example: Excuse me, sir.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. sir: https://dictionary.cambridge.org/dictionary/english/sir'
+  confidence: high
+- concept: inclusive-exclusive-we
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: 'WALS Online, feature 39A, English: "No inclusive/exclusive": https://wals.info/valuesets/39A-eng'
+  confidence: high
+- concept: self-lowering-apology
+  form: word
+  text: mea culpa
+  literal: my fault (Latin)
+  example: The minister issued a public mea culpa.
+  audio: ''
+  source: 'Wiktionary (en), s.v. mea culpa: https://en.wiktionary.org/wiki/mea_culpa'
+  confidence: medium
+- concept: end-of-working-day
+  form: word
+  text: quitting time
+  literal: ''
+  example: It's nearly quitting time.
+  audio: ''
+  source: 'Wiktionary (en), s.v. quitting time: https://en.wiktionary.org/wiki/quitting_time'
+  confidence: medium
+- concept: evening-red-sky
+  form: word
+  text: afterglow
+  literal: ''
+  example: The afterglow lit up the western sky.
+  audio: ''
+  source: 'Wiktionary (en), s.v. afterglow: https://en.wiktionary.org/wiki/afterglow'
+  confidence: medium
+- concept: named-meal-rest-times
+  form: word
+  text: lunchtime, teatime
+  literal: ''
+  example: See you at lunchtime.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. lunchtime: https://dictionary.cambridge.org/dictionary/english/lunchtime; Cambridge Dictionary, s.v. teatime: https://dictionary.cambridge.org/dictionary/english/teatime'
+  confidence: high
+- concept: seasons-beyond-four
+  form: word
+  text: Indian summer
+  literal: ''
+  example: We had an Indian summer this October.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. Indian summer: https://dictionary.cambridge.org/dictionary/english/Indian-summer'
+  confidence: high
+- concept: landscape-directions
+  form: word
+  text: uphill, seaward
+  literal: ''
+  example: The path runs uphill, then seaward.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. uphill: https://dictionary.cambridge.org/dictionary/english/uphill; Wiktionary (en), s.v. seaward: https://en.wiktionary.org/wiki/seaward'
+  confidence: medium
+- concept: group-rest-day
+  form: word
+  text: Sabbath
+  literal: ''
+  example: The shops close on the Sabbath.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. sabbath: https://dictionary.cambridge.org/dictionary/english/sabbath'
+  confidence: high
+- concept: before-dawn
+  form: word
+  text: predawn
+  literal: ''
+  example: We left in the predawn dark.
+  audio: ''
+  source: 'Wiktionary (en), s.v. predawn: https://en.wiktionary.org/wiki/predawn'
+  confidence: medium
+- concept: moonlight-on-water
+  form: word
+  text: moonglade
+  literal: ''
+  example: A moonglade stretched across the bay.
+  audio: ''
+  source: 'Wiktionary (en), s.v. moonglade: https://en.wiktionary.org/wiki/moonglade'
+  confidence: medium
+- concept: day-after-tomorrow
+  form: phrase
+  text: the day after tomorrow
+  literal: ''
+  example: We leave the day after tomorrow.
+  audio: ''
+  source: 'Wiktionary (en), s.v. overmorrow: https://en.wiktionary.org/wiki/overmorrow'
+  confidence: medium
+- concept: past-seen-as-ahead
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: seen-with-own-eyes
+  form: phrase
+  text: with my own eyes
+  literal: ''
+  example: I saw it with my own eyes.
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: heard-from-others
+  form: word
+  text: hearsay
+  literal: ''
+  example: That is only hearsay.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. hearsay: https://dictionary.cambridge.org/dictionary/english/hearsay'
+  confidence: high
+- concept: inferred-from-evidence
+  form: word
+  text: apparently
+  literal: ''
+  example: Apparently it rained overnight.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. apparently: https://dictionary.cambridge.org/dictionary/english/apparently; Wiktionary (en), s.v. apparently: https://en.wiktionary.org/wiki/apparently'
+  confidence: high
+- concept: supposedly
+  form: word
+  text: supposedly
+  literal: ''
+  example: He is supposedly ill.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. supposedly: https://dictionary.cambridge.org/dictionary/english/supposedly'
+  confidence: high
+- concept: probably
+  form: word
+  text: probably
+  literal: ''
+  example: She is probably home by now.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. probably: https://dictionary.cambridge.org/dictionary/english/probably'
+  confidence: high
+- concept: common-knowledge
+  form: word
+  text: common knowledge
+  literal: ''
+  example: It is common knowledge in the village.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. common knowledge: https://dictionary.cambridge.org/dictionary/english/common-knowledge'
+  confidence: high
+- concept: not-mine-to-know
+  form: none
+  text: ''
+  literal: ''
+  example: ''
+  audio: ''
+  source: unverified
+  confidence: low
+- concept: teaching-by-an-elder
+  form: word
+  text: mentor
+  literal: ''
+  example: The old master became her mentor.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. mentor: https://dictionary.cambridge.org/dictionary/english/mentor'
+  confidence: medium
+- concept: shared-saying
+  form: word
+  text: proverb
+  literal: ''
+  example: As the proverb says, practice makes perfect.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. proverb: https://dictionary.cambridge.org/dictionary/english/proverb'
+  confidence: high
+- concept: tacit-know-how
+  form: word
+  text: know-how
+  literal: ''
+  example: That kind of know-how is hard to teach.
+  audio: ''
+  source: 'Cambridge Dictionary, s.v. know-how: https://dictionary.cambridge.org/dictionary/english/know-how'
+  confidence: high

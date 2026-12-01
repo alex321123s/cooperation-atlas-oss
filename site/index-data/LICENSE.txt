@@ -1,0 +1,2 @@
+The index data in this folder is derived from Wiktionary (https://www.wiktionary.org/) through the kaikki.org extracts and from wordfreq, and is shared under CC BY-SA 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/). Each word links to its dictionary entry, where the authors are credited. Sources: see the Methods page. Labels, corners and statuses are machine-made, not dictionary text.

@@ -1,0 +1,90 @@
+# Word biography: spec section 5. Facts from research/german/01 and 02 and from the pages fetched
+# on the date below. Every `source` must appear in the sources list.
+id: gemeinwerk
+language: de
+checked: '2026-11-05'
+headword: Gemeinwerk
+gloss: Unpaid shared work for a municipality or a cooperative, a word used in Switzerland.
+senses:
+- word: Gemeinwerk
+  text: Unpaid shared work for the municipality, a cooperative or the like.
+  label: CH
+  dictionary: DWDS (Duden GWDS 1999, DWDS 2021); checked 2026-11-05
+  source: https://www.dwds.de/wb/Gemeinwerk
+- word: Gemeinwerk
+  text: The same definition, with the example "Gemeinwerk leisten".
+  label: schweizerisch
+  dictionary: Duden online; checked 2026-11-05
+  source: https://www.duden.de/rechtschreibung/Gemeinwerk
+- word: Gemeinwerk
+  text: A synonym of Zusammenarbeit, working together.
+  label: selten
+  dictionary: DWDS (Duden GWDS 1999, DWDS 2021); checked 2026-11-05
+  source: https://www.dwds.de/wb/Gemeinwerk
+timeline:
+- date: '1963'
+  event: The Berliner Zeitung writes of the "Gemeinwerk des Volkes", in the rarer sense.
+  source: https://www.dwds.de/wb/Gemeinwerk
+- date: '2001'
+  event: The FAZ recalls that municipalities once owned all the woods and obliged every citizen to give days of work in the "Gemeinwerk".
+  source: https://www.dwds.de/wb/Gemeinwerk
+- date: '2004'
+  event: The NZZ reports that Grindelwald's rule is inadmissible, because it obliges all landowners to Gemeinwerk alike, whatever they own.
+  source: https://www.dwds.de/wb/Gemeinwerk
+- date: '2005'
+  event: Der Bund reports that Deisswil still calls citizens out to repair a road, against payment.
+  source: https://www.dwds.de/wb/Gemeinwerk
+- date: '2012'
+  event: The Luzerner Zeitung reports that the rules of the Urnerboden alp cooperative oblige its members to Gemeinwerk.
+  source: https://www.dwds.de/wb/Gemeinwerk
+political_life:
+- value: legal codification
+  note: Municipal and alp-cooperative rules set the duty down, as at Urnerboden.
+  source: https://www.dwds.de/wb/Gemeinwerk
+- value: coercion
+  note: The word is not simply voluntary. In the dictionary's examples people are obliged to it, by municipalities and by alp cooperatives alike.
+  source: https://www.dwds.de/wb/Gemeinwerk
+today:
+  status: regional
+  frequency: Duden frequency 1 of 5.
+  note: In Valais it still means the yearly shared upkeep of irrigation channels. Germany has no positive, everyday, nationwide noun for such a day.
+related:
+- word: Fronarbeit
+  note: The Swiss word for voluntary unpaid community work.
+  source: https://www.dwds.de/wb/Fronarbeit
+- word: Hand- und Spanndienste
+  note: The legal, compulsory form in Bavaria.
+  source: https://www.gesetze-bayern.de/Content/Document/BayGO-24
+- word: Rama dama
+  note: Bavarian, from Munich's rubble clearing of 1949 (tertiary source).
+  source: https://en.wikipedia.org/wiki/Rama_dama
+- word: Dreck-weg-Tag
+  note: Düsseldorf's event, with more than 17,000 volunteers in 2025; an event name, not a common noun.
+  source: https://www.ddorf-aktuell.de/?p=137638
+sources:
+- title: DWDS, Gemeinwerk (definitions and newspaper examples)
+  url: https://www.dwds.de/wb/Gemeinwerk
+  via: checked
+  checked: '2026-11-05'
+- title: Duden online, Gemeinwerk
+  url: https://www.duden.de/rechtschreibung/Gemeinwerk
+  via: checked
+  checked: '2026-11-05'
+- title: Traditionelle Bewässerung, LOW Letter 2020 (BORIS, University of Bern)
+  url: https://boris.unibe.ch/151563/1/2020_LOW_Letter_Traditionelle_Bewa_sserung.pdf
+  via: research/german/02
+- title: DWDS, Fronarbeit
+  url: https://www.dwds.de/wb/Fronarbeit
+  via: checked
+  checked: '2026-11-05'
+- title: Bayerische Gemeindeordnung, Art. 24
+  url: https://www.gesetze-bayern.de/Content/Document/BayGO-24
+  via: research/german/01
+- title: Wikipedia, Rama dama
+  url: https://en.wikipedia.org/wiki/Rama_dama
+  via: research/german/02
+- title: ddorf-aktuell, Dreck-weg-Tag 2025
+  url: https://www.ddorf-aktuell.de/?p=137638
+  via: research/german/02
+confidence: medium
+confidence_note: The labels are firm. The history comes from newspaper examples in DWDS, not from a history of the practice, because the Historical Lexicon of Switzerland refused our request. No first date for the word was found.
