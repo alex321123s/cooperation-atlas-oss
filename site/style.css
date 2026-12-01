@@ -13,42 +13,83 @@
 @font-face { font-family: "Noto Naskh Arabic"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("fonts/NotoNaskhArabic-arabic-var.woff2") format("woff2"); unicode-range: U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC; }
 @font-face { font-family: "Noto Serif Devanagari"; font-style: normal; font-weight: 100 900; font-display: swap; src: url("fonts/NotoSerifDevanagari-devanagari-var.woff2") format("woff2"); unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09; }
 @font-face { font-family: "Noto Sans Canadian Aboriginal"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/NotoSansCanadianAboriginal-400.woff2") format("woff2"); unicode-range: U+02C7,U+02D8-02D9,U+02DB,U+0307,U+1400-167F,U+18B0-18F5,U+25CC,U+11AB0-11ABF; }
+@font-face { font-family: "Alegreya Sans"; font-style: italic; font-weight: 400; font-display: swap; src: url("fonts/AlegreyaSans-cyrillic-400-italic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Alegreya Sans"; font-style: italic; font-weight: 400; font-display: swap; src: url("fonts/AlegreyaSans-vietnamese-400-italic.woff2") format("woff2"); unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: "Alegreya Sans"; font-style: italic; font-weight: 400; font-display: swap; src: url("fonts/AlegreyaSans-latinext-400-italic.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Alegreya Sans"; font-style: italic; font-weight: 400; font-display: swap; src: url("fonts/AlegreyaSans-latin-400-italic.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Alegreya Sans"; font-style: italic; font-weight: 700; font-display: swap; src: url("fonts/AlegreyaSans-cyrillic-700-italic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Alegreya Sans"; font-style: italic; font-weight: 700; font-display: swap; src: url("fonts/AlegreyaSans-vietnamese-700-italic.woff2") format("woff2"); unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: "Alegreya Sans"; font-style: italic; font-weight: 700; font-display: swap; src: url("fonts/AlegreyaSans-latinext-700-italic.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Alegreya Sans"; font-style: italic; font-weight: 700; font-display: swap; src: url("fonts/AlegreyaSans-latin-700-italic.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/AlegreyaSans-cyrillic-400.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/AlegreyaSans-vietnamese-400.woff2") format("woff2"); unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/AlegreyaSans-latinext-400.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/AlegreyaSans-latin-400.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/AlegreyaSans-cyrillic-500.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/AlegreyaSans-vietnamese-500.woff2") format("woff2"); unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/AlegreyaSans-latinext-500.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/AlegreyaSans-latin-500.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/AlegreyaSans-cyrillic-700.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/AlegreyaSans-vietnamese-700.woff2") format("woff2"); unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/AlegreyaSans-latinext-700.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/AlegreyaSans-latin-700.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: 800; font-display: swap; src: url("fonts/AlegreyaSans-cyrillic-800.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: 800; font-display: swap; src: url("fonts/AlegreyaSans-vietnamese-800.woff2") format("woff2"); unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: 800; font-display: swap; src: url("fonts/AlegreyaSans-latinext-800.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: 800; font-display: swap; src: url("fonts/AlegreyaSans-latin-800.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Fraunces"; font-style: italic; font-weight: 300 900; font-display: swap; src: url("fonts/Fraunces-vietnamese-var-italic.woff2") format("woff2"); unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: "Fraunces"; font-style: italic; font-weight: 300 900; font-display: swap; src: url("fonts/Fraunces-latinext-var-italic.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Fraunces"; font-style: italic; font-weight: 300 900; font-display: swap; src: url("fonts/Fraunces-latin-var-italic.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Fraunces"; font-style: normal; font-weight: 300 900; font-display: swap; src: url("fonts/Fraunces-vietnamese-var.woff2") format("woff2"); unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: "Fraunces"; font-style: normal; font-weight: 300 900; font-display: swap; src: url("fonts/Fraunces-latinext-var.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Fraunces"; font-style: normal; font-weight: 300 900; font-display: swap; src: url("fonts/Fraunces-latin-var.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 
-/* Languages: shared stylesheet, "Norte es el Sur" (see the design system). Mobile-first; wider screens only get more room.
-   Square boxes, black construction lines, earth colours for the six corners only. Light by default, dark from the OS. */
+/* Languages: shared stylesheet, "Faden" (the common thread), since 1 Dec 2026. Mobile-first; wider screens only get more room.
+   Every language is a thread; the atlas is the cloth they make together. Plant-dyed colours on unbleached linen, soft serif
+   heads (Fraunces), a humanist sans (Alegreya Sans), running-stitch signs, a woven band of all six dyes where the old design
+   had black construction lines. Light by default, "night linen" from the OS dark setting. Theme rules: end of this file. */
 
 :root {
   color-scheme: light dark;
-  --surface: #f1ede3; --surface-raised: #faf8f2; --surface-tint: #e6e0d2; --notice: #ecdab0; --highlight: #dde3ec;
-  --ink: #151515; --ink-muted: #4c4a44; --rule: var(--ink); --line: #b3ab9b; --grid-line: #151515;
-  --link: var(--blue); --on-ink: var(--surface); --on-ink-muted: #c4bfb3;
-  --blue: #1e3f73; --red: #a63d2a; --ochre: #c98a2b; --ochre-deep: #8f5f17; --green: #4a6b3a; --slate: #5b6d80;
-  --on-blue: #f1ede3; --on-red: #f1ede3; --on-ochre: #151515; --on-green: #f1ede3; --on-slate: #f1ede3;
-  --corner-community: var(--green); --corner-relationships: var(--blue); --corner-feelings: var(--ink);
-  --corner-respect: var(--red); --corner-nature-time: var(--ochre); --corner-knowledge: var(--slate);
-  --on-corner-community: var(--on-green); --on-corner-relationships: var(--on-blue); --on-corner-feelings: var(--surface);
-  --on-corner-respect: var(--on-red); --on-corner-nature-time: var(--on-ochre); --on-corner-knowledge: var(--on-slate);
-  --focus-ring: var(--red); --signal: var(--red); --loaded: var(--red); --on-loaded: var(--on-red);
-  --series-line: var(--ink); --series-fill: #1515151a;
+  --surface: #f6f0e4; --surface-raised: #fffaf2; --surface-tint: #efe5d3; --notice: #f4e4c1; --highlight: #e3e8f1;
+  --ink: #2b2118; --ink-muted: #5c4f43; --rule: var(--ink); --line: #cdbfa6; --grid-line: transparent;
+  --link: var(--indigo); --on-ink: var(--surface); --on-ink-muted: #d8ccb8;
+  /* plant dyes: madder, indigo, logwood, walnut, weld-on-woad green, weld */
+  --madder: #a83f2e; --indigo: #2c4a7a; --logwood: #6a3d63; --walnut: #7a5230; --leaf: #4e6b2f; --weld: #e2b33c; --weld-deep: #805c0c;
+  --blue: var(--indigo); --red: var(--madder); --ochre: var(--weld); --ochre-deep: var(--weld-deep); --green: var(--leaf); --slate: var(--logwood);
+  --on-blue: #fffaf2; --on-red: #fffaf2; --on-ochre: #2b2118; --on-green: #fffaf2; --on-slate: #fffaf2;
+  --corner-community: var(--madder); --corner-relationships: var(--indigo); --corner-feelings: var(--logwood);
+  --corner-respect: var(--walnut); --corner-nature-time: var(--leaf); --corner-knowledge: var(--weld);
+  --on-corner-community: #fffaf2; --on-corner-relationships: #fffaf2; --on-corner-feelings: #fffaf2;
+  --on-corner-respect: #fffaf2; --on-corner-nature-time: #fffaf2; --on-corner-knowledge: #2b2118;
+  --focus-ring: var(--madder); --signal: var(--madder); --loaded: var(--madder); --on-loaded: #fffaf2;
+  --series-line: var(--indigo); --series-fill: rgba(44, 74, 122, 0.16);
+  --hair: #e2d6c0; --stitch: #ddcdb2; --ring: #b9a888; --field: #8f7f6a;
+  --thread-1: var(--madder); --thread-2: var(--indigo); --thread-3: #b07d12;
+  --weave: repeating-linear-gradient(90deg, var(--madder) 0 14px, var(--weld) 14px 28px, var(--indigo) 28px 42px, var(--leaf) 42px 56px, var(--logwood) 56px 70px, var(--walnut) 70px 84px);
   --bw-1: 1px; --bw-2: 2px; --bw-3: 3px; --bw-4: 4px;
   --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem; --space-4: 1rem; --space-5: 1.25rem;
   --space-6: 1.5rem; --space-7: 2rem; --space-8: 2.5rem; --space-9: 4rem;
   --measure: 42rem; --wide: 60rem; --gap: 1rem; --target: 44px; --sign-tile: 48px; --compass: 72px; --hexagon-max: 26rem;
   --duration-fast: 120ms; --duration-base: 200ms; --duration-slow: 600ms; --duration-scene: 1200ms;
   --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1); --ease-settle: cubic-bezier(0.34, 1.4, 0.5, 1);
-  --font-display: Literata, "Noto Serif Devanagari", "Noto Naskh Arabic", "Noto Sans Canadian Aboriginal", "Noto Sans", "Noto Serif", Georgia, "Times New Roman", serif;
-  --font-text: "Noto Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --map-0: var(--surface-raised); --map-1: #d8cfb9; --map-2: #b3a37c; --map-3: #7d6a3e; --map-4: #3e3217;
+  --font-display: Fraunces, Literata, "Noto Serif Devanagari", "Noto Naskh Arabic", "Noto Sans Canadian Aboriginal", "Noto Serif CJK JP", "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif", Georgia, serif;
+  --font-text: "Alegreya Sans", "Noto Sans", "Noto Naskh Arabic", "Noto Serif Devanagari", "Noto Sans Canadian Aboriginal", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --map-0: var(--surface-raised); --map-1: #e9dcc0; --map-2: #c9ae7a; --map-3: #8f6a3a; --map-4: #4a3420;
 }
 
+/* Night linen: the same dyes, lifted so they read on dark cloth. Text on a dyed tile turns dark. */
 @media (prefers-color-scheme: dark) {
   :root {
-    --surface: #151515; --surface-raised: #202020; --surface-tint: #2c2b28; --notice: #3a2f1b; --highlight: #1d2636;
-    --ink: #f1ede3; --ink-muted: #b4b0a6; --line: #4a4740; --on-ink-muted: #4c4a44;
-    --blue: #8fb0e6; --red: #e8806a; --ochre: #e0aa50; --ochre-deep: #e0aa50; --green: #9cc27f; --slate: #a9b8c8;
-    --on-blue: #151515; --on-red: #151515; --on-green: #151515; --on-slate: #151515;
-    --series-fill: #f1ede31f;
-    --map-0: var(--surface-raised); --map-1: #4a4128; --map-2: #7d6a3e; --map-3: #b8a266; --map-4: #ecdca4;
+    --surface: #1c1713; --surface-raised: #262019; --surface-tint: #30281f; --notice: #3d3120; --highlight: #1f2a3a;
+    --ink: #f1e8d8; --ink-muted: #c4b7a4; --line: #54483a; --on-ink-muted: #4f4438;
+    --madder: #ec8f78; --indigo: #a3bdea; --logwood: #d6a5cb; --walnut: #d9ab7c; --leaf: #aed086; --weld: #e9c25a; --weld-deep: #e9c25a;
+    --on-blue: #1c1713; --on-red: #1c1713; --on-ochre: #1c1713; --on-green: #1c1713; --on-slate: #1c1713;
+    --on-corner-community: #1c1713; --on-corner-relationships: #1c1713; --on-corner-feelings: #1c1713;
+    --on-corner-respect: #1c1713; --on-corner-nature-time: #1c1713; --on-corner-knowledge: #1c1713; --on-loaded: #1c1713;
+    --series-fill: rgba(163, 189, 234, 0.18);
+    --hair: #3a3128; --stitch: #4a3f33; --ring: #6a5c4a; --field: #9a8b76; --thread-3: var(--weld);
+    --map-0: var(--surface-raised); --map-1: #4a3f2c; --map-2: #7d6a45; --map-3: #b8a271; --map-4: #ecdcae;
   }
 }
 
@@ -241,29 +282,6 @@ em {
   height: 28px;
 }
 
-.compass-ring,
-.compass-axis {
-  fill: none;
-  stroke: var(--rule);
-  stroke-width: 3;
-}
-
-.compass-sm .compass-ring,
-.compass-sm .compass-axis {
-  stroke-width: 6;
-}
-
-.compass-needle {
-  fill: var(--signal);
-}
-
-.compass-n {
-  fill: var(--ink);
-  font-family: var(--font-display);
-  font-size: 16px;
-  font-weight: 800;
-}
-
 .site-nav ul {
   display: flex;
   flex-wrap: wrap;
@@ -335,7 +353,7 @@ em {
   --c2f-font: var(--font-text);
 }
 
-/* Start page: compass and sign grid beside the title */
+/* Start page: the thread mark and sign grid beside the title */
 
 .pagehead-start {
   display: grid;
@@ -1778,14 +1796,6 @@ body[data-page="methods"] .levels li {
 /* Motion: the resting state is the final state. Everything below only runs from a start keyframe to it. */
 
 @media screen and (prefers-reduced-motion: no-preference) {
-  /* The compass needle swings and settles pointing south. */
-  .pagehead-start .compass-axis,
-  .pagehead-start .compass-needle {
-    transform-box: view-box;
-    transform-origin: 36px 36px;
-    animation: needle-swing var(--duration-scene) var(--ease-settle) 150ms both;
-  }
-
   /* The sign grid is built tile by tile, like a Torres Garcia construction. */
   .motion-ok .sign-grid[data-anim]:not(.is-in) li {
     opacity: 0;
@@ -1806,14 +1816,6 @@ body[data-page="methods"] .levels li {
   .motion-ok .hex-shape[data-anim].is-in {
     animation: outline-draw var(--duration-scene) var(--ease-out) both;
   }
-}
-
-@keyframes needle-swing {
-  0% { transform: rotate(-78deg); }
-  28% { transform: rotate(42deg); }
-  52% { transform: rotate(-22deg); }
-  74% { transform: rotate(9deg); }
-  100% { transform: rotate(0deg); }
 }
 
 @keyframes tile-build {
@@ -1857,5 +1859,96 @@ body[data-page="methods"] .levels li {
 
 .compass-lost {
   width: 96px;
-  height: 128px;
 }
+
+/* ===== Faden theme rules (1 Dec 2026). Selectors start with html:root so they outrank the base rules above
+   by exactly one class, the way the reviewed mockup did. ===== */
+
+html:root body { font-size: 1.125rem; }
+html:root h1 { font-weight: 650; letter-spacing: -0.01em; font-size: 2.4rem; }
+html:root h2 { font-weight: 600; border-top: 0; padding-top: 1.1rem; position: relative; }
+/* section opener: a short woven band instead of the black construction line */
+html:root h2::before {
+  content: ""; position: absolute; top: 0; left: 0; width: 84px; height: 5px; border-radius: 3px; background: var(--weave);
+}
+html:root h3 { font-weight: 600; }
+html:root em, html:root .lead { font-style: normal; }
+html:root a { text-decoration-style: solid; text-decoration-thickness: 1.5px; }
+html:root a:hover { text-decoration-style: wavy; text-decoration-thickness: 1.5px; }
+
+/* Header: linen, a woven selvedge underneath */
+html:root .site-header { border-bottom: 0; box-shadow: none; position: relative; }
+html:root .site-header::after { content: ""; display: block; height: 6px; background: var(--weave); opacity: .9; }
+html:root .site-title { font-weight: 650; }
+html:root .site-nav a[aria-current="page"] { color: var(--madder); text-decoration-style: wavy; text-decoration-thickness: 2px; text-underline-offset: 9px; }
+html:root .pilot-banner { background: transparent; border-bottom: 1.5px dashed var(--line); color: var(--ink-muted); font-size: .95rem; }
+html:root .pilot-banner + .pilot-banner { border-bottom: 1.5px dashed var(--line); }
+
+/* Signs drawn as running stitch */
+html:root .sign, html:root .hex-sign {
+  stroke-dasharray: 5 3.2; stroke-linecap: round; stroke-linejoin: round;
+}
+html:root .sign-tile { border: 0; border-radius: 10px; outline: 1.5px dashed currentColor; outline-offset: -5px; }
+html:root .sign-tile .sign { stroke-width: 4.5; }
+
+/* Start: six equal swatches of cloth, no black grid */
+html:root .sign-grid { background: transparent; border: 0; gap: 12px; }
+html:root .sign-grid li { border-radius: 14px; min-height: 120px; outline: 1.5px dashed currentColor; outline-offset: -7px; }
+html:root .sign-grid .sign-name { font-size: 1rem; font-weight: 700; }
+
+/* Hexagon: stitched rings, a dyed shape, round-cornered patches */
+html:root .hex-ring { stroke: var(--ring); stroke-width: 1.2; stroke-dasharray: 3 4; stroke-linecap: round; }
+html:root .hex-shape { stroke: var(--indigo); stroke-width: 3.5; fill: var(--series-fill); }
+html:root .hex-tile { rx: 9px; ry: 9px; stroke: var(--surface); stroke-width: 3; }
+html:root .hex-corner[role="button"]:hover .hex-tile { stroke: var(--ink); stroke-width: 2; stroke-dasharray: 4 3; }
+html:root .hex-corner[aria-expanded="true"] .hex-tile { stroke: var(--ink); stroke-width: 3; stroke-dasharray: none; }
+html:root .hex-label { font-family: var(--font-text); font-size: 15px; }
+html:root .hex-count { font-family: var(--font-display); font-size: 15px; font-weight: 700; }
+html:root .hex-focus { rx: 12px; }
+
+/* Word cards: a fabric label, woven edge on top, stitched inside */
+html:root .word-card, html:root .corner-detail, html:root .dot-row li,
+html:root .corner-button, html:root .review-banner, html:root .evidence-panel {
+  border: 0; border-radius: 12px; background: var(--surface-raised);
+  box-shadow: 0 1px 0 rgba(43,33,24,.06), 0 0 0 1px var(--hair);
+}
+html:root .word-card { padding: 1.25rem 1.25rem 1rem; overflow: hidden; }
+html:root .word-card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 5px; background: var(--weave); }
+html:root .word-card::after { content: ""; position: absolute; inset: 9px; border: 1.5px dashed var(--stitch); border-radius: 7px; pointer-events: none; }
+html:root .word-card-title .word { font-size: 2rem; font-weight: 600; color: var(--ink); }
+html:root .word-card dt, html:root .word-card dd { border-top: 1px dashed var(--line); }
+html:root .corner-button { padding: .6rem .75rem .6rem .6rem; }
+html:root .corner-button:hover { background: var(--surface-tint); }
+html:root .corner-button[aria-expanded="true"] { background: var(--indigo); color: var(--on-blue); }
+html:root .corner-button[aria-expanded="true"] .corner-breakdown { color: inherit; opacity: .85; }
+html:root .corner-detail { border-top: 5px solid var(--indigo); }
+html:root .dot-row li { padding: 1rem .5rem; }
+html:root .form-dot { color: var(--indigo); }
+html:root .needs-checking { border-radius: 999px; }
+html:root .profile-tab { border-radius: 999px; }
+html:root .profile-tab[aria-current="page"] { background: var(--indigo); border-color: var(--indigo); color: var(--on-blue); }
+html:root .index-select, html:root .contribute-form input[type="text"], html:root .contribute-form textarea { border-radius: 10px; border: 1.5px solid var(--field); background: var(--surface-raised); }
+html:root .world-map { border-radius: 14px; border: 0; box-shadow: 0 0 0 1px var(--hair); }
+html:root .index-table thead th { border-bottom: 2px solid var(--ink); }
+
+/* Scripts: each in a face made for it, with room to breathe */
+html:root :lang(ja) { font-family: "Noto Serif CJK JP", "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", var(--font-display); }
+html:root :lang(zh) { font-family: "Noto Serif CJK TC", "Noto Serif TC", "Songti TC", "PMingLiU", "Noto Serif CJK SC", var(--font-display); }
+html:root :lang(ko) { font-family: "Noto Serif CJK KR", "Noto Serif KR", "AppleMyungjo", "Batang", var(--font-display); }
+html:root :lang(ar) { font-family: "Noto Naskh Arabic", var(--font-display); line-height: 1.7; }
+html:root :lang(hi) { font-family: "Noto Serif Devanagari", var(--font-display); line-height: 1.7; }
+
+/* The mark: three threads, one per dye, where the compass used to be. They draw themselves in on the start page. */
+html:root .compass { height: auto; aspect-ratio: 1; }
+html:root .compass-sm { width: 32px; height: 32px; }
+html:root .pagehead-start .compass { width: 96px; }
+.mark-thread { fill: none; stroke-width: 5; stroke-linecap: round; }
+.mark-thread-1 { stroke: var(--thread-1); }
+.mark-thread-2 { stroke: var(--thread-2); }
+.mark-thread-3 { stroke: var(--thread-3); }
+@media screen and (prefers-reduced-motion: no-preference) {
+  .pagehead-start .mark-thread { stroke-dasharray: 1; animation: thread-draw var(--duration-scene) var(--ease-out) both; }
+  .pagehead-start .mark-thread-2 { animation-delay: 150ms; }
+  .pagehead-start .mark-thread-3 { animation-delay: 300ms; }
+}
+@keyframes thread-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }

@@ -25,11 +25,16 @@ große Index ist maschinell erstellt und so gekennzeichnet. Code unter MIT, Inde
 - **Full index data** (`site/index-data/`): derived from Wiktionary (via kaikki.org) and wordfreq, so it stays under
   **CC BY-SA 4.0**, see [site/index-data/LICENSE.txt](site/index-data/LICENSE.txt). Every word links to its
   Wiktionary entry, where the authors are credited.
-- **Fonts** (`site/fonts/`): Literata and Noto, **SIL Open Font License 1.1**, see [site/fonts/OFL.txt](site/fonts/OFL.txt).
+- **Fonts** (`site/fonts/`): Fraunces, Alegreya Sans, Literata and Noto, **SIL Open Font License 1.1**, see [site/fonts/OFL.txt](site/fonts/OFL.txt).
 - **`build/hypothesis/wals.csv`**: from WALS Online (Dryer and Haspelmath, eds., 2013), **CC BY 4.0**.
 - **Curated files** (`data/`, `research/`): my own selection and wording, MIT like the code; the facts in them
   cite their sources (mostly Wiktionary, dictionaries and published research, see the `source` fields).
-- Not included: Hofstede's individualism scores (research use only).
+- **Hofstede IDV values** (the `idv` numbers in `site/index-data/hypothesis.json`, one per language/country used):
+  third-party values from Geert Hofstede's published dimension data matrix (file `6-dimensions-for-website-2015-08-16`,
+  https://geerthofstede.com/research-and-vsm/dimension-data-matrix/; Hofstede, Hofstede and Minkov, *Cultures and
+  Organizations*, 3rd ed., 2010). They are quoted to show the test result and are **not covered by the MIT licence**;
+  their use is governed by the authors' terms (research use free, commercial use: ask the authors).
+- Not included: the Hofstede source table `build/hypothesis/hofstede-idv.csv` (research use only).
 
 ```
 data/concepts.yaml        the concept list, 10 per corner

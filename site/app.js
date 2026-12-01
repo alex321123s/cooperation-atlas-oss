@@ -180,13 +180,14 @@ const SIGN_ID = {
 // The full index names two corners differently ("family", "nature") and adds the rivalry list, which has no sign.
 const CORNER_ALIAS = { family: "relationships", nature: "nature-time" };
 
+// Faden signs: drawn as one thread each, stitched in CSS (a dashed stroke).
 const SIGN_PATHS = {
-  "sign-house": ["M8 26 L27 10 L46 26 V46 H8 Z", "M22 46 V32 H32 V46"],
-  "sign-sun": ["M27 4V12M27 42V50M4 27H12M42 27H50M11 11L16 16M38 38L43 43M43 11L38 16M16 38L11 43"],
-  "sign-hands": ["M8 34 C 14 26, 22 24, 27 28 C 32 24, 40 26, 46 34", "M10 40 H44"],
-  "sign-fish": ["M8 27 C 18 14, 34 14, 42 27 C 34 40, 18 40, 8 27 Z M42 27 L50 18 V36 Z"],
-  "sign-heart": ["M27 44 C 10 32, 6 22, 12 15 C 18 9, 25 12, 27 18 C 29 12, 36 9, 42 15 C 48 22, 44 32, 27 44 Z"],
-  "sign-eye": ["M6 27 C 16 14, 38 14, 48 27 C 38 40, 16 40, 6 27 Z"],
+  "sign-fish": ["M10 27a17 17 0 1 0 34 0a17 17 0 1 0 -34 0", "M23 27a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "M27 10v13M27 31v13M10 27h13M31 27h13"],
+  "sign-house": ["M6 30c8-12 18-12 21 0 3-12 13-12 21 0", "M6 38c8-6 18-6 21 0 3-6 13-6 21 0"],
+  "sign-heart": ["M27 44C10 32 6 22 12 15c6-6 13-3 15 3 2-6 9-9 15-3 6 7 2 17-15 29Z"],
+  "sign-hands": ["M10 40c4-10 10-16 17-16s13 6 17 16", "M18 24c0-6 4-12 9-12s9 6 9 12"],
+  "sign-sun": ["M27 46V22", "M27 30c-10 0-15-6-15-14 9 0 15 5 15 14Z", "M27 24c9 0 14-6 14-13-8 0-14 5-14 13Z"],
+  "sign-eye": ["M8 14h16c2 0 3 1 3 3v25c0-2-1-3-3-3H8Z", "M46 14H30c-2 0-3 1-3 3v25c0-2 1-3 3-3h16Z"],
 };
 
 function drawSprite() {
@@ -194,8 +195,6 @@ function drawSprite() {
   const sprite = svgEl("svg", { id: "sign-sprite", class: "sign-sprite", "aria-hidden": "true", focusable: "false" });
   for (const [id, paths] of Object.entries(SIGN_PATHS)) {
     const symbol = svgEl("symbol", { id, viewBox: "0 0 54 54" }, ...paths.map((d) => svgEl("path", { d })));
-    if (id === "sign-sun") symbol.append(svgEl("circle", { cx: 27, cy: 27, r: 10 }));
-    if (id === "sign-eye") symbol.append(svgEl("circle", { cx: 27, cy: 27, r: 6, fill: "currentColor", stroke: "none" }));
     sprite.append(symbol);
   }
   document.body.append(sprite);
@@ -211,17 +210,14 @@ function signTile(corner) {
   );
 }
 
-// The compass: north points down ("our north is the South"). Needle and axis swing on the start page.
+// The mark: three threads, one per dye (madder, indigo, weld). The class stays "compass" for layout.
+const MARK_THREADS = ["M8 24C24 8 48 40 64 24", "M8 36C24 20 48 52 64 36", "M8 48C24 32 48 64 64 48"];
 function compass(small) {
-  const box = small ? "0 0 72 72" : "0 0 72 96";
-  const svg = svgEl(
+  return svgEl(
     "svg",
-    { class: small ? "compass compass-sm" : "compass", viewBox: box, "aria-hidden": "true", focusable: "false" },
-    svgEl("circle", { class: "compass-ring", cx: 36, cy: 36, r: small ? 33 : 34.5 }),
-    svgEl("line", { class: "compass-axis", x1: 36, y1: small ? 9 : 10, x2: 36, y2: small ? 44 : 50 }),
-    svgEl("path", { class: "compass-needle", d: small ? "M23 44 H49 L36 64 Z" : "M27 50 H45 L36 64 Z" }),
+    { class: small ? "compass compass-sm" : "compass", viewBox: "0 0 72 72", "aria-hidden": "true", focusable: "false" },
+    ...MARK_THREADS.map((d, i) => svgEl("path", { class: `mark-thread mark-thread-${i + 1}`, d, pathLength: 1 })),
   );
-  return svg;
 }
 
 // Drawing units. The SVG scales to its container, so these are not pixels.
@@ -635,14 +631,15 @@ const IMAGE = {
   frame: 28,
   lineHeight: 1.4,
   baseline: 1.05, // from the top of a line, leaving room for stacked marks
-  serif: 'Literata, "Noto Serif Devanagari", "Noto Naskh Arabic", "Noto Sans Canadian Aboriginal", "Noto Sans", Georgia, serif',
-  sans: '"Noto Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif',
-  background: "#f1ede3",
-  text: "#151515",
-  quiet: "#4c4a44",
-  line: "#151515",
-  accent: "#1e3f73",
-  signal: "#a63d2a",
+  serif: 'Fraunces, Literata, "Noto Serif Devanagari", "Noto Naskh Arabic", "Noto Sans Canadian Aboriginal", "Noto Sans", Georgia, serif',
+  sans: '"Alegreya Sans", "Noto Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif',
+  background: "#f6f0e4",
+  text: "#2b2118",
+  quiet: "#5c4f43",
+  line: "#2b2118",
+  accent: "#2c4a7a",
+  signal: "#a83f2e",
+  threads: ["#a83f2e", "#2c4a7a", "#b07d12"],
 };
 
 function imageFont(weight, size, family) {
@@ -802,24 +799,18 @@ function drawWordImage(canvas, info) {
   drawCompass(ctx, width - margin - 28, footerBaseline - 30);
 }
 
-// The compass on the share image: ring, axis and needle pointing down.
+// The mark on the share image: three threads, as in the header.
 function drawCompass(ctx, x, y) {
-  ctx.strokeStyle = IMAGE.text;
-  ctx.lineWidth = 4;
-  ctx.beginPath();
-  ctx.arc(x + 14, y + 14, 26, 0, Math.PI * 2);
-  ctx.stroke();
-  ctx.beginPath();
-  ctx.moveTo(x + 14, y - 4);
-  ctx.lineTo(x + 14, y + 22);
-  ctx.stroke();
-  ctx.fillStyle = IMAGE.signal;
-  ctx.beginPath();
-  ctx.moveTo(x + 4, y + 22);
-  ctx.lineTo(x + 24, y + 22);
-  ctx.lineTo(x + 14, y + 38);
-  ctx.closePath();
-  ctx.fill();
+  ctx.save();
+  ctx.translate(x - 8, y - 8);
+  ctx.scale(0.62, 0.62);
+  ctx.lineWidth = 6;
+  ctx.lineCap = "round";
+  MARK_THREADS.forEach((d, i) => {
+    ctx.strokeStyle = IMAGE.threads[i];
+    ctx.stroke(new Path2D(d));
+  });
+  ctx.restore();
 }
 
 function downloadBlob(blob, filename) {
